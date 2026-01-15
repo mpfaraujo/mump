@@ -1,0 +1,252 @@
+#5900
+raantra~
+Raantra~
+Raantra está ajoelhado aqui, louvando os céus.
+~
+Seus olhos estão fortemente fechados, e seus joelhos sangram abundantemente.
+Em sua mão direita, ele segura uma faca, apontando-a para os céus.  Ele
+sussurra algumas palavras e preces que parecem não ter sentido.
+~
+bno dkp -1000 S
+80 -7 -7 4d10+1840 4d9+16
+1234 176000
+8 8 1
+#5901
+seguidor crente~
+um seguidor~
+Um crente seguidor está ajoelhado próximo ao seu líder.
+~
+Ele parece imitar seu líder.  Seus sujos ferimentos sangram muito.  Ele
+parece não tirar os olhos da lâmina que seu líder aponta aos céus.
+~
+bmonl dkp -1000 S
+24 9 -3 1d50+450 15d2+14
+978 65000
+8 8 1
+#5902
+corcunda~
+um corcunda~
+Um horrendo corcunda se aproxima do balcão à sua frente, sangrando abundantemente.
+~
+Ele quase não nota sua presença devido a toda dor que está sentido, mas ele
+parece estar tentando falar com você.
+~
+bno p 0 S
+15 6 -6 5d20+900 1d10+6
+150 25000
+8 8 1
+#5903
+elfo enjoado~
+um elfo enjoado~
+Um elfo está sentado próximo à fonte, vomitando descontroladamente.
+~
+Ele olha para você com um olhar horrorizado e parece pedir sua ajuda, alguma
+ajuda.
+~
+bpqr d 600 S
+21 8 -3 2d4+250 3d6+12
+1000 29000
+6 6 1
+#5904
+mulher~
+uma mulher~
+Uma mulher anda incessantemente por aqui.
+~
+Ela abraça os próprios braços fortemente, como se estivesse com muito frio
+ou amedrontada.  Ela está extremamente desconfortável, parece temer algo.
+~
+bh d -200 S
+12 11 5 3d3+275 3d4+6
+130 23000
+8 8 2
+#5905
+mendigo homem~
+um mendigo~
+Um homem vestido com trapos sujos está deitado aqui.
+~
+Ele está extremamente sujo. E seu cheiro... 
+~
+bch d -750 S
+16 8 1 4d6+450 4d3+6
+2000 33000
+8 8 1
+#5906
+criança apavorada~
+uma criança apavorada~
+Uma criança apavorada se expreme em um canto, fugindo de sua luz.
+~
+Ela veste trajes sujos e está coberta com arranhões e ferimentos.  Ela não
+parece ter mais do que onze anos.
+~
+74 0 400 S
+12 13 2 3d9+300 4d1+8
+5 6800
+6 6 1
+#5907
+homem pranto~
+um homem em prantos~
+Um homem sentado próximo a você chora incontrolavelmente.
+~
+Ele alterna entre ódio e tristeza - tocando o que sobrou do corpo de seu
+filho, acariciando seus cabelos ensangüentados.
+~
+b p 100 S
+18 6 -2 6d7+800 5d1+9
+90 32000
+8 8 1
+#5908
+rato~
+um rato~
+Um rato passa rapidamente por trás de você.
+~
+Um rato comum e desagradável.
+~
+gc 0 0 S
+8 16 6 2d9+150 1d3+7
+0 3300
+8 8 1
+#5909
+gunter~
+Gunter~
+Gunter está aqui, pregando a palavra do escolhido.
+~
+Gunter é um pequeno e pálido homem que parece estar muito doente.  Ele é o
+escolhido, e possui a tarefa de selecionar o próximo escolhido. 
+~
+hmmnop csnp -700 S
+41 -4 -10 5d100+2000 6d7+24
+2000 105000
+8 8 1
+#5910
+carrasco homem~
+um carrasco~
+Um homem guarda o corredor à frente. Ele possui um leve ar de escárnio.
+~
+Uma horrível cicatriz percorre toda a sua face esquerda.  Ele olha para você
+e move seu braço para cima e para baixo, preparando seu chicote.
+~
+blm dkp -1000 S
+25 8 -1 10d8+520 3d5+12
+10000 40000
+8 8 1
+#5911
+homem esfarrapado~
+um homem esfarrapado~
+Um homem esfarrapado está próximo a um barril com fogo, aquecendo suas mãos.
+~
+Ele foi tão assolado pela miséria que à primeira vista você se assusta.
+Você repara que o pobre homem, inteiramente coberto de sujeira, possui
+profundas marcas tanto em seu rosto quanto em suas mãos.
+~
+b dk -300 S
+16 5 1 5d4+210 2d6+4
+5000 24000
+8 8 1
+#5912
+investigador homem~
+um investigador~
+Um homem em um longo manto negro anda lentamente ao redor, resmungando consigo mesmo.
+~
+Seus resmungos não são coerentes, ele fala em frases confusas e complexas,
+frases que não possuem significado.  São palavras de alguém confuso e com
+restrições em suas faculdades mentais.
+~
+72 0 -300 S
+22 11 1 7d10+1400 1d6+10
+500 44000
+8 8 1
+#5913
+seguidora~
+uma seguidora escondida~
+Uma das seguidoras de Raantra está tentando se esconder nas sombras.
+~
+Ela percebe que você a viu, e faz uma leve reverência com a cabeça.  
+~
+bnop pntsk -550 S
+40 0 -5 6d12+1650 6d8+3
+800 60000
+8 8 2
+#5914
+morcego marrom~
+um morcego marrom~
+Um morcego mergulha em sua direção.
+~
+É difícil ter uma boa visão dele, mas isso nem importa já ele está vindo
+diretamente para sua cabeça...
+~
+bhf dp -400 S
+9 11 3 3d5+175 2d4+4
+0 8000
+8 8 1
+#5915
+aranha tarântula~
+uma tarântula~
+Uma pequena e peçonhenta aranha se move próxima a você.
+~
+Ela não parece ser agressiva, nem tão grande para qualquer ataque.  Porém é
+uma aranha, desagradável e traiçoeira aranha.
+~
+bh pd -400 S
+9 14 5 3d5+105 2d3+6
+0 2000
+8 8 1
+#5916
+morte cavaleiro entorpecido~ 
+um entorpecido Cavaleiro da Morte~
+Um Cavaleiro da Morte vaga por aí, parecendo estar estorpecido.
+~
+Parece ser a primeira vez que ele usa sua arma. Há uma fina linha de baba
+Saindo do canto esquerdo de sua boca.  Seus olhos parecem fixos no nada,
+como se ele estivesse em transe.
+~
+bcefl dh -999 S
+23 8 -1 8d5+700 5d5+12
+600 34000
+8 8 1
+#5917
+homem aventureiro~
+um aventureiro~
+Um homem com trajes de aventura está aqui, um tanto quanto surpreso com sua presença.
+~
+Parece que ele estava tirando um cochilo aonde ele pensava ser seguro.
+~
+benop pd 400 S
+26 0 -4 10d8+1800 4d4+22
+1500 100000
+8 8 1
+#5918
+corcunda humanóide~
+um humanóide ensanguentado~
+Um humanóide corcunda coberto com sangue está aqui.
+~
+Esta desagradável criatura parece querer jogar sangue em você.  
+~
+bfh fpk -800 S
+27 9 0 9d11+2100 2d4+12
+0 58000
+8 8 1
+#5919
+seguidor~
+um seguidor~
+O seguidor está espancando um garoto, sorrindo maldosamente.
+~
+O seguidor parece ter isso como seu esporte preferido, sua única razão de
+viver.
+~
+bh pn -900 S
+25 5 -4 8d11+2000 5d3+17
+1078 63000
+8 8 1
+#5920
+garoto pânico~
+um garoto em pânico~
+Um garoto em pânico bate sua cabeça na escrivaninha. Há sangue por todos os lados.
+~
+Parece que o homem bateu por muito tempo nas costas do garoto.  Ele está
+perdendo muito sangue...
+~
+bh p 100 S
+10 15 6 3d7+200 1d4+7
+10 4600
+8 8 1
+$~

@@ -1,0 +1,150 @@
+                .v~
+               .(W      ';;'    ';' ,,   ,      ,;;  ';;   ,,
+              /<M.       ;;     ,'  ''  ,;      ''    ;;   ''
+\~b__________/$@|\--------;;   ,'  ';; ';;'' .,'';.   ;;  ';;  .,'';.-------.
+ >@)$$$$$$$$($( )#H>======';, ,'    ;;  ;;   '' ,;;   ;;   ;;  '' ,;;===----->
+/_p~~~~~~~~~~\$@|/---------';;;     ;;  ;;   .,' ;;   ;;   ;;  .,' ;;-------'
+              \<M`           ;     ,;;, ';,' ';,';;.',;;, ,;;, ';,';;.'
+               `(B
+_________________`?____________________[ Referência para Criação de Áreas ]___
+
+Autores: Juliano Ravasi Ferraz <blug@mud.linkway.com.br>
+	 Ana Carolina Cyrino <nemesis@mud.linkway.com.br>
+
+$Id: aff-flags.txt,v 1.7 2002/02/02 18:53:29 blug Exp $
+
+################################################################################
+ Flags de Afetamento
+################################################################################
+
+   Estas são as flags de afetamento, que podem ser usadas tanto em monstros
+quanto em objetos.  Elas definem quais habilidades um monstro deve ter, ou um
+objeto deve oferecer (quando vestido).  Várias magias do MUD ajustam
+automaticamente estas flags nos personagens.
+
+   :0: BLIND (a)
+   Cegueira.  O personagem não poderá enxergar nada.  É o mesmo efeito da
+magia "blind".
+
+   :1: INVIS (b)
+   Invisibilidade.  O personagem só poderá ser visto com o uso da magia
+"detect invisible".  É o mesmo efeito da magia "invisibility".
+
+   :2: DET-ALIGN (c)
+   Sensibilidade a alinhamento.  O personagem verá auras vermelhas ou azuis
+nos personagens maus e bons, respectivamente.  É o mesmo efeito da magia
+"detect align".
+
+   :3: DET-INVIS (d)
+   Sensibilidade a personagens e objetos invisíveis.  É o mesmo efeito da
+magia "detect invisible".
+
+   :4: DET-MAGIC (e)
+   Sensibilidade a magia.  O personagem verá uma aura amarela em objetos
+encantados.  É o mesmo efeito da magia "detect magic".
+
+   :5: SENSE-LIFE (f)
+   Sensibilidade a vida.  O personagem verá personagens escondidos (habilidade
+hide).  É o mesmo efeito da magia "sense life".
+
+   :6: WATERWALK (g)
+   Será possível ao personagem andar por sobre as águas.  É o mesmo efeito da
+magia "waterwalk".
+
+   :7: SANCTUARY (h)
+   Proteção por Santuário.  O personagem irá receber metado do dano em lutas,
+e não poderá ser encantado (magia charm person).  É o mesmo efeito da magia
+"sanctuary".
+
+   :8: GROUP (i)
+   Essa flag é para uso interno do VitaliaMUD, e NÃO DEVE SER USADA.
+
+   :9: CURSE (j)
+   Maldição.  Por enquanto, sem efeito real.
+
+   :10: INFRA (k)
+   Infravisão.  O personagem poderá enchergar mesmo em salas sem luz.  É o
+mesmo efeito da magia "infravision".
+
+   :11: POISON (l)
+   Envenenamento.  O personagem irá perder, ao invés de recuperar, os pontos
+de saúde (Hit Points).  É o mesmo efeito da magia "poison".
+
+   :12: PROT-EVIL (m)
+   :13: PROT-GOOD (n)
+   Proteção contra alinhamento.  O personagem que recebe um ataque, sofrerá
+apenas 75% do dano real, quando seu oponente possuir um alinhamento
+equivalente à flag.
+
+   :14: SLEEP (o)
+   Sono.  O personagem não poderá acordar usando o comando WAKE.  É o mesmo
+efeito da magia "sleep".
+
+   :15: NOTRACK (p)
+   O personagem não pode ser rastreado (habilidade track).
+
+   :16: STONESKIN (q)
+   Pele de rocha.  O personagem não sofrerá dano.  Essa flag é para uso apenas
+em conjunto com a magia "stoneskin", e NÃO DEVE SER USADA.
+
+   :17: FIRESHIELD (r)
+   Escudo de fogo.  O personagem é contornado por uma aura de fogo, e todo
+personagem que o atacar, receberá um dano na mesma intensidade.  É o mesmo
+efeito da magia "fireshield".
+
+   :18: SNEAK (s)
+   O personagem irá andar silenciosamente de uma sala a outra.  É o mesmo
+efeito da habilidade "sneak".
+
+   :19: HIDE (t)
+   O personagem ficará escondido.  Não faz sentido o uso desta flag em
+objetos, pois ao digitar qualquer comando, o efeito acaba.  É o mesmo efeito
+da habilidade "hide".
+
+   :20: TALKDEAD (u)
+   O personagem será capaz de ver e conversar com jogadores mortos.  É o mesmo
+efeito da magia "talk with dead".
+
+   :21: CHARM (v)
+   :22: FLY (w)
+   Essas flags são para uso interno do VitaliaMUD, e NÃO DEVEM SER USADAS.
+
+   :23: BREATH (x)
+   O personagem terá a capacidade de se manter debaixo da água sem respirar.
+É o mesmo efeito da magia "breath".
+
+   :24: PARALYSE (y)
+   O personagem não poderá sair da sala onde está.  É o mesmo efeito da magia
+"paralyse".
+
+   :25: LIGHT (z)
+   Leve.  O personagem terá a capacidade de voar.
+
+   :26: FIREFLIES (A)
+   Deve ser usado *em conjunto* com INFRAVISION.  Permite enxergar em lugares
+escuros, porém, mostrando o personagem como estando rodeado por vaga-lumes.
+
+   :27: STINGING (B)
+   O personagem ficará rodeado de abelhas, perdendo pontos de vida.
+
+   :28: THISTLECOAT (C)
+   Proteção com um casaco de espinhos, revertendo parte do dano recebido pelo
+personagem contra aquele que o ataca.
+
+
+   A partir do VitaliaMUD 0.14, o uso de letras ou números inteiros para o
+campo de flags de afetamento (apenas esse campo) é obsoleto.  A partir da
+versão 0.14, deve-se usar a notação de dois-pontos para designar flags de
+afetamento.  No campo de flags, deve-se digitar um ou mais números,
+iniciando a notação e separando cada número com dois-pontos.
+
+   Por exemplo, para especificar as flags SANCTUARY, PROT-EVIL e NOTRACK, ao
+invés de "hmp" ou "36992", use ":7:12:15" (sem as aspas).  É importante
+iniciar a notação usando os dois-pontos, pois isso informa ao MUD que a nova
+notação está sendo utilizada.  Se por descuido for escrito "7:12:15", o
+MUD lerá apenas o 7, pensando se tratar da notação numérica antiga, e isso
+ajustará as flags BLIND, INVIS e DET-ALIGN.
+
+   Se nenhuma flag deseja ser fornecida, pode-se escrever apenas ":" ou "0"
+(zero).  Não há perigo do número zero ser confundido com a flag BLIND, uma
+vez que a notação não se iniciará com os dois-pontos.

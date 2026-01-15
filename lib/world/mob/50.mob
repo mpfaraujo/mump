@@ -1,0 +1,204 @@
+#5000
+dervixe esfarrapado~
+o dervixe esfarrapado~
+Um esfarrapado dervixe caminha sem rumo por aqui.
+~
+Usando trapos como se fossem roupas, este  pobre homem parece estar
+precisando de um bom descanso.
+~
+cgh st 900 S
+5 15 5 1d10+60 2d4+0
+70 1000
+8 8 1
+#5001
+dervixe grande~
+o dervixe~
+Um grande dervixe está atento por eventuais sinais de problema.
+~
+Usando trapos como se fossem roupas, este pobre homem parece estar
+precisando de MUITO descanso.
+~
+fg st 650 S
+8 12 3 2d6+100 2d6+1
+150 7000
+8 8 1
+#5002
+cobra coral~
+a cobra coral~
+Uma brilhante cobra colorida serpenteia ao longo da areia.
+~
+Esta cobra relativamente inofensiva, possui listras de cores alternando
+vermelho, amarelo e preto.
+~
+g 0 -10 S
+4 17 4 1d6+40 1d9+0
+0 600
+8 8 0
+#5003
+escorpião pequeno~
+o escorpião pequeno~
+Um pequeno escorpião vermelho foge à sua aproximação.
+~
+Seu pequeno rabo é extremamente perigoso para uma criatura tão
+pequenina.
+~
+g 0 -50 S
+3 17 1 1d6+40 1d8+0
+0 500
+8 8 0
+#5004
+verme arroxeado gigantesco~
+o verme da areia~
+Um gigantesco verme arroxeado surge da areia e ataca!
+~
+Ele é grande, mal-encarado e roxo. Caia fora!
+~
+abeflpr dfk -300 S
+21 0 3 2d10+320 3d7+14
+2540 65000
+8 8 0
+#5005
+dragão bronze~
+o dragão de bronze~
+Um dragão de bronze imenso emerge da escuridão e diz 'Oi'.
+~
+E acrescenta: 'Prepare-se para morrer! Tenha um bom dia!'
+~
+abefq dhkp 950 S
+20 1 0 2d6+500 3d6+4
+1500 45000
+8 8 0
+#5006
+líder nômade~
+o líder nômade~
+O líder nômade está sentado concentrado em sua muda oração.
+~
+Ele está vestido com um manto de seda, todo pespontado com linha de
+ouro. Ao seu lado há um enorme cutelo todo entalhado. Um ar
+extremamente arrogante molda a sua expressão.
+~
+bhl d 950 S
+14 7 0 2d6+170 2d8+5
+1000 18000
+6 6 1
+#5007
+chefe nômade~
+o chefe nômade~
+O chefe nômade está em pé, encarando-lhe com um ar de suspeita.
+~
+Este é o segundo homem na linha do comando dos nômades.  As roupas dele
+foram feitas com a mais pura seda e bordadas com linha de ouro.  Um
+cutelo assustador está ao seu lado.
+~
+bhl 0 900 S
+12 8 1 2d6+135 2d5+3
+600 14000
+8 8 1
+#5008
+guerreiro nômade~
+o guerreiro  nômade~
+Um guerreiro nômade, cheio de si, está aqui.
+~
+Este guerreiro, de aparência sanguinária, está vestido com as roupas
+típica dos nômades.
+~
+b 0 700 S
+10 11 2 1d6+105 2d6+1
+300 7000
+8 8 1
+#5009
+escrava jovem~
+a escrava~
+Uma jovem escrava senta-se aqui, fitando-lhe com olhos suplicantes.
+~
+Ela está muito fraca e magra.
+~
+bh 0 1000 S
+3 18 9 1d4+25 1d5+0
+0 300
+5 5 2
+#5010
+dracolich~
+o dracolich~
+Uma pilha de ossos vai se erguendo, dando assim, forma ao esqueleto de
+um dracolich.
+~
+O dracolich é agora apenas um monte de ossos com alguns pedaços de
+carne pendurada.
+Obviamente que isto não teme mais a morte.
+~
+abeflnopq bdfhkp -1000 S
+24 0 -6 1d12+520 3d5+35
+75000 125000
+8 8 0
+#5011
+drider~
+o drider~
+O drider olha apetitosamente para você enquanto lentamente desembainha
+sua espada.
+~
+Esta meio-aranha, meio-drow criatura é uma oponente formidável.
+~
+fg dkp -1000 S
+8 12 2 1d6+95 2d6+2
+200 4000
+8 8 0
+#5012
+anão duergar sombrio~
+o sombrio anão~
+Um sombrio anão está aqui, cavando com sua picareta à procura de pedras
+preciosas.
+~
+O sombrio anão provavelmente poderia esmagar sua cabeça tão facilmente
+quanto ele faz com essas pedras.
+~
+fg dkp -850 S
+5 16 3 1d11+60 2d5+1
+170 1250
+8 8 1
+#5013
+miconóide~
+o miconóide~
+Um pacífico miconóide move-se com dificuldade aqui.
+~
+O miconóide se parece com um gigantesco cogumelo (e provavelmente tem o
+mesmo gosto).
+~
+gh dk 850 S
+6 15 4 1d12+68 2d7+0
+50 600
+8 8 1
+#5014
+xamã miconóide~
+o miconóide xamã~
+Um miconóide enorme se encontra aqui, cantando em uma língua muito
+estranha.
+~
+O xamã está espalhando esporos pelo ar.
+~
+acfil dhk 950 S
+14 7 1 1d12+173 2d7+2
+2500 18000
+8 8 1
+#5015
+oásis escavadeira empoeirada~
+uma escavadeira empoeirada~
+Um pequeno oásis convida-lhe a um mergulho.
+~
+~
+bcfqr 0 -200 S
+7 10 1 1d6+85 3d4+0
+450 2250
+8 8 0
+#5017
+camelo selvagem~
+o camelo selvagem~
+Um camelo selvagem, muito perigoso, bufa enquanto olha para você.
+~
+Não brinque com este animal.
+~
+bfq 0 -351 S
+5 12 6 1d6+60 2d4+3
+270 900
+8 8 0
+$

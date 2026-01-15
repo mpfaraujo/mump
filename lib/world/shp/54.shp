@@ -1,0 +1,533 @@
+CircleMUD v3.0 Shop File~
+#5405~
+5467
+5468
+5469
+-1
+1.1
+1.0
+17
+-1
+Não sei como produzir um desses!~
+Eu não compro bebidas, eu as vendo!~
+Eu não compro bebidas, eu as vendo!~
+Eu não compro bebidas, eu as vendo!~
+Você não pode pagar minhas bebidas com vento!~
+São %d moedas.~
+Eu não compro bebidas, eu as vendo!~
+1
+2
+5405
+0
+5402
+-1
+0
+28
+0
+0
+#5410~
+5440
+5441
+5442
+5443
+5445
+5491
+-1
+1.1
+1.0
+-1
+Não há esse item no estoque - tente a lista (list)!~
+Não tenho dinheiro!~
+Não tenho dinheiro!~
+Não tenho dinheiro!~
+Você não parece carregar dinheiro suficiente!~
+Isto lhe custará %d moedas.~
+Oops - %d um pequeno bug - por favor relate!~
+0
+2
+5410
+0
+5535
+-1
+0
+28
+0
+0
+#5411~
+5434
+5435
+5436
+5437
+5438
+5439
+-1
+1.5
+0.4
+1
+15
+19
+13
+8
+-1
+Não temos isso no estoque - tente a lista (list)!~
+Você não possui esse item.~
+Eu não compro isso... tente outra loja.~
+Estou sem dinheiro em caixa.~
+Voce não pode pagar por isso!~
+Isso lhe custará %d moedas, por favor.~
+Você levará %d moedas por isso!~
+0
+2
+5411
+0
+5528
+-1
+0
+28
+0
+0
+#5413~
+5446
+5447
+5448
+5449
+5450
+5451
+5452
+5453
+5454
+5455
+-1
+1.05
+0.15
+-1
+Desculpe, eu não tenho exatamente esse item.~
+Você poderia me mostrar antes...~
+Eu não compro estes itens.~
+Não vou comprar porque não conseguirei vender depois!~
+Você não pode pagar por isso!~
+Isto lhe custará %d moedas, por favor.~
+Voce levará %d moedas por isso!~
+0
+2
+5413
+0
+5514
+-1
+0
+28
+0
+0
+#5414~
+5456
+5457
+5458
+5459
+5460
+-1
+1.3
+1.0
+-1
+Nunca ouvi falar disso... que tipo de planta é essa ?~
+Eu não compro.~
+Eu não compro.~
+Eu não compro.~
+Se você voltar com mais dinheiro, eu posso pensar em lhe vender isso.~
+São %d moedas... posso embrulhar prá você?~
+Eu não compro.~
+0
+2
+5414
+0
+5515
+-1
+0
+28
+0
+0
+#5415~
+5461
+5462
+5463
+-1
+1.1
+1.0
+19
+-1
+Eu não mato desses nessa estação, desculpe.~
+Eu não compro isso.~
+Eu não compro isso.~
+Eu não compro quando eu não tenho dinheiro.~
+Isso custa dinheiro, algo que você não tem... desculpe.~
+Isso custa %d moedas.~
+Aqui estão %d moedas, obrigado pela compra.~
+0
+2
+5415
+0
+5522
+-1
+0
+28
+0
+0
+#5416~
+5415
+5416
+5417
+5418
+5419
+5420
+5421
+-1
+1.3
+0.5
+9
+-1
+Não existe esse item em minha loja - tente a lista (list)!~
+Você não pode vender o que não possui.~
+Eu só compro armaduras, vá embora!~
+Isso é muito caro prá mim!~
+Você não pode pagar por isso!~
+Isso lhe custará %d moedas, por favor.~
+Você levará %d moedas por isso!~
+2
+2
+5416
+40
+5529
+-1
+0
+28
+0
+0
+#5417~
+5403
+5404
+5405
+5406
+5407
+5408
+5409
+5410
+5411
+5412
+5413
+5414
+5497
+-1
+1.3
+0.4
+5
+-1
+Eu não tenho esse tipo de arma.~
+Você não possui essa arma.~
+Eu só negocio armas.~
+Eu não posso pagar por essa bela arma.~
+Desculpe, sem dinheiro, sem negócios.~
+Isso custa apenas %d moedas.~
+Aqui estão %d moedas por isso.~
+0
+2
+5417
+0
+5536
+-1
+0
+28
+0
+0
+#5418~
+-1
+2.0
+0.5
+19
+-1
+Desculpe amigo, não vendo isso.~
+Por quê não vende algo do que você tem?~
+Não compro desses itens!~
+Não posso pagar o que você me pede por isso!~
+Sem dinheiro, sem compras!~
+Isso custará %d moedas.~
+Aqui estão %d moedas por isso.~
+0
+2
+5418
+0
+5432
+-1
+6
+12
+13
+20
+#5433~
+-1
+1.1
+1.0
+2
+3
+4
+8
+-1
+Não tenho nenhum mas acho que posso encontrar um desses...~
+Você tem isso? De verdade? Deixe me ver!~
+Não estou interessado. Mais alguma coisa?~
+Muito caro pra mim!~
+Talvez você devesse visitar o banco primeiro...~
+Isso custa apenas %d moedas.~
+Eu pagarei %d moedas por isso, obrigado!~
+2
+2
+5433
+8
+5403
+5404
+5405
+5406
+5407
+5408
+5409
+5410
+5414
+5415
+5416
+5417
+5418
+5419
+5420
+5421
+5422
+5424
+5425
+5426
+5427
+5428
+5429
+5430
+5434
+5435
+5436
+5437
+5438
+5439
+5440
+5441
+5442
+5444
+5445
+5446
+5447
+5448
+5449
+5450
+5451
+5452
+5453
+5454
+5455
+5456
+5460
+5461
+5462
+6563
+5464
+-1
+0
+28
+0
+0
+#5446~
+5690
+-1
+1.0
+0.1
+-1
+Desculpe-me, mas eu não tenho isso.~
+Eu não preciso de nada hoje, obrigado.~
+Eu não preciso de nada hoje, obrigado.~
+Eu não preciso de nada hoje, obrigado.~
+Seu dinheiro não é o suficiente!~
+Isso lhe custará %d moedas.~
+Oops - %d um pequeno bug - por favor relate!~
+-1
+2
+5446
+0
+5551
+-1
+6
+12
+13
+24
+#5465~
+3060
+3061
+-1
+1.2
+0.9
+22
+-1
+Desculpe amigo, não tenho esse tipo de embarcação.~
+Ok, mas deixe-me ver antes.~
+Eu só negocio embarcações.~
+Não posso pagar por essa linda embarcação.~
+Essa embarcação é muito cara para você.~
+Aqui está sua embarcação, eu levarei %d moedas de ouro.~
+Você levará %d moedas por isso.~
+0
+2
+5465
+0
+5542
+-1
+6
+22
+0
+0
+#5466~
+5487
+5488
+5489
+-1
+1.2
+0.5
+9
+5
+-1
+Não posso vender o que não tenho, tente a listagem (list)!~
+Você não pode vender o que você não tem!~
+Desculpe, eu não negocio isso.~
+Eu gostaria de comprar, mas não posso pagar.~
+Volte quando você puder pagar!~
+Isso lhe custará %d moedas, obrigado.~
+Eu lhe darei %d moedas por isso!~
+0
+2
+5466
+0
+5544
+-1
+0
+28
+0
+0
+#5479~
+5470
+5471
+5472
+5473
+5474
+-1
+1.2
+1.0
+10
+-1
+Não temos nenhum desses, docinho.~
+Você tem certeza que tem isso? Em qual mão?~
+Não compro desses, querido.~
+Eu sou uma simples empregada -- que tal um presente, lindinho?~
+Talvez depois, quando você tiver mais dinheiro, docinho.~
+Isso custará %d moedas, amorzinho.~
+Aqui estão %d moedas, fofura.~
+0
+2
+5479
+0
+5523
+-1
+7
+17
+0
+0
+#5480~
+5478
+5479
+5480
+5481
+5482
+-1
+1.8
+0.5
+11
+12
+3
+4
+-1
+Desculpe, eu não vendo desses.~
+Por quê você não vende algo que você tenha?~
+Eu não compro isso!~
+Isso é muito valioso para você ir sem ele!~
+Sem dinheiro. Eu matei minha mãe por muito menos.~
+Isso custará %d moedas.~
+Aqui estão %d moedas por isso.~
+0
+2
+5480
+0
+5524
+-1
+0
+12
+13
+20
+#5483~
+5475
+5476
+5477
+-1
+1.3
+1.0
+-1
+Temos muita coisa aqui, que tal você dizer exatamente o que você quer?~
+Eu não compro!~
+Eu não compro!~
+Eu não compro!~
+Você quer beber ou o que? - SEM CRÉDITO!~
+São %d moedas.~
+Oops - %d um pequeno bug - por favor relate!~
+0
+2
+5483
+0
+5538
+-1
+0
+28
+0
+0
+#5484~
+5422
+5423
+5524
+5525
+5526
+5527
+5528
+5529
+5530
+5531
+5532
+5533
+-1
+1.1
+0.5
+9
+-1
+Não temos isso no estoque - tente a lista (list)!~
+Não posso comprar o que você não tem!~
+Desculpe, sem negócios.~
+Eu adoraria comprar, mas sou apenas um subordinado.~
+Volte quando você puder pagar!~
+Isso custará %d moedas, por favor.~
+Eu lhe pago %d moedas por isso!~
+0
+2
+5484
+0
+5537
+-1
+0
+28
+0
+0
+$~

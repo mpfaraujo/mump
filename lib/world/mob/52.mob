@@ -1,0 +1,125 @@
+#5200
+contemplador~
+o poderoso contemplador~
+Você encontra o olhar mortal de um contemplador.
+~
+Ele possui um grande olho central que projeta um raio anti-mágica e dez
+tentáculos com olhos sobre o corpo arredondado, os quais podem fazer tudo
+desde enfeitiçá-lo até lhe desintegrar. Contempladores não são conhecidos por
+sua personalidade.
+~
+abflnoq dhkp -870 S
+25 6 0 1d14+450 6d9+5
+28560 134000
+8 8 0
+#5201
+lâmia besta~
+a lâmia~
+Uma estranha lâmia encontra-se aqui, aguardando sua próxima refeição. 
+~
+Esta é uma criatura com a parte superior do corpo de uma linda mulher mas 
+com a parte inferior de uma fera quadrúpede.  Ela lambe os lábios ao olhar
+para você, ambiciosamente.
+~
+acfgj 0 -1000 S
+12 12 3 1d10+120 2d5+1
+1500 10500
+8 8 2
+#5202
+mímico bau~
+o mímico~
+Um resistente baú está em um dos cantos da sala.
+~
+Um resistente baú de madeira preso com faixas de ferro e uma pesada fechadura
+na frente.
+~
+bqr 0 10 S
+11 10 1 1d20+130 2d7+0
+0 13000
+8 8 0
+#5203
+mímico pedra esqueletos~
+o mímico~
+Dois esqueletos estão esmagados sob uma enorme pedra.
+~
+Uma enorme pedra parece ter sido jogada aqui de alguma forma, já que não 
+existem pedras semelhantes na região.  Dois esqueletos abaixo dela são apenas
+isso, ossos... nenhum farrapo ou nada mais parece estar preso a eles.
+~
+bqr 0 -10 S
+14 7 1 3d15+150 3d5+1
+0 20000
+8 8 0
+#5204
+mímico piso~
+o mímico~
+O piso de pedra desta casa parece ter sido rachado ao meio.
+~
+Que desordem! Você pensa consigo mesmo o que poderia ter causado tamanha 
+destruição.
+~
+bqr 0 -140 S
+11 11 3 2d6+110 2d6+0
+0 10500
+8 8 0
+#5205
+mímico potes pedaços~
+o mímico~
+Alguns pedaços de vaso encontram-se espalhados pelo chão.
+~
+Os fragmentos parecem ter feito parte de um grande vaso de algum local, 
+provavelmente antes da cidade tombar.
+~
+bqr 0 200 S
+11 14 0 1d8+100 2d5+3
+0 9800
+8 8 0
+#5206
+mímico tábuas madeira~
+o mímico~
+Algumas tábuas de madeira estão empilhadas em uma plataforma baixa.
+~
+O simples fato destas tábuas esterem sobre esta plataforma lhe faz acreditar 
+que alguém esteve aqui antes de você...
+~
+bqr 0 0 S
+11 9 0 1d12+110 4d3+1
+0 12000
+8 8 0
+#5207 
+lagarto chifres~
+o lagarto de chifres~
+Um pequeno lagarto com chifres balança sua língua e rasteja bem em sua frente.
+~
+Um pequeno e lindo lagarto -- bem, isso se você gostar de répteis!
+~
+h 0 300 S
+3 17 4 1d14+30 2d4+0
+0 500
+8 8 0
+#5208
+golem pedra~
+o golem de pedra~
+Em um canto você vê um grande golem de pedra, mantendo a guarda.
+~
+É um grande pedaço de rocha que foi mágicamente moldado em uma enorme 
+criatura de pedra. Ele encontra-se aqui ainda guardando a cidade.
+~
+bfilnopqr dfk 800 S
+25 0 -5 6d6+500 4d7+3
+4250 145000
+8 8 0
+#5209
+lâmia besta~
+a lâmia~
+Uma estranha lâmia encontra-se aqui, aguardando sua próxima refeição. 
+~
+Esta é uma criatura com a parte superior do corpo de uma linda mulher mas 
+com a parte inferior de uma fera quadrúpede.  Ela lambe os lábios ao olhar
+para você, ambiciosamente.
+~
+bfg f -500 S
+9 10 3 1d12+120 1d4+5
+1500 7000
+8 8 2
+$

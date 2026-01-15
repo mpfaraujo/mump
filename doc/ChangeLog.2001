@@ -1,0 +1,1080 @@
+                 .v~
+                .(W      ';;'    ';' ,,   ,      ,;;  ';;   ,,
+               /<M.       ;;     ,'  ''  ,;      ''    ;;   ''
+ \~b__________/$@|\--------;;   ,'  ';; ';;'' .,'';.   ;;  ';;  .,'';.-------.
+  >@)$$$$$$$$($( )#H>======';, ,'    ;;  ;;   '' ,;;   ;;   ;;  '' ,;;===----->
+ /_p~~~~~~~~~~\$@|/---------';;;     ;;  ;;   .,' ;;   ;;   ;;  .,' ;;-------'
+               \<M`           ;     ,;;, ';,' ';,';;.',;;, ,;;, ';,';;.'
+                `(B
+__________________`?______________________________[ Modificações no código ]___
+
+-- Jan 01, 2001 - jr
+
+ * clan.c: Comando CLAN MEMBERS.
+
+ * spirits.c: Salvamento dos objetos do jogador.
+
+-- Jan 04, 2001 - jr
+
+ * clan.c, clan.h: Suporte para uma quantidade ilimitada de ranks nos clãs.
+   Ainda existem as 6 posições básicas das quais cada rank recebe um
+   determinado nível de privilégios: apply, novice, member, master, regent,
+   leader.
+   + act.informative.c, cmd.wiz.info.c: Visualização.
+   + cmd.wiz.modify.c: Ajuste (comando SET).
+   + db.c: Configuração.
+
+ * clan.c: Comandos CLAN ADDRANK e CLAN DELRANK para a manutenção dos ranks
+   nos clãs.
+
+-- Jan 05, 2001 - jr
+
+ * text.c: Função strmatch() que irá substituir fnmatch(), para a verificação
+   de strings em patterns (eg: bans).
+   + ban.c, cmd.wiz.util.c: Uso da função strmatch() no lugar de fnmatch().
+
+-- Jan 16, 2001 - jr
+
+ * act.movement.c, act.informative.c: Aviso de DTs foi movido para a função
+   look_at_room(), para que apareça sempre que um personagem se movimentar
+   (independente do método).
+
+-- Jan 17, 2001 - jr
+
+ * db.c, db.h: Mudanças na tabela de áreas.
+   + cmd.wiz.info.c: Comando SHOW ZONES.
+
+ * spells.c, act.movement.c: Mudanças e restrições para a magia Portal.
+   + room.c: Mudanças auxiliares.
+
+ * bxfile.c, clan.c: Uso do módulo bxFile para salvar/carregar informações
+   dos clãs.
+
+ * clan.c: Mensagens pelo CLAN SAY aparecem durante um SWITCH.
+
+ * clan.c: Comando CLAN DONATE, para doação de objetos para a sala de doações
+   do clã.
+
+ * clan.c, clan.h: Comandos CLAN HISTORY e CLAN SET HISTORY, para a edição da
+   história do clã.
+   + editor.c, editor.h: Configuração do Editor.
+
+-- Jan 18, 2001 - jr
+
+ * Adaptações para a instalação do VitaliaMUD em um repositório CVS.
+
+-- Jan 19, 2001 - jr
+
+ * struct.h, constants.c: Flag ROOM_HEAL para salas que possuem poder de
+   cura.  Casas não possuem mais este poder, a menos que possuam esta flag.
+   + limits.c: Obediência à nova flag.
+
+ * color.c: Melhoria do código de processamento de cores.
+
+ * object.c: Função count_objects() para contagem recursiva de objetos.
+
+ * house.c, house.h, act.item.c: Casas privadas e de clãs só podem conter um
+   máximo de 100 objetos.
+
+ * house.c: Deuses podem entrar em casas de clãs.
+
+-- Jan 21, 2001 - jr
+
+ * list.h: Sistema de doubly-linked lists via macros (agora o VitaliaMUD tem
+   3 sistemas de dll ao mesmo tempo... :-P)
+
+ * boards.c, boards.h: Sistema de quadros totalmente refeito. Suporte para
+   quadros de clãs. Gravação/leitura das informações dos quadros e das
+   mensagens usando bxFile.
+   + editor.c, editor.h: Configuração do Editor.
+   + db.c, filepath.h: Carregamento, novos arquivos.
+   + spec_assign.c: Specials de quadros são atribuídos automaticamente durante
+     o carregamento.
+   + cmd.wiz.system.c: Salvamento dos quadros no comando SAVEALL.
+
+ * comm.c: Salvamento de todos os personagens, clans, quadros, bans, casas no
+   encerramento do MUD.
+
+-- Jan 23, 2001 - jr
+
+VitaliaMUD v0.10.4 liberado.
+
+-- Jan 27, 2001 - jr
+
+ * sysdep.h: Compatibilidade para printf's que possuem o formato de separador
+   de milhares.
+   + act.informative.c, clan.c, spells.c, spec_procs.c, stats.c:
+     Uso de separadores de milhares.
+
+ * clan.c: CLAN MEMBERS disponível para Deuses (LVL_DEMIGOD).
+
+ * clan.c: CLAN WHO não mostra os membros solicitantes para os jogadores
+   solicitantes.
+   + act.informative.c: Solicitantes não aparecem mais no WHO.
+
+ * db.c: Corrigido bug que fazia o comando RELOAD carregar a história do MUD
+   no lugar do CLAN POLICY.
+
+ * spells.c: Magia summon não permite convocar os mobs que possuírem flag
+   MOB_STAY_ZONE para fora de suas áreas.
+
+ * spells.c: Magia portal não pode ser lançada em mobs que possuírem a flag
+   MOB_NOSUMMON.
+
+ * util/plreport.c: Pequeno aperfeiçoamento do utilitário plreport.
+
+-- Jan 30, 2001 - jr
+
+ * util/proccolor.c: Utilitário proccolor agora é separado do MUD, e não tem
+   limite de tamanho.
+
+-- Jan 31, 2001 - jr
+
+ * tudo: Arquivo common.h, criado para simplificar os módulos que compõe o
+   código do MUD.
+
+ * editor.c: Retirado o limite de tamanho do editor.
+
+ * clan.h: Elevado o limite de tamanho para a história do clã para 12288
+   bytes.
+
+ * text.c: Função strformat() agora manipula corretamente os códigos de cores.
+
+ * utils.c: Troca das antigas funções str_dup(), str_cmp() e strn_cmp() por
+   macros para as funções corretas da libc.
+   + compat.c, compat.h: Implementação de funções de compatibilidade strdup(),
+     strcmp(), strncmp(), strcasecmp() e strncasecmp().
+
+ * utils.c: Função bufncat(), que funciona como a bufcat(), mas só adiciona
+   n caracteres ao buffer.
+
+-- Feb 01, 2001 - jr
+
+ * text.c, text.h: Melhorias na função gauge.
+
+-- Feb 11, 2001 - jr
+
+ * Os últimos 10 dias foram dedicados à uma completa reestruturação do
+   código fonte do MUD, para organizá-lo.  Foram muitas as mudanças para
+   relatá-las aqui, mas pode-se citar principalmente: o desmembramento do
+   comm.c (socket.c, descriptor.c, main.c, signals.c) e do structs.h
+   (character.h, descriptor.h, object.h, room.h, common-structs.h).
+
+-- Feb 27, 2001 - jr
+
+ * gen-query.c, gen-query.h: Implementação de sistema de procura de dados,
+   genérico, adaptável a salas, objetos e monstros, usando uma sintaxe comum
+   a todos, e permitindo a criação de poderosas ferramentas de busca.
+
+ * rlist.c: Comando RLIST, que permite a procura das salas na estrutura de
+   salas do MUD, usando o gen-query.
+
+ * olist.c: Comando OLIST, para procura de objetos, usando o gen-query.
+
+-- Mar 04, 2001 - jr
+
+ * mlist.c: Comando MLIST, para procura de monstros, usando o gen-query.
+
+ * cmd.wiz.info.c, db.c: Mudança do comando VNUM, servindo de wrapper para
+   OLIST e MLIST.
+
+ * room.c: Mobs não são mais afetados pela flag PRIVATE das salas.
+   + cmd.wiz.modify.c: Verificação no comando SWITCH.
+
+-- Mar 08, 2001 - jr
+
+ * Reestruturação do sistema de Spec-Procs.
+
+-- Mar 18, 2001 - jr
+
+ * Terminada a implementação de reencarnação para imortais.
+
+-- Mar 31, 2001 - jr
+
+ * Corrigido bug em que os jogadores renascidos não recebiam mana, e o
+   cálculo de mana necessária dando valores absurdos.
+
+-- Apr 01, 2001 - jr
+
+VitaliaMUD v0.11.0 liberado.
+
+-- Apr 01, 2001 - jr
+
+ * boards.c: Jogadores com a flag NOSHOUT (mute) não podem escrever nos
+   quadros.
+
+ * modify.c: Page_string interpreta o código 0x0C (linefeed) nos arquivos,
+   forçando uma quebra de página imediata.
+
+ * spells.c: Corrigido bug da magia locate object que mostrava objetos que
+   não podiam ser vistos pelo personagem que lançava a magia.
+
+VitaliaMUD v0.11.1 liberado.
+
+-- Apr 02, 2001 - jr
+
+ * room.c, room.h, db.c: Implementado sistema de atalhos para salas, para o
+   uso com os comandos GOTO, AT, e TELEPORT.  Agora é possível usar "GOTO
+   MIDGAARD" ao invés de "GOTO 3001".
+
+-- Apr 06, 2001 - jr
+
+ * house.c, house.h: Nova reestruturação do sistema de casas. Agora é possível
+   definir o posto mínimo necessário, dentro do clã, para entrar em uma casa
+   de clã. Também há a possibilidade de criação de casas sem salvamento.
+
+-- Apr 07, 2001 - jr
+
+ * spirits.c, spells.c: Magia ressurect funciona no corpo do jogador se este
+   estiver no jogo.
+
+ * Grandes mudanças para o uso de apenas um par de cross-pointers entre
+   personagens para MOUNT e SEIZE. Comando MOUNT ainda está desativado.
+   Nova habilidade MOUNT, para ser usada com o comando MOUNT.
+
+ * Nova habilidade BACKFLIP, usando os mesmos cross-pointers usados para
+   MOUNT e SEIZE.
+
+-- Apr 08, 2001 - jr
+
+ * object.c: Capacidade para "modificar" objetos instantaneamente (função
+   objChange).
+
+ * special.c, special.h: Novos eventos de spec-procs implementados.
+   + act.item.c: Triggers para estes eventos.
+
+ * spells.h, spell_parser.c, magic.c: Nova magia 'fire storm' (apenas objetos).
+
+ * spec_procs.c: Nova spec-proc de teste que usa a capacidade de transformar
+   objetos.
+
+ * magic.c: Efeito real para a magia bless em armas.
+
+VitaliaMUD v0.11.2 liberado.
+
+-- Apr 19, 2001 - jr
+
+ * autotext.c, db.c: Sistema de carregamento dinâmico e recarregamento
+   automático dos textos do MUD (motd, policies, etc).
+
+-- Apr 21, 2001 - jr
+
+ * clan.c, db.c: Pequenas melhorias no sistema de clãs.  Uso das dlls baseadas
+   em macros.
+
+ * room.h, db.c: Adicionado suporte a limite de objetos para salas.
+   + act.item.c: Respeito aos limites.
+
+ * interpreter.c: Implementado escolha dos atributos do personagem no
+   momento da criação e da reencarnação.
+   + descriptor.c: Prompt.
+
+-- May 01, 2001 - jr
+
+ * cmd.wiz.modify.c: Ajuste de horas de jogo dos personagens.
+
+ * cmd.wiz.player.c: Comando CATCH melhorado. Agora é possível usar comandos
+   como: catch 2.pao rasmussen; catch 5 espada rasmussem; catch all.chave
+   rasmussen; catch all rasmussen.
+   + handler.c: Pequenas mudanças necessárias.
+
+ * (-)osearch.c, interpreter.c: Remoção do antigo comando OSEARCH, que havia
+   tornado obsoleto com a implementação do OLIST.
+
+-- May 02, 2001 - jr
+
+ * character.h: Mortos devem poder ver outros mortos.
+
+ * informative.c: Ocultar objetos que não possuam descrições de salas.
+
+ * db.c, interpreter.c, cmd.wiz.modify.c, descriptor.c: Não permitir a
+   contagem de tempo dos personagens linkless.
+
+ * db.c: Quando o jogador sair do jogo no interior de uma casa, voltar no
+   mesmo lugar, mesmo se houver passado mais de uma hora desde que saiu.
+
+ * descriptor.c: Não permitir que o MUD reutilize o mesmo número para um
+   segundo descriptor.
+
+ * signals.c: Forçar o fechamento do MUD ao receber o segundo sinal SIGINT
+   ou SIGTERM.
+
+ * spirits.c: Impedir que um espírito sendo ressucitado seja enviado para
+   uma sala que não seja permitido.
+
+ * cmd.wiz.system.c: Comando DC agora pode receber o nome do jogador conectado
+   à conexão que se deseja interromper. Também pode interromper todas as
+   conexões de um determinado jogador de uma só vez.
+
+-- May 03, 2001 - jr
+
+ * db.c, room.h: Divisão das áreas em sub-áreas.
+
+ * character.c: Sistema de broadcasting: Todas as mensagens que são mostradas
+   em uma sala podem também ser mostradas em todas as outras salas da mesma
+   sub-área.
+   + room.h, constants.c: Flag ROOM_BCAST.
+
+ * fight.c: Sistema de arenas: Uma flag especial para a sala impede que os
+   jogadores se tornem ASSASSINOS ao se atacarem.
+   + room.h, constants.c: Flag ROOM_ARENA.
+
+ * special.c, special.h: Evento Look para salas.
+   + informative.c: Suporte ao evento Look.
+
+ * spec_procs.c: Special "show-arena" para ser usado nas arquibancadas da
+   arena.
+
+-- May 04, 2001 - jr
+
+ * act.informative.c: Indicação do número de encarnações de cada jogador no
+   WHO.
+
+ * boards.c, cmd.wiz.show.c: Comando SHOW BOARDS, para listar todos os quadros
+   definidos no MUD.
+
+-- May 05, 2001 - jr
+
+ * (+)autowiz.c, config.c: Remoção do utilitário externo "autowiz", que era
+   usado para a atualização das listagens de Deuses e Imortais, e foi
+   substituído por uma função que realiza o mesmo serviço internamente.
+   + db.c, limits.c: Uso do novo autowiz.
+
+ * descriptor.c, descriptor.h: Timeout mais preciso para conexões.
+   + main.c: Controle do timeout.
+   + cmd.wiz.info.c: Alteração do comando USERS.
+
+ * stats.c: Terminados os dois últimos módulos que faltavam para completar
+   o sistema de estatísticas (SHOW NEWSTAT).
+   + main.c, interpreter.c: Uso dos módulos.
+
+ * main.c, main.h: Sistema de programação e agendamento de tarefas
+   (TaskSchedule).
+   + cmd.wiz.show.c: Comando para mostrar as tarefas agendadas.
+
+ * ban.c, db.c: Sistema de bans agora usa o TaskSchedule para agendar a
+   verificação dos bans que devem expirar.
+
+ * main.c: Compensação de tempo quando o MUD fica parado, ou é interrompido
+   momentaneamente.
+
+-- May 08, 2001 - jr
+
+ * fight.c, act.offensive.c: Comando CONSIDER reformulado, mais inteligente e
+   preciso, pois simula um real combate para predizer os resultados da luta.
+   Ainda não oferece resultados de acordo com o afetamento de algumas magias,
+   como 'stoneskin', 'fireshield' e 'sanctuary'.
+
+-- May 10, 2001 - jr
+
+ * descriptor.c, socket.c, main.c: Melhor descrição das quedas das conexões,
+   estilo IRC.
+
+-- May 15, 2001 - jr
+
+ * character.c, limits.c, interpreter.c, act.informative.c: Mudanças nas
+   regras de reencarnações.
+
+-- May 16, 2001 - jr
+
+ * act.informative.c: Aperfeiçoamento do comando WHO. Não há mais redundância,
+   e a formatação se tornou especialmente inteligente.  Novas funcionalidades,
+   paging, etc...
+   + interpreter.c, color.c, clan.c: Pequenas mudanças.
+
+-- May 17, 2001 - jr
+
+ * act.offensive.c, character.c: Corrigido defeito nas habilidades backstab e
+   backflip que permitiam o uso seguido de vários backstabs por backflip.
+
+ * color.c: Aperfeiçoamento do sistema de cores. Melhor controle sobre a
+   criação da saída, performance, filtragem de cores de outros jogadores.
+   + interpreter.c, act.other.c, act.informative.c: Comando STRIPCLR.
+
+VitaliaMUD v0.11.3 liberado.
+
+-- May 21, 2001 - jr
+
+ * character.h: Visibilidade seletiva para os Deuses, permitindo aos deuses
+   ficarem visíveis apenas para os personagens que estiverem na mesma sala,
+   continuando invisíveis (de acordo com o nível de invisibilidade) para os
+   outros personagens do jogo.
+   + cmd.wiz.util.c: Comando APPEAR.
+   + descriptor.c: Prompt.
+
+-- May 25, 2001 - jr
+
+ * clan.c: Novo comando CLAN MAIL que permite enviar um mudmail para todos os
+   membros de um determinado posto, de um determinado clã.
+   + editor.c: Suporte no Editor.
+
+ * clan.c: Aperfeiçoamento do CLAN MEMBERS, usando o índice de jogadores para
+   carregar apenas os jogadores necessários para a contagem. Ganho de
+   performance médio superior a 100%.
+
+-- May 27, 2001 - jr
+
+ * clan.c: Não há mais risco de perda de objeto para o comando CLAN DONATE.
+
+ * clan.c: Funções is_clan_room() e is_clan_donate() para identificar se uma
+   determinada sala é a sala de doações ou sala de entrada de um clã.
+
+ * cmd.wiz.player.c: Correção do comando ADVANCE, que não funcionava
+   corretamente quando era usado para rebaixar alguém.
+
+ * act.comm.c: Aperfeiçoamento do comando CHANNEL.
+
+-- May 30, 2001 - jr
+
+ * descriptor.c: Sistema de registro de conexões no estilo WTMP.
+   + defs.h, filepath.h: Novas definições e arquivos.
+   + interpreter.c, db.c, main.c: Registro de conexões no sistema.
+   + cmd.wiz.info.c: Aperfeiçoamento do comando LAST, incluindo o suporte a
+     consultas ao banco-de-dados WTMP.
+
+ * utils.c, cmd.wiz.info.c: Suporte a procura por IPs nos comandos LAST e
+   PLRLIST.
+
+-- Jun 01, 2001 - jr
+
+ * color.c: Novo aperfeiçoamento do sistema de cores. Controle sobre as
+   mudanças de cores feitas em mensagens enviadas para os canais do MUD,
+   para que a cor escolhida pelo jogador não sobreponha a cor padrão da
+   mensagem, definida pelo MUD. Essa característica foi implantada usando
+   os mesmos códigos &[ e &] usados pela filtragem de cores, implementada
+   dia 17 de maio.
+
+ * descriptor.c, interpreter.c: Suporte a diferentes tipos de terminais.
+   + color.c: Um terminal do tipo DOSANSI foi criado para transpor os bugs
+     de versões antigas do zMud com relação às cores.
+   + act.informative.c: Comando para ajustar o tipo de terminal.
+
+ * descriptor.c, interpreter.c: Ajuste do título da janela dos jogadores que
+   usam XTerm.
+
+ * main.c, db.c, objsave.c: Remoção da limpeza de arquivos de objetos em todo
+   boot do MUD.
+
+-- Jun 04, 2001 - jr
+
+ * cmd.wiz.comm.c: Suporte à '\' nos comandos WIZNET, ECHO e GECHO, permitindo
+   criar quebras-de-linhas no resultado destes comandos.
+
+-- Jun 05, 2001 - jr
+
+ * spell_parser.c: Possibilidade de usar o comando CAST sem a necessidade de
+   envolver o nome da magia entre aspas simples.
+
+-- Jun 06, 2001 - jr
+
+ * limits.c, fight.c, spells.h: Personagens podem morrer de fome ou sede.
+
+-- Jun 10, 2001 - jr
+
+ * autotext.c, utils.h: Possibilidade de uso de textos estruturados em partes.
+   + act.informative.c: NEWS, HANDBOOK, POLICY e CLAN-POLICY passam a ser
+     estruturados em partes.
+   + interpreter.c, clan.c: Modificações para apontar para do_int_ps.
+
+ * handler.c, handler.h: Função comp_isname(), que tem o mesmo efeito da
+   single_isname(), porém, sempre aceita abreviações, e completa o texto com
+   o nome encontrado.
+
+-- Jun 16, 2001 - jr
+
+ * descriptor.c: Corrigido bug que fazia o MUD cair quando um deus usando
+   SWITCH perdia a conexão, deixando o mob/jogador vítima do SWITCH apontando
+   para um Descriptor que não mais existia.  Este bug é originário do
+   CircleMUD.
+
+-- Jun 20, 2001 - jr
+
+ * cmd.wiz.show.c: Comando SHOW SWITCH, que mostra todos os imortais que
+   estiverem encarnados nos corpos de monstros ou de outros jogadores.
+
+ * clan.c: Comando CLAN DEBIT, para o débito de determinadas quantias em
+   moedas da conta bancária de um clã.
+
+ * handler.c: Preferência para nomes não abreviados. Isso elimina uma grande
+   quantidade de problemas com nomes de personagens, principalmente. A função
+   isname() retorna valores diferentes para quando encontra parte da palavra e
+   para quando encontra a palavra inteira.
+   + informative.c, act.movement.c: Adaptações para o uso no novo isname().
+   + act.informative.c: WHERE de imortais mostra os personagens e objetos
+     na mesma ordem que o isname() processa.
+
+-- Jun 24, 2001 - jr
+
+ * cmd.wiz.util.c: Pequenas correções no comando NOTE.
+
+-- Jun 25, 2001 - jr
+
+ * clan.c: Adição da função clan_act(), para substituir o antigo send_to_clan()
+   que, entre outros problemas, revelava a presença de personagens invisíveis.
+   Alteração das várias funções para usar essa nova função.
+
+-- Jul 10, 2001 - jr
+
+ * mail.c, editor.c: Novo sistema de inteligente de MudMails.
+
+-- Jul 14, 2001 - jr
+
+ * Várias pequenas mudanças e correções.
+
+-- Jul 16, 2001 - jr
+
+ * cmd.wiz.modify.c: Aperfeiçoamento do comando SKILLSET. Agora é possível
+   ajustar as flags de cada skill.
+
+ * cmd.wiz.modify.c: Comando PURGE refeito, correção de bug que impedia
+   desintegrar objetos nas salas.
+
+-- Jul 18, 2001 - jr
+
+ * room.h, db.c: Mudança da forma como o tipo das saídas das salas é
+   representado no arquivo de salas. O campo agora é um campo de flags. Houve
+   um cuidado especial para que o formato antigo continuasse compatível com o
+   formato novo, como foi descrito na referência de criação de salas.
+
+-- Jul 19, 2001 - jr
+
+ * fight.c: Corrigido bug que não mostrava a mensagem de falha para a magia
+   fireshield.
+
+ * spells.h, spell_parser.c, fight.c: Nova habilidade 'envenom'.
+   + act.other.c: Comando ENVENOM.
+   + class.c: Inicialização da habilidade.
+
+ * room.c, handler.c: Possibilidade do jogador cair através de várias salas
+   quando perder a habilidade de voar. O jogador pode não morrer, mas levar
+   sérios danos resultantes da queda.
+
+-- Jul 21, 2001 - jr
+
+ * room.c: Quando um Imortal tenta ir para uma sala onde é necessário voar, e
+   não estiver voando, o mud o fará voar automaticamente.
+
+-- Jul 23, 2001 - jr
+
+ * ban.c: Pequenas melhorias no sistema de banimentos. Forma de se desabilitar
+   um banimento.
+   + utils.c: Funções auxiliares.
+
+ * main.c, main.h: Variáveis globais circle_restrict e circle_open foram
+   incorporadas à estrutura 'mud'.
+   + ban.c, cmd.wiz.system.c: Mudanças relativas.
+
+ * main.c, main.h: Variáveis globais weather_info e time_info foram
+   incorporadas à estrutura 'mud'.
+   + todo o resto: Mudanças relativas.
+
+-- Jul 29, 2001 - jr
+
+ * act.movement.c: Deuses podem acordar jogadores meditando... :-P
+
+-- Aug 04, 2001 - jr
+
+ * interpreter.c, character.c: Limite para a escolha de atributos.
+   + descriptor.c: Prompt.
+
+ * house.c, house.h: Controle do limite de objetos nas casas.
+
+VitaliaMUD v0.11.4 liberado.
+
+-- Aug 12, 2001 - jr
+
+ * Pequenas mudanças.
+
+VitaliaMUD v0.12.0 liberado.
+
+-- Aug 12, 2001 - jr
+
+ * main.c, common.h: v0.12.1.
+
+ * mail.c: Corrigido bug que errava os nomes dos remetentes dos MudMails na
+   conversão dos arquivos.
+
+ * limits.c: Não pode haver fome e sede em salas FROZEN...
+
+ * interpreter.c: Comandos INCOMERS, APPROVE e REJECT passam para LVL_GRGOD.
+
+ * fight.c: Não deve fugir quando o dano se dá no próprio jogador.
+
+VitaliaMUD v0.12.1 liberado.
+
+-- Aug 13, 2001 - jr
+
+ * main.c, common.h: v0.12.2.
+
+ * descriptor.c, interpreter.c: Correção de pequenos bugs no sistema WTMP.
+
+-- Aug 18, 2001 - jr
+
+ * main.c, main.h: O número de construção (build) foi removido, uma vez que
+   a forma como o código é organizado em versões foi alterada.
+   + descriptor.c, act.informative.c: Alterações necessárias.
+
+ * house.c, house.h: Pequenas melhorias no sistema de casas.
+
+VitaliaMUD v0.12.2 liberado.
+
+-- Aug 19, 2001 - jr
+
+ * main.c, common.h: v0.12.3.
+
+ * fight.c: Correção de bug no comando CONSIDER que causava divisão por zero
+   em alguns casos.
+
+ * common.h, main.h, main.c: Para evitar de ter que mudar em 2 lugares o
+   número da versão do MUD sempre que ela mudar, pequenas alterações foram
+   feitas. Agora só a constante MUD_VERSION no arquivo common.h precisa ser
+   alterada.
+   + act.informative.c: Comando VERSION.
+   + descriptor.c: Sistema WTMP.
+
+-- Aug 22, 2001 - jr
+
+ * utils.c, utils.h: Função getline() agora possui proteção contra buffer
+   overrun.
+   + ban.c, character.c, clan.c, email.c, mail.c: Adaptação para o novo
+     protótipo da função getline().
+
+-- Sep 20, 2001 - jr
+
+ * object.h, character.h, act.item.c, constants.c: Adicionadas as posições
+   "rosto" e "nariz" para o personagem.
+
+ * room.h, act.movement.h, interpreter.c: Novo comando TOC (KNOCK) para
+   bater em portas.
+
+-- Sep 30, 2001 - jr
+
+ * character.c: Ao transcender, o jogador não perde mais seu grupo. Isso evita
+   que o MUD caia.
+
+ * act.offensive.c: Corrigido wait-state da habilidade bash.
+
+ * cmd.wiz.player.c: Comando FORCE silencioso.
+
+ * fight.c: skill_message prioriza mensagem de ataque.
+
+VitaliaMUD v0.12.3 liberado.
+
+-- Oct 01, 2001 - jr
+
+ * interpreter.c: Corrigido pequeno bug na interpretação de atalhos (aliases),
+   que adicionavam um espaço a mais antes da substituição de "$*".
+
+-- Oct 04, 2001 - jr
+
+ * ban.c: Pequena correção na procura por mobs com nomes parecidos com os do
+   novo jogador.
+
+ * common-structs.h, db.c, handler.c, object.c: Novo contador de objetos para
+   corrigir a contagem de objetos (não contar objetos guardados em casas).
+
+ * spec_procs.c, spec_assign.c, class.c: Pequena correção na specproc dos
+   guardiões das guildas.
+
+ * utils.c: Menos objetos para os novos jogadores.
+
+ * cmd.wiz.show.c: Novos comandos SHOW OBJINDEX e SHOW MOBINDEX para consultas
+   ao índice de objetos e mobs, incluindo o número de objetos carregados.
+
+ * act.informative.c: Opção para o comando WHO mostrar apenas jogadores que já
+   reencarnaram.
+
+-- Oct 07, 2001 - jr
+
+ * utils.c: sprintbit e sprinttype foram levemente aperfeiçoados.
+
+ * act.offensive.c: Correção da habilidade backflip/backstab, que não bloque-
+   ava o jogador durante os três turnos depois de realizar o backstab.
+
+ * class.c, constants.c, fight.c, spell_parser.c: Nova habilidade NIGHTHAMMER.
+   + act.informative.c: Informação no comando SCORE.
+
+ * cmd.wiz.info.c: THAC0 agora é mostrado no comando STAT.
+
+ * cmd.wiz.show.c, house.c: Comando HCONTROL LIST melhorado.
+
+ * interpreter.c: Jogadores apagados, com flag NODELETE não podem ser sobre-
+   escritos.
+
+ * spell_parser.c: Correção das mensagens de lançamento de magias, que não
+   eram transmitidas em salas com a flag BROADCAST.
+
+VitaliaMUD v0.12.4 liberado.
+
+-- Oct 09, 2001 -- jr
+
+ * character.c, interpreter.c: Jogadores não perdem mais seus objetos ao
+   transcenderem. A perda acontece quando eles renascem.
+
+ * act.item.c: Jogadores transcendidos não podem mais soltar objetos ou
+   dinheiro.
+
+ * bxfile.c: Correção de bug com o uso do setlocale().
+
+-- Oct 10, 2001 -- jr
+
+ * fight.c: Implementação da magia protection from evil.
+
+-- Oct 12, 2001 -- jr
+
+ * autotext.c, act.informative.c, interpreter.c: Arquivo INFO passa a ser um
+   arquivo de partes.
+
+-- Oct 13, 2001 -- jr
+
+ * spells.c: Adição de um Warning na magia ressurect, para tentar rastrear
+   um possível bug.
+
+-- Oct 15, 2001 -- jr
+
+ * util/purgewtmp.c: Novo utilitário, para limpeza do arquivo de registros
+   WTMP.
+
+ * act.movement.c: Limpeza automática de DTs após a queda das vítimas.
+
+-- Oct 18, 2001 -- jr
+
+ * spell_parser.c, spells.c: Correção de vários bugs em magias, que não
+   verificavam a existência de seus alvos.
+
+-- Oct 23, 2001 -- jr
+
+ * interpreter.c, cmd.wiz.player.c: Novo comando DEBIT para debitar uma
+   determinada quantia da conta bancária de um jogador.
+
+-- Oct 27, 2001 -- jr
+
+ * cmd.wiz.info.c, spirits.c, spells.c: Mudanças na magia ressurect, e
+   melhorias no comando ressurect de Deuses.
+
+-- Oct 28, 2001 -- jr
+
+ * spell_parser.c: Algumas vezes eu tenho ódio do pessoal do CircleMUD...
+   Corrigido "bug" que fazia com que uma magia de área em uma staff fosse
+   lançada uma vez para cada personagem na sala. Parece que era justamente
+   essa a intenção do pessoal que fez o código... dá para entender?
+
+ * spells.c: Magia summon não funciona se a vítima estiver lutando.
+
+ * magic.c: Limite para a magia improved armor.
+
+-- Nov 02, 2001 -- jr
+
+ * clan.c: Permissão para ajustar salas NOWHERE para clã.
+
+ * mail.c: Removido código que era usado para converter os arquivos do antigo
+   sistema de mudmails para o novo (Mailer), já que todos os arquivos de
+   mudmails foram convertidos.
+
+ * alias.c, interpreter.c: Reestruturação de todo o sistema de alias, pois o
+   anterior (mais uma desagradável herança do CircleMUD) era mal feito e
+   estava causando problemas.
+   + db.c, handler.c: Pequenas adaptações.
+
+ * cmd.wiz.modify.c: Corrigida a perdados arquivos de EText e MudMail quando
+   um personagem muda de nome (comando SET NAME).
+
+ * spec_procs.c: Limite para compra de pets. Creio que não ficou muito seguro.
+   Provavelmente eu retornarei nesse ponto em breve.
+
+-- Nov 03, 2001 -- jr
+
+ * limits.c, class.c: Mudanças relativas ao uso de magias para os jogadores
+   que reencarnam.
+
+-- Nov 04, 2001 -- jr
+
+ * cmd.wiz.modify.c: Comando SET PLAYER TRNS, para ajustar a flag TRNS em
+   jogadores, útil para fazer testes, principalmente.
+
+ * object.c, informative.c: Alteração da ordem que os objetos equipados são
+   mostrados nos comandos EQUIPMENT e LOOK.
+
+VitaliaMUD v0.12.5 liberado.
+
+-- Nov 08, 2001 -- jr
+
+ * utils.c, handler.c: IDs de objetos, mobs, descrições, portas e clãs são
+   gravadas sem os acentos e sinais gráficos. A comparação será feita usando
+   palavras limpas de acentos, como "estatua", "pao" e "portao". Os IDs nos
+   arquivos de dados podem ser fornecidos da maneira mais conveniente
+   (incluindo com sinais) que o MUD faz a conversão durante o carregamento.
+   Os comandos devem tratar a entrada recebida do jogador antes de efetuar a
+   procura, ou de usar a função isname(). De brinde, isso resolve o problema
+   do comando "drink água".
+   + db.c: Adaptação da garga de objetos, monstros e salas.
+   + autotext.c: Adaptação do sistema de textos.
+   + clan.c: Adaptação do sistema de clãs. Agora clãs podem ter acentos no
+     nome (como "Númenor") que os jogadores podem acessar da mesma forma que
+     os objetos (tanto com quanto sem sinais).
+   + (tudo): Adaptação de outras partes do MUD que usam isname().
+
+-- Nov 09, 2001 -- jr
+
+ * *.h: Mudança da forma como as flags são escritas, para evitar problemas de
+   incompatibilidade entre compiladores, e simplificar a escrita. O sistema de
+   armazenamento também foi alterado, de #define para enum {}.
+
+-- Nov 10, 2001 -- jr
+
+ * db.c, utils.c: Como agora não há mais a necessidade de escrever os nomes
+   dos objetos, monstros, etc em duplicidade, foi implementado uma pequena
+   função que verifica os nomes e avisa se forem escritos em duplicidade.
+   Essa verificação só ocorre quando o MUD é executado com o parâmetro "-c".
+
+-- Nov 11, 2001 -- jr
+
+ * house.c: Comando HCONTROL RENTAL, para a cobrança das mensalidades das
+   casas mais facilmente.
+   + character.c: Função load_offline_char_by_id().
+
+ * alias.c: Correção de bugs no sistema de alias.
+
+VitaliaMUD v0.12.6 liberado.
+
+ * A partir de agora, Marcos Paulo Araujo (Boromir) e Ana Carolina Cyrino
+   (Nemesis) participam da programação do MUD.
+
+-- Nov 17, 2001 -- mp, ac
+
+ * Adição da classe druida.
+   + character.h, class.c, constants.c: Tabelas e informações sobre a classe
+     druida.
+   + limits.c: Recuperação de Magia.
+   + spec_assing.c: Guildas e mestres.
+
+-- Nov 27, 2001 -- mp, ac
+
+ * Magias da classe druida.
+
+-- Nov 27, 2001 -- jr
+
+ * act.informative.c: Comando SCORE melhorado.
+   + character.c: pc_class_names[][], que é usado pelo SCORE.
+
+-- Nov 28, 2001 -- jr
+
+ * spells.c: Checagem para as magias portal e teleport.
+
+ * character.c: Correção de bug que ignorava o tempo de jogo do jogador em
+   determinadas circunstâncias.
+
+ * class.c: Classes não são mais restritas a ter apenas habilidades ou apenas
+   magias.
+   + spec_procs.c: Alteração para o comando practice, que agora também separa
+     a listagem de habilidades de magias.
+
+ * act.informative.c: Uso de macro para simplificar programação de frases com
+   diferenciação de número (Você vê n jogador/jogadores).
+
+-- Nov 29, 2001 -- jr
+
+ * descriptor.c, main.c: Pré-implementação para detecção de suporte a cores.
+   + constants.c: Novos STATEs.
+
+ * log.c: Função hexdump(), para ajudar a encontrar defeitos.
+
+-- Dec 08, 2001 -- jr
+
+ * db.c, room.c, room.h: Início da implementação de cidades-lar.
+   + cmd.wiz.show.c: Comando SHOW HOMETOWNS.
+   + cmd.wiz.info.c: Comando STAT PLAYER aperfeiçoado.
+   + character.h: Pointer para a cidade-lar.
+   + handler.c: Salas especiais.
+   + spec_procs.c: SpecProc RECALL.
+   + spells.c: Magia 'word of recall'.
+
+ * mail.c: Pequeno bug no Mailer que não salvava o arquivo de mensagens quando
+   se usava o comando CLEAR.
+
+-- Dec 10, 2001 -- jr
+
+ * Mais uma parte da implementação de cidades-lar.
+   + cmd.wiz.modify.c: Comando SET PLAYER HOMETOWN implementado.
+   + cmd.wiz.util.c: Comandos GOTO, AT e TELEPORT.
+   + act.informative.c: Comando EXITS atualizado.
+   + act.movement.c: Comandos de movimento atualizados.
+   + act.item.c: Comando DONATE atualizado.
+   + fight.c, spells.c, spirits.c, room.c: Correção da sala de ressurreição.
+   + main.c: Parâmetros "donation" e "ressurect" da configuração não existem
+     mais.
+   + descriptor.c, interpreter.c: Seleção da cidade-lar na criação do
+     personagem.
+
+ * clan.c: Listagem do comando CLAN MEMBERS em ordem de posição.
+
+ * Flag DOOR_HIDDEN passa a ter (algum) efeito. Portas com essa flag se torna
+   invisível quando estiver fechada. Ainda é possível detectar a presença de
+   uma porta fechada tentando caminhar em sua direção.
+   + act.informative.c: Comando EXITS.
+   + informative.c: Autoexits.
+
+ * room.h, constants.c: Flag de área ZONE_NOLOAD, para evitar que jogadores
+   entrem no jogo em determinadas áreas. Quando um jogador digita QUIT em uma
+   área com a flag NOLOAD, ele será mandado devolta para sua sala inicial
+   quando retornar ao jogo, a menos que tenha a flag LOADROOM.
+   + interpreter.c: Verificação na opção 1 do menu inicial.
+   + cmd.wiz.modify.c: Comando PLRLOAD.
+
+ * boards.c: Limite de mensagens para quadros.
+
+-- Dec 12, 2001 - jr
+
+ * cmd.wiz.modify.c: Pequeno bug no comando SET FILE.
+
+ * clan.c: Comandos CLAN ENROLL e CLAN KICK agora podem ser usados para
+   matricular ou retirar membrom mesmo que eles não estejam presentes
+   (online). O fato de jogadores comuns terem acesso à carga de personagens
+   offline me preocupa um pouco, mas os comandos parecem seguros.
+
+-- Dec 15, 2001 - jr
+
+ * spells.c: Correção de alguns bugs da magia vampiric touch.
+
+ * obj_save.c: Remoção das SpecProcs de recepcionistas.
+   + spec_procs.c: Registro.
+   + spec_assing.c: Atribuição.
+
+ * clan.c: Flag LOCKMEM para clãs, para impedir que membros deixem o clã sem
+   a permissão de um superior. Comando CLAN RESIGN atualizado.
+
+-- Dec 22, 2001 - jr
+
+ * ban.c: Correção de um bug que impedia jogadores novos, aprovados, de
+   entragem no jogo quando o WIZLOCK está configurado para o nível 1.
+
+-- Dec 23, 2001 - jr
+
+ * [-]bxfile.c, bxfile.h: O código para manipulação dos arquivos no fomato
+   "bx" foi retirado, e agora passa a ser uma lib externa ao MUD. Com a
+   criação da lib, houve muitas mudanças na forma e nas funções que manipulam
+   os arquivos bx. Logicamente, o MUD não funciona se o sistema não possuir
+   a libbx instalada.
+   + sysdep.h: #include do arquivo header da libbx.
+   + alias.c, boards.c, clan.c, house.c, mail.c, main.c:
+     Alterações nas rotinas que carregam e salvam em arquivos com o formato
+     "bx", para adaptar às novas funções da libbx.
+
+-- Dec 25, 2001 - jr
+
+ * Feliz Natal! (não resistí...)
+
+ * db.c: Associação de SpecProcs agora é feita em um arquivo externo ao código
+   do MUD.
+   + [-]spec_assign.c: Esse arquivo deixa de existir.
+   + spec_procs.c: A atribuição das DTs é feita aqui.
+
+-- Dec 27, 2001 - jr
+
+ * stats.c: Nova variável para o número total de jogadores (incluindo Deuses)
+   para o sistema de estatísticas. Saída de dados para MRTG.
+   + main.c: Pequenas mudanças.
+
+-- Dec 28, 2001 - jr
+
+ * spec_procs.c, act.other.c: SpecProc "recall" se transformou em um comando,
+   para que os jogadores iniciantes possam retornar à sua cidade-lar de
+   qualquer lugar do jogo.
+   + main.c: Parâmetro de configuração "level-recall", indicando o nível máximo
+     que esse comando pode ser usado.
+   + interpreter.c: Mudança do comando "RECALL".
+
+ * descriptor.c: Tradutor ASCII refeito, usando uma implementação de melhor
+   performance.
+
+ * constants.c: As propriedades do nectar estavam erradas.
+
+ * boards.c: Mensagens especiais, "avisos importantes" são permitidos aos
+   quadros prefixando o título da mensagem com a palavra "{aviso}". Só podem
+   escrever avisos importantes aqueles que tem o poder de remover mensagens
+   do quadro.
+
+ * mail.c: Limite de tamanho para os arquivos de mudmails.
+
+-- Dec 29, 2001 - jr
+
+ * spells.h, spell_parser.c: Nova habilidade meditate.
+   + class.c: Atribuição às classes magos, clerigos e druidas.
+   + act.movement.c: Mudança no comando MEDITATE.
+
+ * character.h, constants.c: Nova flag SKL_BLOCK para habilidades, que permite
+   bloquear uma habilidade para que o jogador não possa treinar mais. Ele ainda
+   pode usar a habilidade se tiver treinado.
+   + spec_procs.c: SpecProc dos mestres, comando PRACTICE.
+
+ * spells.h, spell_parser.c: Nova habilidade escape.
+   + class.c: Atribuição à classe ladrão.
+   + act.offensive.c: Comando ESCAPE adicionado à função do_flee();
+
+ * class.c: Atribuição da habilidade daggers para a classe ladrão.
+
+ * spells.h, spell_parser.c: Limite de treino por habilidade, para que a
+   habilidade daggers possa ser treinada somente até 80% para ladrões, dando
+   apenas 2 golpes.
+   + spec_procs.c: Comando PRACTICE.
+
+ * spells.h, spell_parser.c: Nova habilidade combo attack, permite aos
+   guerreiros fazerem um ataque combinado no começo de uma luta, acertando
+   de 2 a 5 vezes com o dobro do dano.
+   + act.offensive.c: Comando COMBO que produz o ataque combinado.
+   + interpreter.c: Declaração do comando COMBO.
+
+ * spells.h, spell_parser.c: Possibilidade de aperfeiçoamento de técnicas. As
+   habilidades e magias agora podem chamar a função improve_skill() para
+   permitir que o jogador receba 2% de prática na habilidade. Para isso é
+   necessário definir na função mag_assign_spells() a porcentagem máxima que
+   se pode aperfeiçoar a habilidade.
+   + act.offensive.c: Habilidade 'combo attack' é a primeira habilidade capaz
+     de ser aperfeiçoada. O aperfeiçoamento ocorre, em base, quando o jogador
+     consegue acertar 5 golpes em mobs não muito mais fracos. A habilidade
+     pode aperfeiçoar no máximo 5 vezes, passando de 75% para 85%. Precisei
+     de 200 tentativas para conseguir essa façanha, portanto a dificuldade é
+     bem razoável.
+
+-- Dec 31, 2001 -- jr
+
+ * Correção de pequenos bugs no código, heranças do CircleMUD.
+   + db.c: fread_string() não modifica o argument 'error'.
+   + shop.c: read_shop_message() deve limpar a memória se der erro.
+   + handler.c: get_obj_vis() pode deferenciar um ponteiro nulo.
+
+ * descriptor.h, constants.c: Nova flag de descriptor DSC_PAUSE, usado para
+   quando o Menu de abertura não deve ser mostrado imediatamente, devendo
+   haver uma pausa onde o jogador deva pressionar ENTER. Faltavam algumas
+   flags DSC_ no arquivo constants.c, que foram colocadas.
+   + interpreter.c: Alteração da função desc_menu().
+   + act.movement.c: Função hit_death_trap() ajusta essa flag.
+
+ * descriptor.h, constants.c: Flag CON_RMOTD torna-se CON_PAUSE, para ficar
+   mais clara a sua função.
+   + descriptor.c: Funções make_prompt() e check_idle_conn() atualizadas.
+   + interpreter.c: Função nanny() atualizada.
+   + main.c: Função game_loop() (checagem de e-mail) atualizada.
+
+ * character.c: Função save_char() não altera mais a sala de entrada
+   (loadroom) do jogador, e o argumento load_room não é mais usado. O
+   protótipo da função foi alterado.
+   + act.other.c: Salvamento da sala de entrada no comando QUIT.
+   + (vários): Todas as chamadas para a função save_char() no mud tinham
+     como sala de entrada o valor NOWHERE. Foram todas alteradas para o
+     novo protótipo.
+
+ * handler.c: Função extract_char() não extrai mais o personagem
+   imediatamente. Ao invés disso, o personagem recebe uma flag (PLR_EXTRACT ou
+   MOB_EXTRACT) e é extraido em outra função. Esse "delay" na extração do
+   personagem evita muitos problemas com tentativas de matar personagens que
+   já foram mortos, entre outros. O protótipo da função extract_char() mudou.
+   + (vários): Atualização das chamadas à extract_char() para o novo protó-
+     tipo da função, e alteração de algumas para extract_char_final().
+
+ * descriptor.c: Correção de bugs do CircleMUD.
+
+ * cmd.wiz.player.c: Rearranjo da função do_snoop().
+
+ * editor.h: Corrigido bug que não salvava a descrição do personagem em
+   determinadas situações.

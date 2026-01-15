@@ -1,0 +1,19 @@
+#94
+Trilha do Destino~
+9499 60 2
+* Objetos
+O 0 9410 1 9406        carregar uma nova fonte de água
+O 0 9411 1 9411        carregar uma nova fonte de sangue
+O 0 9403 1 9407        colocar a estátua de Blug
+O 0 9401 1 9407        colocar a estátua de Maegali
+O 0 9402 1 9407        colocar a estátua de Nemesis
+O 0 9404 1 9408        colocar a estátua de Boromir
+O 0 9406 1 9413        colocar o bloco de gelo com o corpo do Clérigo
+O 0 9407 1 9413        colocar o bloco de gelo com o corpo do Guerreiro
+O 0 9408 1 9412        colocar o bloco de gelo com o corpo do Mago
+O 0 9409 1 9412        colocar o bloco de gelo com o corpo do Ladrão
+* Saídas
+D 0 9422 3 2           fechar a porta de ferro (dentro) <--fora não será fechado
+*
+S
+$

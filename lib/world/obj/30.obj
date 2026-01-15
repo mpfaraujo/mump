@@ -1,0 +1,655 @@
+#3000
+barril~
+um barril~
+Um barril de cerveja foi deixado aqui.~
+~
+17 0 1
+50 50 1 0
+65 300 100
+#3001
+garrafa~
+uma garrafa~
+Uma garrafa de cerveja foi abandonada aqui.~
+~
+17 0 1
+8 8 1 0
+10 20 8
+#3002
+garrafa~
+uma garrafa~
+Um garrafa de chopp foi deixada aqui.~
+~
+17 0 1
+8 8 3 0
+10 10 3
+#3003
+garrafa~
+uma garrafa~
+Uma garrafa de rabo-de-galo foi deixada no chão.~
+~
+17 0 1
+8 8 7 0
+10 50 17
+#3004
+frasco~
+um frasco~
+Um frasco escuro foi abandonado aqui.~
+~
+17 0 1
+8 8 8 0
+10 20 7
+#3005
+chave fosco metal~
+uma chave de metal fosco~
+Uma chave feita de um metal fosco foi abandonada no chão.~
+~
+18 cdq 16385
+3005 0 0 0
+1 0 0
+#3009
+viagem pão lemba~
+um pão de viagem~
+Um pão de viagem foi deixado aqui.~
+~
+19 0 1
+24 0 0 0
+1 50 50
+E
+viagem pão lemba~
+O pão de viagem é a comida tradicional dos elfos durante viagens, sendo
+chamado de lembas.  Dizem que eles saciam a fome dos cansados viajantes
+rapidamente.
+~
+#3010
+pão fatia~
+uma fatia de pão~
+Uma fatia de pão foi deixada aqui.~
+~
+19 0 1
+12 0 0 0
+1 10 10
+#3011
+bolo tâmaras~
+um bolo de tâmaras~
+Alguém deixou aqui um bolo de tâmaras de aparência apetitosa.~
+~
+19 0 1
+5 0 0 0
+1 5 5
+#3012
+taco mexicano~
+um taco mexicano~
+Um taco mexicano, que aparenta estar delicioso, foi abandonado aqui.~
+~
+19 0 1
+15 0 0 0
+1 15 15
+#3013
+burrito quente apimentado~
+um burrito apimentado~
+Um burrito fumegante e muito apimetando foi deixado aqui.~
+~
+19 0 1
+10 0 0 0
+1 10 10
+#3014
+nachos nacho~
+alguns nachos com queijo~
+Alguém deixou alguns nachos com queijo aqui.~
+~
+19 0 1
+5 0 0 0
+1 5 5
+E
+nachos nacho~
+Eles estão cobertos por muito queijo.  Parecem ser um dos especiais feitos
+pelo Tio Juan.
+~
+#3015
+carne pedaço~
+um pedaço de carne~
+Um pedaço de carne de origem duvidosa foi deixado aqui.~
+~
+19 0 1
+14 0 0 0
+5 24 10
+E
+carne pedaço~
+Não que aparente estar envenenada ou algo assim, mas você não está muito
+seguro quanto à origem dessa carne.  Realmente, é pouco provável que um
+caçador derrubasse uma peça de carne de cervo ou de coelho...  'de que lugar
+do mundo veio essa carne?' , é isso que você se pergunta...
+~
+#3019
+procurado cartaz~
+um cartaz de 'Procurado'~
+Um cartaz de 'Procurado' foi desleixadamente abandonado no chão.~
+~
+16 0 1
+0 0 0 0
+0 1 0
+E
+procurado cartaz~
+Você vê uma figura muito conhecida por não ser um 'bom moço'.  Se você
+encontrá-lo, pode até receber uma recompensa.
+~
+#3020
+adaga~
+uma adaga~
+Uma adaga de lâmina afiada foi esquecida aqui.~
+~
+5 n 8193
+0 1 4 11
+1 10 10
+#3021
+espada espadim~
+um espadim~
+Um espadim foi deixado aqui, no chão.~
+~
+5 n 8193
+0 1 6 11
+3 60 10
+E
+espada espadim~
+O espadim parece ter uma inscrição igual a diversas outras inscrições...
+~
+E
+inscrição~
+Está escrito: 'Faça com que essa espada seja uma boa companheira.'
+~
+#3022
+espada longa~
+uma espada longa~
+Uma espada longa foi esquecida aqui.~
+~
+5 n 8193
+0 1 8 3
+8 600 10
+#3023
+clava madeira~
+uma clava de madeira~
+Uma simples clava de madeira foi deixada aqui.~
+~
+5 0 8193
+0 1 3 7
+3 12 10
+#3024
+machado guerra~
+um machado de guerra~
+Um machado de guerra de tamanho médio foi esquecido aqui.~
+~
+5 0 8193
+0 1 5 7
+6 50 10
+#3025
+flagelo enorme~
+um flagelo~
+Um enorme flagelo foi deixado aqui.~
+~
+5 0 8193
+0 2 4 7
+6 625 10
+#3030
+tocha~
+uma tocha~
+Uma grande tocha foi deixada aqui.~
+~
+1 0 16385
+0 0 24 0
+1 10 10
+#3031
+lanterna latão~
+uma lanterna~
+Uma lanterna de latão foi deixada aqui.~
+~
+1 0 16385
+0 0 96 0
+1 50 10
+#3032
+bolsa~
+uma bolsa~
+Uma pequena bolsa foi abandonada aqui.~
+~
+15 0 16385
+50 0 0 0
+2 20 10
+#3033
+caixa~
+uma caixa~
+Uma pequena caixa foi deixada aqui.~
+~
+15 0 16385
+10 0 0 0
+5 50 10
+#3034
+caixa automatico~
+um caixa automático~
+Um caixa automático foi instalado em uma das paredes daqui.~
+~
+12 cdeg 0
+0 0 0 0
+5000 0 0
+E
+caixa automatico~
+Há uma pequena nota no caixa, onde se lê:
+
+Para usar, digite 'BALANCE', 'WITHDRAW' <quantia>, ou 'DEPOSIT <quantia>'.
+Por favor, informe qualquer estranha ocorrência ao gerente do banco.
+
+~
+#3035
+fonte~
+a grande fonte~
+Uma grande fonte esculpida em mármore com veios azulados está aqui,
+borbulhando incessantemente.~
+~
+23 cdeg 0
+9999 9999 15 0
+9999 0 0
+E
+mármore fonte grande veios azulados~
+É um trabalho muito bem feito, escupida de um simples pedaço de um belo
+mármore branco com veios de profundo azul, que mais parecem relâmpagos
+azulados dançando por toda a superfície da fonte.  Toda a peça parece estar,
+de alguma maneira, sob efeito de um encantamento pois o nível da água parece
+nunca diminuir.
+~
+#3036
+cartao credito~
+um cartão de crédito~
+Um bonito e prático cartão de crédito foi esquecido no chão daqui.~
+~
+12 cdeg 16385
+0 0 0 0
+1 10000 10 
+E
+cartao credito~
+Há algo escrito na parte de tras do cartão. Lê-se:
+
+Para usar, digite 'BALANCE', 'WITHDRAW' <quantia>, ou 'DEPOSIT <quantia>'.
+Por favor, informe qualquer estranha ocorrência ao gerente do banco.
+
+~
+#3037
+vela~
+uma vela~
+Uma vela foi deixada aqui, apagada.~
+~
+1 0 16385
+0 0 4 0
+1 5 1
+E
+vela~
+Uma vela feita em casa, que estranho!
+~
+#3038
+prego~
+um prego~
+Um prego de um tostão foi esquecido aqui, na poeira.~
+~
+5 0 8193
+0 1 1 11
+1 5 1
+E
+prego~
+É um comum prego de ferro, muito usado pelos carpinteiros.
+~
+#3039
+panela~
+uma panela~
+Uma panela de ferro fundido foi deixada aqui, no chão.~
+~
+15 0 1
+10 0 0 0
+10 100 20
+E
+panela~
+É uma ótima panela. Você poderia usá-la, se fosse menos atrapalhado.
+~
+#3040
+peitoral metálico~
+um peitoral metálico~
+Um peitoral metálico foi esquecido no chão.~
+~
+9 0 9
+7 0 0 0
+100 18000 150
+#3041
+cota elos metálicos~
+uma cota de elos metálicos~
+Alguém esqueceu aqui uma cota de elos metálicos.~
+~
+9 0 9
+5 0 0 0
+60 2500 50
+#3042
+escudo madeira~
+um escudo~
+Um pequeno escudo de madeira foi esquecido no chão.~
+~
+9 0 513
+2 0 0 0
+3 100 10
+#3043
+casaco couro macio~
+um casaco de couro~
+Um casaco de couro macio foi esquecida aqui.~
+~
+9 0 9
+2 0 0 0
+10 200 10
+#3044
+jaqueta couro envelhecido~
+uma jaqueta de couro envelhecido~
+Alguém perdeu uma jaqueta de couro envelhecido no chão daqui.~
+~
+9 0 9
+3 0 0 0
+20 500 10
+#3045
+casaco couro~
+um casaco de couro~
+Um casaco de couro foi deixado aqui, não chão.~
+~
+9 0 9
+4 0 0 0
+40 1000 10
+#3046
+peitoral bronze~
+peitoral de bronze~
+Um peitoral de bronze foi deixado no chão.~
+~
+9 0 9
+6 0 0 0
+80 7000 100
+#3049
+vermelha poção juventude frasco~
+uma poção vermelha da juventude~
+Um frasco com uma poção vermelha foi deixado aqui.~
+~
+10 g 16385
+12 207 -1 -1
+1 50000 500
+E
+vermelha poção juventude frasco~
+A poção possui um símbolo desenhado no frasco. Parece ser um "Y".
+~
+#3050
+pergaminho identificação~
+um pergaminho de identificação~
+Um pergaminho foi desleixadamente deixado aqui.~
+~
+2 g 16385
+12 201 -1 -1
+1 2001 10
+E
+pergaminho identificação~
+O pergaminho possui a seguinte fórmula mágica escrita:
+
+     ???
+    ?   ?
+       ?
+      ?
+      ?
+      *
+
+~
+#3051
+poção amarela~
+uma poção amarela de detectar invisibilidade~
+Um pequeno frasco com uma poção de cor amarela foi descuidadamente esquecido
+aqui.~
+~
+10 g 16385
+12 19 -1 -1
+1 400 10
+E
+poção amarela~
+O frasco da poção possui um pequeno rótulo 'Detectar O Invisível'.
+~
+#3052
+pergaminho retorno~
+um pergaminho de retorno~
+Um pergaminho foi negligentemente deixado aqui.~
+~
+2 g 16385
+12 42 -1 -1
+4 2001 10
+E
+pergaminho retorno~
+O pergaminho possui a fórmula da 'Palavra de Retorno' escrita.
+~
+#3053
+vara varinha cinza~
+uma varinha cinza de invisibilidade~
+Uma varinha cinza foi descuidadamente esquecida aqui.~
+~
+3 g 16385
+12 2 2 29
+2 4000 100
+E
+vara varinha cinza~
+A varinha consiste em um envelhecido bastão de cor cinza escuro.
+Você nota um pequeno símbolo gravado em sua base.  O símbolo se assemelha a
+isso:
+
+     \ /
+    - O -
+     / \
+
+~
+#3054
+bastão retorcido~
+um bastão retorcido~
+Um bastão retorcido foi desleixadamente esquecido aqui.~
+~
+4 g 16385
+12 1 1 38
+17 7000 5000
+E
+bastão retorcido~
+O bastão é feito de madeira de carvalho, medindo cerca de cinco pés.  Ele se
+ajusta perfeitamente a sua mão.  Você nota um pequeno símbolo gravado em sua
+base, parecendo-se com isso:
+
+  ZZZZZ
+     Z
+    Z
+   Z
+  ZZZZZ  z   z
+
+~
+#3055
+bastão metal~
+um bastão de metal~
+Alguém deixou um bastão de metal aqui.~
+~
+4 g 16385
+10 8 8 15
+7 8500 300
+E
+bastão metal~
+O bastão é feito de um metal desconhecido por você.
+~
+#3056
+pergaminho ressurreição~
+um pergaminho da ressurreição~
+Um pergaminho da ressurreição foi deixado aqui, esperando para trazer as pessoas dos braços da Morte.~
+~
+2 gik ao
+15 58 -1 -1
+1 6200 280
+E
+scroll raise dead~
+Você vê um pergaminho feito por poderosos clérigos no intuito de ajudar os cidadãos de Midgaard.
+~
+#3057
+pergaminho remove maldições maldição~
+um pergaminho que remove maldições~
+Um pergaminho que remove maldições foi deixado aqui, emanando uma suave luz azul.~
+~
+2 aegi ao
+21 35 43 -1
+1 21000 140
+E
+pergaminho remove maldições maldição~
+O pergaminho foi escrito em um papel que emana uma suave luz azul.  Ele foi
+feito por poderosos clérigos no intuito de ajudar os cidadãos que possuem
+itens amaldiçoados.
+~
+A
+6 +1
+#3060
+balsa~
+uma balsa~
+Uma balsa foi esquecida aqui.~
+~
+22 0 1
+0 0 0 0
+75 400 10
+E
+balsa~
+A balsa parece ser bem primitiva.
+~
+#3061
+canoa~
+uma canoa~
+Uma canoa foi deixada aqui.~
+~
+22 0 1
+0 0 0 0
+32 1000 100
+E
+canoa~
+A canoa é suficientemente leve.
+~
+#3070
+manoplas bronze~
+um par de manoplas de bronze~
+Um par de manoplas de bronze foi esquecido aqui.~
+~
+9 0 129
+6 0 0 0
+8 1750 100
+#3071
+luvas de couro~
+um par de luvas de couro~
+Um par de luvas de couro foi deixado no chão.~
+~
+9 0 129
+3 0 0 0
+3 75 10
+#3075
+elmo bronze~
+um elmo de bronze~
+Um elmo de bronze foi deixado aqui.~
+~
+9 0 17
+6 0 0 0
+8 3500 100
+#3076
+gorro couror~
+um gorro de couro~
+Um gorro de couro foi esquecido aqui, no chão.~
+~
+9 0 17
+3 0 0 0
+3 150 10
+#3080
+perneiras bronze~
+um par de perneiras de bronze~
+Um par de perneiras de bronze está aqui, esquecido no chão.~
+~
+9 0 33
+6 0 0 0
+8 3500 100
+#3081
+calça couro~
+uma calça de couro~
+Uma calça de couro foi deixada no chão.~
+~
+9 0 33
+3 0 0 0
+8 150 10
+#3085
+braçadeiras bronze~
+um par de braçadeiras de bronze~
+Um par de braçadeiras de bronze foram deixadas aqui.~
+~
+9 0 257
+6 0 0 0
+8 1750 100
+#3086
+braçais couro~
+um par de braçais de couro~
+Um par de braçais de couro foram deixados no chão daqui.~
+~
+9 0 257
+2 0 0 0
+4 75 10
+#3096
+quadro mensagens~
+um quadro de mensagens sociais~
+Um grande quadro de mensagens sociais foi posto na parede aqui.~
+~
+13 0 0
+0 0 0 0
+0 0 0
+E
+quadro~
+Se você está lendo isso, este quadro não está funcionando.
+~
+E
+mensagens~
+Use 'look quadro' para ler o quadro.
+~
+#3097
+quadro mensagens~
+um quadro de mensagens congelado~
+Um grande quadro de mensagens está aqui, esculpido em um bloco de gelo.~
+~
+13 0 0
+0 0 0 0
+0 0 0
+E
+quadro~
+Se você está lendo isso, este quadro não está funcionando.
+~
+E
+mensagens~
+Use 'look quadro' para ler o quadro.
+~
+#3098
+quadro mensagens~
+um quadro sagrado de mensagens~
+Um grande quadro de mensagens foi posto na parede aqui.  Ele brilha com uma
+suave aura.~
+~
+13 0 0
+0 0 0 0
+0 0 0
+E
+quadro~
+Se você está lendo isso, este quadro não está funcionando.
+~
+E
+mensagens~
+Use 'look quadro' para ler o quadro.
+~
+#3099
+quadro mensagens~
+um quadro de mensagens~
+Um grande quadro de mensagens foi posto na parede aqui.~
+~
+13 0 0
+0 0 0 0
+0 0 0
+E
+quadro~
+Se você está lendo isso, este quadro não está funcionando.
+~
+E
+mensagens~
+Use 'look quadro' para ler o quadro.
+~
+$

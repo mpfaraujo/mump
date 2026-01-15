@@ -1,0 +1,86 @@
+# VitaliaMUD Makefile.in - Makefile template used by 'configure'
+#
+
+# System configuration
+SHELL	= /bin/sh
+
+CC	= @CC@
+INSTALL	= @INSTALL@
+
+SRCDIR	= ..
+BASEDIR	= $(SRCDIR)/..
+INCDIR	= $(SRCDIR)/h
+BINDIR	= $(BASEDIR)/lib/plugins
+
+MYFLAGS	= @MYFLAGS@ -DPLUGIN
+CFLAGS	= @CFLAGS@ $(MYFLAGS) -I$(INCDIR) -fPIC -DPIC
+
+# Source and object files
+SOURCES	:= $(wildcard *.c)
+OBJECTS	:= $(patsubst %.c,%.so,$(SOURCES))
+DEPS	:= $(patsubst %.c,%.d,$(SOURCES))
+AUX	= plugins.dep plugins.list
+
+INSTALL_TARGETS := $(patsubst %.so,install-%,$(OBJECTS))
+INSTALL_AUX_TARGETS := $(patsubst %,install-%,$(AUX))
+
+# Default rule (must be the first one)
+default: all
+
+# Makefile dependencies
+include $(SRCDIR)/common.mk
+
+Makefile: Makefile.in
+	$(MAKE) -C $(BASEDIR) src/plugins/Makefile
+
+# General Rules
+.PHONY: all install clean distclean
+
+all: @PLUGINS_TARGET@
+
+no-plugins:
+	@echo "Plugin support is disabled, nothing to do here."
+
+ifeq (@PLUGINS_TARGET@,plugins)
+plugins: $(OBJECTS) $(AUX)
+
+install: $(INSTALL_TARGETS) $(INSTALL_AUX_TARGETS)
+
+$(INSTALL_TARGETS): install-%: %.so
+	$(call INSTALL_FILE,$<)
+
+# Rules to build plugins
+-include $(DEPS)
+
+ifdef MAKE_DEPS
+$(DEPS): %.d: %.c
+	$(call MESSAGE,Finding dependencies of,$<)
+	$(EXEC) $(CC) $(CFLAGS) -MM -o $(patsubst %.c,%.so,$<) -c $< > $@
+endif
+
+$(OBJECTS): %.so: %.c
+	$(call MESSAGE,Compiling plugin,$<)
+	$(EXEC) $(CC) $(CFLAGS) -MMD -shared -o $@ $<
+endif
+
+# Utility
+plugins.dep: $(SOURCES)
+	$(call MESSAGE,Creating plugin dependency file,$@)
+	$(EXEC) ./makedep $^ > plugins.dep
+
+plugins.list: $(SOURCES)
+	$(call MESSAGE,Creating plugin list file,$@)
+	$(EXEC) ./makelist $^ > plugins.list
+
+$(INSTALL_AUX_TARGETS): install-%: %
+	$(call INSTALL_FILE,$<)
+
+tags: $(SOURCES)
+	$(call MESSAGE,Creating,$@)
+	$(EXEC) ctags $^
+
+clean:
+	-rm -f $(OBJECTS)
+
+distclean:
+	-rm -f tags *.d

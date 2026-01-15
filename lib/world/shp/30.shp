@@ -1,0 +1,452 @@
+CircleMUD v3.0 Shop File~
+#3000~
+3049
+3050
+3051
+3052
+3053
+3054
+3056
+3057
+-1
+1.15
+0.15
+2
+3
+4
+10
+-1
+Desculpe, eu não tenho exatamente esse item.~
+Você não parece ter esse item.~
+Eu não compro desses itens.~
+O custo é muito alto para mim!~
+Você não pode pagar isso!~
+Isso custa %d moedas, por favor.~
+Você ganha %d moedas por esse item!~
+0
+2
+3000
+2
+3033
+-1
+0
+28
+0
+0
+#3001~
+3009
+3010
+3011
+-1
+1.4
+1.0
+-1
+Não existe isso no estoque - veja na lista (list)!~
+Eu não compro!~
+Eu não compro!~
+Eu não compro!~
+Se você não tem dinheiro, você precisa se retirar!~
+Isto custará %d moedas.~
+Oops - %d um pequeno bug - por favor, relate!~
+0
+2
+3001
+0
+3009
+-1
+0
+28
+0
+0
+#3002~
+3030
+3031
+3032
+3033
+3036
+-1
+1.5
+0.4
+1
+8
+15
+-1
+Não existe isso no estoque - tente a lista (list)!~
+Você não parece ter esse item.~
+Eu não compro isso... Tente outra loja.~
+Eu não posso pagar um tesouro por isso.~
+Você não pode comprar isso!~
+Isso lhe custará %d moedas, por favor.~
+Você ganhará %d moedas por esse item!~
+0
+2
+3002
+0
+3010
+-1
+0
+28
+0
+0
+#3003~
+3020
+3021
+3022
+3023
+3024
+3025
+-1
+1.3
+0.4
+5
+-1
+Eu não tenho dessa espécie de arma!~
+Você não carrega essa arma!~
+Eu compro apenas armas.~
+Eu não posso pagar por essa grande arma!~
+Desculpe, mas SEM CRÉDITO!~
+Isto custa apenas %d moedas.~
+Aqui, você receberá %d moedas por isso.~
+0
+2
+3003
+0
+3011
+-1
+0
+28
+0
+0
+#3004~
+3040
+3041
+3042
+3043
+3044
+3045
+3046
+3070
+3071
+3075
+3076
+3080
+3081
+3085
+3086
+-1
+1.0
+0.5
+9
+-1
+Não tenho esse item no estoque - tente a lista (list)!~
+Você não tem esse item.~
+Eu compro apenas armaduras.. Vá embora!~
+Isto é muito caro pra mim, mas se você quiser me dar de graça...~
+Você não pode pagar por isto!~
+Custa %d moedas, por favor.~
+Você ganhará %d moedas por isso!~
+0
+2
+3004
+0
+3020
+-1
+0
+28
+0
+0
+#3006~
+3060
+3061
+-1
+1.2
+0.9
+22
+-1
+Desculpe camarada, eu não tenho esse tipo de barco.~
+Ok, mas me deixe vê-lo primeiro.~
+Eu só negocio barcos.~
+Eu não posso pagar por esse lindo barco.~
+Este barco é muito caro pra você.~
+Aqui está seu barco, eu ficarei com %d moedas de ouro.~
+Com um bom acordo, você ganhará %d moedas de ouro.~
+0
+2
+3006
+0
+3049
+-1
+6
+22
+0
+0
+#3007~
+-1
+1.0
+1.0
+-1
+Desculpe, você não está na minha lista de pessoas para quem eu posso vender.~
+Desculpe, eu não compro de estranhos.~
+Desculpe, eu não compro de estranhos.~
+Desculpe, eu não compro de estranhos.~
+Desculpe, mas aqui, sem dinheiro sem negócio!~
+Isso custa %d moedas, por favor. Obrigado.~
+Oops - %d um pequeno bug - por favor relate.~
+2
+2
+3007
+1
+3050
+-1
+0
+28
+0
+0
+#3008~
+3012
+3013
+3014
+-1
+1.0
+1.0
+-1
+Não tenho - tente a lista (list)!~
+Sem acordo, compadre.~
+Sem acordo, compadre.~
+Sem acordo, compadre.~
+Sem dinhero!? Volte para a estrada!~
+São %d moedas de ouro, compadre.~
+Oops - %d um pequeno bug - por favor relate.~
+0
+2
+3008
+0
+3056
+-1
+0
+28
+0
+0
+#3009~
+3102
+3103
+3104
+-1
+1.0
+1.0
+-1
+Desculpe, eu não tenho isso - tente a lista (list)!~
+Desculpe, eu não compro água de estranhos.~
+Desculpe, eu não compro água de estranhos.~
+Desculpe, eu não compro água de estranhos~
+Desculpe, mas aqui, sem dinheiro significa sem água!~
+Isso custa %d moedas, por favor. Obrigado.~
+Oops - %d um pequeno bug - por favor relate.~
+0
+2
+3009
+0
+3058
+-1
+0
+28
+0
+0
+#3040~
+3000
+3001
+3002
+3003
+3004
+-1
+1.1
+1.0
+-1
+Tem muita coisa por aqui, que tal você dizer o que você quer comprar?~
+Eu não compro nada!~
+Eu não compro nada!~
+Eu não compro nada!~
+O quê você quer comprar SEM DINHEIRO?~
+Isso lhe custa %d moedas.~
+Oops - %d mu pequeno bug - por favor relate!~
+0
+2
+3040
+0
+3007
+-1
+0
+28
+0
+0
+#3042~
+3002
+3003
+-1
+1.0
+1.0
+-1
+Não tenho isso no estoque - tente a lista (list)!~
+Eu não compro nada!~
+Eu não compro nada!~
+Eu não compro nada!~
+Se você não tem dinheiro, precisa se retirar (eu ganho por comissão)!~
+Isso lhe custará %d moedas.~
+Oops - %d um pequeno bug - por favor relate!~
+0
+2
+3042
+112
+3018
+-1
+0
+28
+0
+0
+#3043~
+3002
+3004
+-1
+1.1
+1.0
+-1
+Não tem isso no estoque - tente a lista (list)!~
+Eu só vendo!~
+Eu só vendo!~
+Eu só vendo!~
+Sem dinheiro? Por favor, retire-se!~
+Isso lhe custa %d moedas.~
+Oops - %d um pequeno bug - por favor relate!~
+0
+2
+3043
+104
+3003
+-1
+0
+28
+0
+0
+#3044~
+3003
+3004
+-1
+1.7
+1.0
+-1
+Não tenho isso no estoque - tente a lista (list)!~
+Eu não compro de você!~
+Eu não compro de você!~
+Eu não compro de você!~
+Sem dinheiro, você terá que se retirar!~
+Custará %d moedas.~
+Oops - %d um pequeno bug - por favor relate!~
+0
+2
+3044
+88
+3028
+-1
+0
+28
+0
+0
+#3045~
+3002
+3003
+3004
+-1
+1.5
+1.0
+-1
+Não tenho esse item - tente a lista (list)!~
+Eu não compro de ninguém!~
+Eu não compro de ninguém!~
+Eu não compro de ninguém!~
+Sem dinheiro, queira se retirar!~
+Isso custa %d moedas de ouro!~
+Oops - %d um pequeno bug - por favor relate!~
+0
+2
+3045
+56
+3022
+-1
+0
+28
+0
+0
+#3046~
+3004
+3003
+-1
+1.0
+1.0
+-1
+Tem muita cosia por aqui, exatamente o que você quer comprar?~
+Eu não compro!~
+Eu não compro!~
+Eu não compro!~
+Oh, um pequeno problema, SEM CREDITO!~
+Isso lhe custará %d moedas.~
+Oops - %d um pequeno bug - por favor relate!~
+0
+2
+3046
+0
+3048
+-1
+0
+28
+0
+0
+#3047~
+3001
+3004
+-1
+1.1
+1.0
+-1
+Infelizmente não possuímos isso em nosso estoque...~
+Obrigado, mas não compro nada de estranhos...~
+Obrigado, mas não compro nada de estranhos...~
+Obrigado, mas não compro nada de estranhos...~
+Você não possui dinheiro suficiente. Volte quando puder pagar por isso!~
+São apenas %d moedas. Faça bom proveito!~
+Oops - %d um pequeno bug - por favor relate!~
+0
+2
+3047
+120
+3072
+-1
+0
+28
+0
+0
+#3060~
+63
+64
+65
+-1
+1.1
+0.9
+-1
+Desculpe-me, mas eu não tenho esse mapa.~
+Eu crio meus próprios mapas.~
+Eu crio meus próprios mapas.~
+Eu crio meus próprios mapas.~
+Seu dinheiro não pode pagar o valor deste mapa!~
+Isso lhe custará %d moedas.~
+Oops - %d um pequeno bug - por favor relate!~
+-1
+2
+3011
+0
+3034
+-1
+6
+12
+13
+24
+$~

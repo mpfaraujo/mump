@@ -1,0 +1,161 @@
+#93
+Paraíso dos Dragões~
+9399 180 0 b
+*
+* Colocar os monstros
+*
+M 0 9300 1 9342    colocar o ancião dourado na casa
+E 1 9300 20 0      entregar o coração do dragão ao ancião
+E 1 9353 30 19     entregar as argolas douradas ao ancião
+M 0 9301 1 9366    colocar o ancião prateado nas nuvens
+E 1 9301 20 17     entregar o cajado da bonadade ao ancião
+M 0 9302 1 9309    colocar o ancião de bronze na gruta
+E 1 9302 20 16     entregar o arco do aventureiro ao ancião
+E 1 9357 30 19     entregar o brinco do bravo ao ancião
+M 0 9303 1 9383    colocar Tiamat na pestilência
+E 1 9311 20 3      entregar o medalhão para Tiamat
+M 0 9304 1 9331    colocar o ancião branco no topo da montanha
+E 1 9306 20 6      entregar a coroa de cristal ao ancião
+M 0 9305 1 9362    colocar o ancião azul no deserto
+E 1 9305 20 17     entregar a garra de dragão ao ancião
+E 1 9355 20 19     entregar o brinco de penas ao ancião
+M 0 9306 1 9322    colocar o ancião verde na floresta
+E 1 9304 20 11     entregar o escudo de escamas ao ancião
+M 0 9323 5 9322    colocar um filhote do ancião verde na floresta
+M 0 9307 1 9381    colocar o ancião negro no pântano
+E 1 9303 20 3      entregar o olho da morte ao ancião
+M 0 9308 1 9390    colocar o ancião vermelho na câmara dos tesouros
+E 1 9307 20 6      entregar a tiara de diamante ao ancião
+E 1 9354 20 19     entregar o brinco de pérolas ao ancião
+M 0 9309 1 9372    colocar o ancião amarelo no deserto
+E 1 9308 20 0      entregar o sol do deserto ao ancião
+M 0 9310 1 9350    colocar o ancião dracolich no salão dos ossos
+E 1 9309 20 1      entregar o anel de ossos ao ancião
+M 0 9311 1 9386    colocar o ancião fantasma na fantasmagoria
+E 1 9310 20 16     entregar a espada espírito ao ancião
+M 0 9312 1 9314    colocar a dragoneza fada rainha na árvore dourada
+E 1 9312 30 6     entregar a coroa de flores a rainha fada
+E 1 9356 30 20    entregar o brinco do firmamento a rainha fada
+E 1 9316 30 8     entregar um par de botas de folhas a rainha fada
+E 1 9317 30 5     entregar um vestido de flores a rainha fada
+M 0 9313 1 9314    colocar um dragão fada guarda na árvore dourada
+E 1 9313 30 16    entregar o arco da alegria ao dragão fada guarda
+E 1 9314 30 11    entregar um escudo de flores ao dragão fada guarda
+E 1 9315 30 7     entregar uma calça de flores ao dragão fada guarda
+E 1 9316 30 8     entregar um par de botas de folhas ao dragão fada guarda
+M 0 9313 1 9314    colocar um dragão fada guarda na árvore dourada
+E 1 9313 30 16    entregar o arco da alegria ao dragão fada guarda
+E 1 9314 30 11    entregar um escudo de flores ao dragão fada guarda
+E 1 9315 30 7     entregar uma calça de flores ao dragão fada guarda
+E 1 9316 30 8     entregar um par de botas de folhas ao dragão fada guarda
+M 0 9313 1 9314    colocar um dragão fada guarda na árvore dourada
+E 1 9313 30 16    entregar o arco da alegria ao dragão fada guarda
+E 1 9314 30 11    entregar um escudo de flores ao dragão fada guarda
+E 1 9315 30 7     entregar uma calça de flores ao dragão fada guarda
+E 1 9316 30 8     entregar um par de botas de folhas ao dragão fada guarda
+M 0 9314 1 9312    colocar o dragão fada na floresta
+E 1 9315 30 7     entregar uma calça de flores ao dragão fada 
+E 1 9316 30 8     entregar um par de botas de folhas ao dragão fada
+M 0 9315 1 9312   colocar a dragoneza fada na floresta
+E 1 9316 30 8     entregar um par de botas de folhas a dragoneza fada
+E 1 9317 30 5     entregar um vestido de flores a dragoneza fada
+M 0 9319 1 9312   colocar um duende na floresta
+M 0 9320 1 9312   colocar uma duende na floresta
+M 0 9322 4 9313   colocar uma fada na floresta
+E 1 9320 30 17    entregar uma varinha mágica a fada
+M 0 9322 4 9313   colocar uma fada na floresta
+E 1 9320 30 17    entregar uma varinha mágica a fada
+M 0 9322 4 9315   colocar uma fada no ninho dos dragões fadas
+E 1 9320 30 17    entregar uma varinha mágica a fada
+M 0 9314 4 9315   colocar o dragão fada na floresta
+E 1 9315 30 7     entregar uma calça de flores ao dragão fada 
+E 1 9316 30 8     entregar um par de botas de folhas ao dragão fada
+M 0 9315 1 9315   colocar a dragoneza fada na floresta
+E 1 9316 30 8     entregar um par de botas de folhas a dragoneza fada
+E 1 9317 30 5     entregar um vestido de flores a dragoneza fada
+M 0 9316 1 9302    colocar o guardião da harmonia na fonte de luz azul
+G 1 9318 1         entregar a chave da pestilência ao guardião
+M 0 9317 1 9303    colocar o guardião da paz na fonte de luz branca
+E 1 9352 5 17      entregar o apito sagrado ao guardião
+M 0 9318 1 9317    colocar o tempo na casa de madeira
+E 1 9350 10 17     entregar a pena do tempo ao tempo
+G 1 9319 10        entregar a ampulheta do tempo ao tempo
+G 1 9351 10        entregar o diário sagrado ao tempo
+M 0 9324 4 9388    colocar a aranha de fogo numa passagem em chamas
+M 0 9324 4 9388    colocar a aranha de fogo numa passagem em chamas
+M 0 9324 4 9389    colocar a aranha de fogo numa passagem em chamas
+M 0 9324 4 9389    colocar a aranha de fogo numa passagem em chamas
+M 0 9325 3 9354    colocar um dromedário no deserto
+M 0 9325 3 9354    colocar um dromedário no deserto
+M 0 9325 3 9354    colocar um dromedário no deserto
+M 0 9326 1 9375    colocar uma serpente negra no pântano
+M 0 9327 1 9377    colocar a aparição do pântano no pântano
+E 1 9321 30 12    entregar um manto velho a aparição do pântano
+M 0 9328 1 9308    colocar um cardume de peixes no fundo do lago
+*
+* Colocar os objetos
+*
+R 0 9366 9347      retirar um trono de ouro branco e prata
+O 0 9347 10 9366   carregar um novo trono de ouro branco e prata
+R 0 9383 9337      retirar a caixa de pandora
+O 0 9337 5 9383    carregar uma nova caixa de pandora
+P 1 9338 5 9337    carregar a morte dentro da caixa de pandora
+P 1 9339 5 9337    carregar a miséria dentro da caixa de pandora
+P 1 9340 5 9337    carregar a peste dentro da caixa de pandora
+P 1 9341 5 9337    carregar a guerra dentro da caixa de pandora
+R 0 9390 9336      retirar a esfera de fogo
+O 0 9336 5 9390    carregar uma nova esfera de fogo
+R 0 9350 9344      retirar os ossos de dragões
+O 0 9344 5 9350    carregar novos ossos de dragões
+R 0 9386 9331      retirar a fonte fantasmagórica
+O 0 9331 5 9386    carregar uma nova fonte fantasmagórica
+R 0 9314 9328      retirar um pequeno trono dourado
+O 0 9328 5 9314    carregar um novo trono pequeno dourado
+R 0 9303 9324      retirar a tábua de madeira
+O 0 9324 5 9303    carregar uma nova tábua de madeira
+R 0 9302 9325      retirar a tábua de madeira
+O 0 9325 5 9302    carregar uma nova tábua de madeira
+R 0 9317 9329      retirar a estante de madeira
+O 0 9329 10 9317   carregar uma nova estante de madeira
+P 1 9330 80 9329   carregar o livro da virtude dentro da estante de madeira
+R 0 9308 9323      retirar as algas azuis
+O 0 9323 20 9308   carregar novas algas azuis
+R 0 9301 9322      retirar um monólito de pedra
+O 0 9322 5 9301    carregar um novo monólito de pedra
+R 0 9315 9326      retirar o ninho de dragões fadas
+O 0 9326 5 9315    carregar um novo ninho de dragões fadas
+P 1 9327 20 9326   carregar um ovo dentro do ninho de dragões fadas
+P 1 9327 20 9326   carregar um ovo dentro do ninho de dragões fadas
+P 1 9327 20 9326   carregar um ovo dentro do ninho de dragões fadas
+R 0 9335 9332      retirar um monólito de pedra azul
+O 0 9332 5 9335    carregar um novo monólito de pedra azul
+R 0 9335 9333      retirar um monólito de pedra verde
+O 0 9333 5 9335    carregar um novo monólito de pedra verde
+R 0 9335 9334      retirar um monólito de pedra preto
+O 0 9334 5 9335    carregar um novo monólito de pedra preto
+R 0 9335 9335      retirar um monólito de pedra branco
+O 0 9335 5 9335    carregar um novo monólito de pedra branco 
+R 0 9341 9342      retirar a flor-de-lis
+O 0 9342 80 9341   carregar uma nova flor-de-lis
+R 0 9345 9343      retirar a estátua do dragão de ouro
+O 0 9343 5 9345    carregar uma nova estátua do dragão de ouro
+R 0 9355 9345      retirar uma garrafa antiga
+O 0 9345 20 9355   carregar uma nova garrafa antiga
+R 0 9374 9346      retirar um totem de pedra
+O 0 9346 5 9374    carregar um novo totem de pedra
+R 0 9373 9348      retirar uma flor do deserto
+O 0 9348 80 9373   carregar uma nova flor do deserto
+R 0 9373 9349      retirar a árvore de fogo
+O 0 9349 10 9373   carregar uma nova árvore de fogo
+*
+* Ajustar as passagens
+*
+D 0 9316 3 1       fechar a porta da casa de madeira (lado de fora)
+D 0 9317 1 1       fechar a porta da casa de madeira (lado de dentro)
+D 0 9341 3 1       fechar a porta da casa de madeira (lado de fora)
+D 0 9342 1 1       fechar a porta da casa de madeira (lado de dentro)
+D 0 9347 3 1       fechar o portão de ossos (lado de fora)
+D 0 9348 1 1       fechar o portão de ossos (lado de dentro)
+D 0 9337 0 2       fechar a enorme porta negra (lado de fora)
+D 0 9383 2 2       fechar a enorme porta negra (lado de dentro)
+S

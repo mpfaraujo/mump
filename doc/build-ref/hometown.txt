@@ -1,0 +1,117 @@
+                .v~
+               .(W      ';;'    ';' ,,   ,      ,;;  ';;   ,,
+              /<M.       ;;     ,'  ''  ,;      ''    ;;   ''
+\~b__________/$@|\--------;;   ,'  ';; ';;'' .,'';.   ;;  ';;  .,'';.-------.
+ >@)$$$$$$$$($( )#H>======';, ,'    ;;  ;;   '' ,;;   ;;   ;;  '' ,;;===----->
+/_p~~~~~~~~~~\$@|/---------';;;     ;;  ;;   .,' ;;   ;;   ;;  .,' ;;-------'
+              \<M`           ;     ,;;, ';,' ';,';;.',;;, ,;;, ';,';;.'
+               `(B
+_________________`?____________________[ Referência para Criação de Áreas ]___
+
+Autores: Juliano Ravasi Ferraz <blug@mud.linkway.com.br>
+	 Ana Carolina Cyrino <nemesis@mud.linkway.com.br>
+
+$Id: hometown.txt,v 1.2 2001/12/11 03:53:29 blug Exp $
+
+################################################################################
+ Cidades-lar
+################################################################################
+
+   As cidades-lar são áreas definidas para servirem de lar para os
+jogadores.  Tais áreas devem possuir diversas características para que
+possam ser utilizadas como cidades-lar, e devem possuir arquivos com
+definições especiais, que fornecem informações relativas à cidade em
+questão.  Esse documento explica como se constrói uma cidade-lar, e como se
+escreve o arquivo que define a cidade-lar.
+
+================================================================================
+ Itens necessários em uma cidade-lar
+--------------------------------------------------------------------------------
+
+   Para uma área poder ser utilizada como cidade-lar, ela deverá possuir as
+seguintes características:
+
+   SALA INICIAL
+   É a sala de entrada, por onde os cidadãos dessa cidade irão entrar no jogo,
+para onde serão levados quando usarem a magia 'word of recall' ou deixarem
+algumas áreas.
+
+   SALA DE DOAÇÕES
+   É a sala para onde serão levados os objetos doados pelos cidadãos da cidade
+em questão.
+
+   DEPÓSITO DE LIXO
+   É a sala onde todos os objetos alí deixados serão descartados
+imediatamente.
+
+   FONTE DE ÁGUA E LOJA DE ALIMENTOS
+   Para permitir que os cidadãos encham seus cantis de água, e reabasteçam
+suas reservas de alimento.
+
+   QUADRO DE MENSAGENS
+   É necessária uma cópia do quadro de mensagens dos mortais em cada cidade,
+de preferência em local acessível e próximo à sala inicial.
+
+   ESCRITÓRIO DOS CORREIOS
+   É necessário uma sala e um mob que serão usados para transmitir as
+mensagens dos cidadãos das várias cidades.
+
+   GUILDAS
+   São as associações de guerreiros, magos, etc.  É necessário que exista
+uma guilda para cada classe, em cada cidade.  Cada guilda deve ter um bar,
+uma cópia do quadro de mensagens sociais, um guardião para a entrada, e um
+mestre.
+
+   COMÉRCIO
+   A cidade deve possuir algum tipo de comércio.  Preferencialmente, deve
+possuir lojas de utensílios, armas, armaduras, magias, comida e água, além
+de bares e tavernas.
+
+   BANCO
+   É uma sala onde haverá um caixa automático, para que os jogadores possam
+depositar e sacar dinheiro de suas contas bancárias.
+
+   CONEXÃO COM O RESTO DO MUNDO
+   A cidade não deve ficar isolada, sem acesso ao resto do mundo.  Deve ser
+possível sair de qualquer outra cidade e chegar até a cidade em questão por
+pelo menos dois caminhos diferentes.
+
+
+================================================================================
+ Definição
+--------------------------------------------------------------------------------
+
+   O arquivo que define uma cidade-lar possui essa estrutura:
+
+------------------------
+#<num>
+<nome>~
+<descrição>
+~
+<sala inicial> <sala doações> <sala ressurreição>
+S
+------------------------
+
+   NUM
+   É o número da cidade-lar, que não é o mesmo número da área.  Esse número
+inicia com 1 (um) para a primeira cidade-lar (Midgaard) e incrementa para
+cada nova cidade-lar que se é definida (2, 3...).
+
+   NOME
+   É o nome da cidade-lar.
+
+   DESCRIÇÃO
+   A descrição detalhada da cidade.  Pode-se contar brevemente a história da
+cidade, que será mostrada para o jogador no momento que este escolhe em qual
+cidade desejará morar.
+
+   SALA INICIAL
+   É o número da sala que será a sala inicial da cidade, onde os jogadores
+irão começar seus jogos.
+
+   SALA DOAÇÕES
+   É o número da sala que será a sala de doações para cidadãos dessa cidade.
+
+   SALA RESSURREIÇÃO
+   É o número da sala para onde serão transportados os corpos dos cidadãos
+dessa cidade, quando estes morrerem.

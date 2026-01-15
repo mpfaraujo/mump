@@ -1,0 +1,116 @@
+                .v~
+               .(W      ';;'    ';' ,,   ,      ,;;  ';;   ,,
+              /<M.       ;;     ,'  ''  ,;      ''    ;;   ''
+\~b__________/$@|\--------;;   ,'  ';; ';;'' .,'';.   ;;  ';;  .,'';.-------.
+ >@)$$$$$$$$($( )#H>======';, ,'    ;;  ;;   '' ,;;   ;;   ;;  '' ,;;===----->
+/_p~~~~~~~~~~\$@|/---------';;;     ;;  ;;   .,' ;;   ;;   ;;  .,' ;;-------'
+              \<M`           ;     ,;;, ';,' ';,';;.',;;, ,;;, ';,';;.'
+               `(B
+_________________`?__________________________[ Projetos de implementações ]___
+
+Nova organização das salas, objetos, etc:
+
+  Sistema atual:
+
+    vvv---> número da área
+    18602
+       ^^-> número da sala
+
+    Problemas:
+      - Limites de áreas (326 áreas com 100 salas cada uma)
+      - Impossibilidade de expansão de áreas existentes
+      - Dificuldade para alterar o número de uma área
+      - Desorganização das salas da área
+
+  Novo sistema:
+    186.0.1
+      | | `--> número da sala
+      | `----> número da região
+      `------> número da área
+
+    - 65536 áreas
+    - 256 regiões por área
+    - 256 salas por região, 65536 salas por área
+    - 4 milhões de salas no total
+    - Não existirão áreas com mais de um espaço padrão (100 itens)
+    - Ligações dentro da área não levam o número da área
+    - Mudança do número da área não precisa alterar todas as salas, objs, etc
+
+Novo Sistema de Habilidades e Magias:
+  Tabela de habilidades:
+    id		:= IDENTIFIER();
+    dependant	:= SKILLDEF;
+    type	:= { SKILL, SPELL, TONGUE };
+    name	:= STRING();
+    msg_char	:= STRING(NULL);
+    msg_vict	:= STRING(NULL);
+    msg_room	:= STRING(NULL);
+    wear_off	:= STRING(NULL);
+    difficulty	:= NUMBER(1 - 100, 8);
+    prc_learn	:= NUMBER(0 - 100, 80);
+    max_learn	:= NUMBER(0 - 100, 95);
+    ret_learn	:= NUMBER(0 - 100, 80);
+    cost_prac	:= NUMBER(0 - 1000000, 0);
+    nature	:= { DEFENSE, ATTACK, PROTECTION, HEAL, AFFECTION, CREATION,
+		     SKILL, OTHER };
+    flags	:= { DISABLED | VIOLENT | ACCUM_DURATION | ACCUM_AFFECT |
+		     DETACHED };
+    routines	:= { DAMAGE | AFFECTS | UNAFFECTS | POINTS | ALTER_OBJS |
+		     GROUPS | MASSES | AREAS | SUMMONS | CREATIONS | MANUAL };
+    target	:= { CHAR_ROOM | CHAR_WORLD | FIGHT_SELF | FIGHT_VICT |
+		     SELF_ONLY | NOT_SELF | OBJ_INV | OBJ_ROOM | OBJ_WORLD |
+		     OBJ_EQUIP };
+    classes	:= { MAGIC_USER | WARRIOR | CLERIC | THIEF };
+    mana_init	:= NUMBER(0 - 32000, 0);
+    mana_min	:= NUMBER(0 - 32000, 0);
+    mana_chg	:= NUMBER(0 - 32000, 0);
+    handler	:= FUNCTION();
+
+  Habilidades por classe:
+    id		:= SKILLDEF;		/* reference */
+    level	:= NUMBER(1 - 101);
+    difficulty	:= NUMBER(1 - 100);	/* overload */
+    def_learn	:= NUMBER(0 - 100);
+    prc_learn	:= NUMBER(0 - 100);	/* overload */
+    max_learn	:= NUMBER(0 - 100);	/* overload */
+
+  Habilidades por jogador:
+    id		:= SKILLDEF;		/* reference */
+    learned	:= NUMBER(0 - 100);
+    skflags	:= { RETAIN | BLOCKED };
+
+SKILLDEF(1) {
+  type = skill;
+  name = "kick";
+  difficulty = 10;
+  nature = ATTACK;
+  flags = VIOLENT;
+  routines = MANUAL;
+  target = CHAR_ROOM | FIGHT_VICT | NOT_SELF;
+  handler = skill_kick_h;
+}
+
+SKILLDEF(2) {
+  type = tongue;
+  name = "dervish";
+  difficulty = 40;
+  prc_learn = 40;
+  max_learn = 100;
+  ret_learn = 30;
+  cost_prac = 10000;
+  flags = DETACHED;
+}
+
+CLASS(WARRIOR) {
+  INIT_SKILL("kick") {
+    level = 10;
+    difficulty = 8;
+    def_learn = 5;
+    prc_learn = 85;
+    max_learn = 98;
+  }
+}
+
+SKILLMASTER(3092) {
+  TEACH("dervish");
+}

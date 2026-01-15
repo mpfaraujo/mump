@@ -1,0 +1,4 @@
+Makefile
+*.d depend
+vitalia
+install

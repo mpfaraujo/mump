@@ -1,0 +1,184 @@
+{header}
+&r                .v~     &B';;'    ';' ,,   ,      ,;;  ';;   ,,
+&r               .(W      &B ;;     ,'  ''  ,;      ''    ;;   ''
+&r              /<M.      &B  ;;   ,'  ';; ';;'' .,'';.   ;;  ';;  .,'';.
+&r\~b__________/$@|\&w--------&B';, ,'    ;;  ;;   '' ,;;   ;;   ;;  '' ,;;&w-------.
+&r >@&y)$$$$$$$$(&r$&W( )&r#H&W>=======&B';;;     ;;  ;;   .,' ;;   ;;   ;;  .,' ;;&W===----->
+&r/_p~~~~~~~~~~\$@|/&w-----------&B;     ,;;, ';,' ';,';;.',;;, ,;;, ';,';;.'&w-----'
+&r              \<M`
+&m&u               &u&r`(B&m&u                           &u *&n &W Políticas de Jogo &n
+&r&u                 &u&r`?_&r&u                                                       &u *&n
+
+{index}
+   Para se jogar no Mundo de Vitália, é necessário conhecer políticas
+básicas de boa conduta, para que o jogo seja saudável para todos os
+jogadores.  O conhecimento das regras que são aqui apresentadas é
+obrigatório a todos os jogadores, e &+Cnão é aceito como desculpa a falta de
+&+Cconhecimento a estas regras&+n.
+
+&+G1. Sua Presença Aqui.&+n
+   Espera-se que todos os usuários deste serviço estejam aqui com a
+finalidade de se divertirem, sem prejudicar o divertimento do próximo.  Se
+sua motivação para usar este serviço for outra, por favor, desconecte-se.
+
+&+G2. O Respeito ao Próximo.&+n
+   Todo jogador deve respeitar o próximo, independente de sexo, classe,
+posição ou experiência de MUD.  O uso de palavras de baixo calão em qualquer
+canal, é considerado desrespeito, e não será tolerado.
+   Não é permitido ofender, depreciar, aborrecer ou incomodar outros
+jogadores.  Também é considerado desrespeito usar magias como 'summon',
+'word of recall', 'portal' ou 'teleport' em outros jogadores sem sua
+permissão.
+   Quando for jogar no Mundo de Vitália, traga consigo a educação.
+
+&+G3. O Respeito aos Deuses.&+n
+   Os Deuses também são jogadores de MUD.  Eles possuem poderes especiais,
+que os permitem cuidar do MUD e punir jogadores que perturbam a boa
+jogabilidade.  Manter e cuidar de um MUD não é uma tarefa simples, e é
+esperado uma compreensão por parte dos jogadores quanto a isso.  Evite
+utilizar cores ou gírias quando for se dirigir a um Deus.
+   O trabalho dos Deuses do MUD deve ser valorizado pelos jogadores.  Não
+permitimos que nomes ou endereços de outros MUDs sejam ditos aqui, em nenhum
+canal.  Tambem não desejamos que ninguém divulgue o nosso MUD em outros
+MUDs.
+
+&+G4. Canais de Comunicação.&+n
+   Há vários canais de comunicação no jogo, para finalidades diversas, e é
+esperado o uso de cada canal da maneira correta.  Enviar várias mensagens
+repetidas para qualquer canal é proibído.  Para dizer algo, diga usando
+apenas uma mensagem.
+   - GOSSIP: Mensagens genéricas, relativas ao jogo.
+   - GRATS: O único canal que pode ser usado para anunciar ganhos de níveis,
+e para parabenizar outros jogadores.
+   - AUCTION: O único canal que pode ser usado para promover leilão de
+objetos.
+   - SHOUT: Para comunicação com jogadores na mesma área que você.
+   - CLAN: Para comunicação com jogadores no mesmo clã que você.
+   - QUEST: Para comunicação com os participantes da quest.
+   - PRAY: Para se comunicar com os Deuses.
+
+&+G4.1. Canal PRAY.&+n
+   O canal PRAY foi criado para que jogadores pudessem enviar mensagens para
+os Deuses, expondo problemas onde a intervenção destes fosse necessária.
+Todas as mensagens enviadas por este canal são mostradas imediatamente a
+todos os Deuses que estão conectados, e são gravadas para que todos os
+Deuses as vejam e possam cuidar de cada caso.
+   Não se deve usar o canal PRAY para simplesmente chamar a atenção dos
+Deuses, ou enviar mensagens sem conteúdo.  Não espere o atendimento imediato
+de um Deus para a mensagem que você enviar pelo canal PRAY, pode ser que não
+haja um Deus disponível no momento.
+   Se você se tornar assassino ou ladrão (conforme descrito no item 5) e
+desejar o perdão divino, envie apenas uma mensagem explicando o erro
+cometido.
+   Não repita o seu problema no canal, diga-o apenas uma vez.  Lembre-se que
+as mensagens são gravadas e depois revistas.  Só envie denovo o seu problema
+se se passarem 48 horas sem receber nenhuma ajuda ou resposta.
+
+&+G5. Roubo e Assassinato de Personagens.&+n
+   É permitido atacar e roubar personagens de outros jogadores. Contudo, você
+se tornará um(a) fora-da-lei. Como fora-da-lei, você: recebe uma flag de
+&RASSASSINO&n ou &RLADRÃO&n, visível a todos os jogadores do MUD pelo comando
+WHO; causará dano reduzido aos seus oponentes durante as batalhas; e será
+atacado pelos guardas das cidades.
+   É permitido atacar ou lançar qualquer uma das magias descritas no item 2
+em jogadores foras-da-lei, sem nenhuma punição por isso.
+
+&+G6. Multi-conexão.&+n
+   Cada usuário deste serviço pode ter apenas um personagem enquanto este for
+mortal. A utilização de mais de um personagem é desleal frente aos jogadores
+sérios, e será punido com a exclusão de todos os personagens.
+   A verificação é feita com base no IP que você utilizou para se conectar ao
+MUD. Se você for acessar usando uma rede local, funcionando com IPs falsos,
+Masquerade ou DHCP, deve avisar através do e-mail &Bajuda@mud.linkway.com.br&n,
+informando seu nome no MUD e o IP que é atribuído a conexões para fora da sua
+rede local. Basicamente, quase todas as conexões discadas (utilizando modem)
+à Internet utilizam IPs verdadeiros, e não deve acarretar problemas.
+
+&+G7. Objetos e Equipamentos.&+n
+   Os equipamentos forjados pelos deuses não podem ser doados, emprestados,
+vendidos ou identificados por outros jogadores.  O equipamento deve ser
+considerado como um troféu que pertence apenas ao aventureiro.  Esses
+equipamentos, se forem perdidos em armadilhas, poderão ser devolvidos no
+máximo duas vezes.
+   A quantidade de objetos que o MUD carrega é limitada, para evitar o
+supercarregamento de objetos e a desvalorização de objetos raros.  Qualquer
+tentativa de contornar esse limite, incluindo "empréstimos" ou outras formas
+de tirar objetos do jogo com essa finalidade, será rigorosamente punido.
+
+&+G8. Uso de Magias&+n
+   Os jogadores devem empregar as magias que lhes são possíveis usar de
+forma responsável e sábia.  Está expressamente proibido lançar-se magias
+fortes como 'improved armor' em jogadores de nivel muito inferior.
+   Esse tipo de proteção torna o jogador extremamente forte e, sendo ele de
+nível mais baixo, não só atrapalha sua evolução e aprendizado no jogo, como
+também o torna viciado prematuramente nesse tipo de magia.
+   Visando o equilíbrio do jogo, o limite estipulado é o mesmo para a
+formação de grupo: 15 níveis de diferença.
+   Ou seja:
+&+R " Só lance essa magia em um jogador com no máximo 15 níveis a menos que
+&+Rvocê.  Acima desse limite, não pode e não deve. "&+n
+   A violação dessa regra resulta na perda da magia.
+
+&+G9. Utilização do seu Personagem.&+n
+   Cada personagem no jogo pertence a uma única pessoa na vida real.  É
+proibido passar a senha do seu personagem a outros jogadores, e tão pouco
+ceder personagens prontos a outros jogadores.
+   A deleção do seu personagem no MUD indica sua desistência do jogo.  Você
+não terá benefícios caso queira "trocar" de personagem.  Se você insistir na
+troca, considere seu personagem antigo como morto.  Não será aceita a
+transferência de objetos e/ou níveis.
+   Se você não entrar no MUD por muito tempo, seu personagem pode perder
+todos os objetos, ou até mesmo o personagem.  Você não terá o direito de
+exigir seus objetos devolta.  Se você pretende ficar algum tempo sem entrar
+no jogo, nos avise, para que possamos configurar seu personagem para que não
+seja apagado automaticamente.
+
+&+G10. O Uso de BOTs.&+n
+   O uso de scripts ou triggers para automatizar as ações de seu personagem,
+ou o uso de "bots" para manter seu personagem conectado enquanto você não
+está jogando é proibido.  Isso inclui triggers para se alimentar, para pegar
+objetos ou dinheiro do corpo de mobs, responder à mensagens telepáticas,
+parabenizar jogadores que ganharem níveis, etc.
+   Entenda que o MUD foi construído para você jogar, não seu computador.
+
+&+G11. O Tema Medieval.&+n
+   O MUD foi criado sobre um tema medieval (ver História no menu de abertura),
+e portanto, o objetivo do MUD é que os usuários se sintam realmente vivendo
+uma aventura em uma época medieval.
+   As conversas públicas não devem distanciar muito deste tema e assuntos que
+nada tem a ver com o MUD devem ser ditas usando os canais privados: TELL e
+GTELL. Também é necessário que os nomes de personagens e os títulos estejam
+dentro deste tema.
+
+&+G12. Bancos de Dados.&+n
+   Não é permitida a distribuição de mapas (exceto os vendidos em lojas de
+mapas), bancos de dados contendo os objetos ou mobs do jogo, ou caminhos já
+traçados para áreas ou mobs.
+   Estes recursos tomam do jogador o sabor do jogo, da aventura, e os tornam
+dependentes.
+
+&+G13. Defeitos do MUD.&+n
+  O MUD está sempre em constante atualização.  Durante a programação e/ou
+implementação do MUD, alguns defeitos e incoerências passam desapercebidos e
+são deixados para trás.  Estes defeitos são denominados &Wbug&ns.
+&+C   É proibido utilizar-se destes eventuais bugs do MUD para benefício próprio
+&+Cou de outros.&+n A punição será a sua exclusão definitiva do jogo, sem
+possibilidades de se criar outros personagens.
+   Se você encontrar um bug, alguma coisa aparentemente errada no MUD, uma
+magia ou arma com dano muito alto, um mob que esteja dando experiência
+desproporcional à sua dificuldade, algum comando que faça o MUD cair, ou
+qualquer outro problema que o seu bom-senso perceber, avise-nos através do
+comando BUG.
+
+&+G14. Encerramento.&+n
+   Tudo o que NÃO foi dito aqui, é permitido.  Seu personagem tem o livre-
+arbítrio no jogo para fazer tudo que pode ser feito em uma sociedade como
+esta.  Contudo, a palavra de um Deus Legislador ou superior prevalece sobre o
+que está escrito aqui.
+
+&+G****************************************************************************
+&+G &+WO MUNDO DE VITÁLIA DEVE SER USADO COMO UM PRIVILÉGIO, NÃO COMO UM DIREITO!
+&+G****************************************************************************&+n
+
+	Tenha um bom jogo!
+                                                Os Deuses do Mundo de Vitália

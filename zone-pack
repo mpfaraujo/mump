@@ -1,0 +1,61 @@
+#!/usr/bin/perl
+# »«»«»«»«»«»«»«»«»«»«»«»«»«»«»«»« VitaliaMUD »«»«»«»«»«»«»«»«»«»«»«»«»«»«»«»«
+#    File: zone-pack (perl script)
+#   Usage: Pack all files of a VitaliaMUD Zone
+#  Author: Juliano Ravasi Ferraz <jferraz@linkway.com.br>
+# Version: 1.0
+#
+# Part of VitaliaMUD utils, Copyright (C) 2000-2002 - Juliano Ravasi Ferraz
+# Copyright (C) 2002 - Juliano Ravasi Ferraz
+# »«»«»«»«»«»«»«»«»«»«»«»«»«»«»«»«»«»«»«»«»«»«»«»«»«»«»«»«»«»«»«»«»«»«»«»«»«»«
+
+@ext = ("zon", "wld", "obj", "mob", "shp", "spc");
+$tmp = ".pack";
+
+if ($#ARGV < 1) {
+  print STDERR "Usage: $0 <file> <zone-number> ...\n";
+  exit 1;
+}
+
+$pkg = $ARGV[0];
+shift;
+
+mkdir $tmp,0777;
+for $znum (@ARGV) {
+  print "Looking for zone $znum...\n";
+  if (! -e "lib/world/zon/$znum.zon") {
+    print STDERR "No zone with number $znum was found.\n";
+    exit 1;
+  }
+
+  for $f (@ext) {
+    if (-e "lib/world/$f/$znum.$f") {
+      print "   Found $znum.$f.\n";
+      symlink "../lib/world/$f/$znum.$f","$tmp/$znum.$f";
+      push @files, "$znum.$f";
+    }
+  }
+}
+
+if ($#files < 0) {
+  print STDERR "No files to pack.\n";
+  exit 1;
+}
+
+print "Packing files... ";
+system "tar chfz $pkg -C $tmp @files\n";
+$exit_value = $? >> 8;
+
+for $f (@files) {
+  unlink "$tmp/$f";
+}
+rmdir $tmp;
+
+if ($exit_value == 0) {
+  print "$pkg created.\n";
+  exit 0;
+} else {
+  print "\n";
+  print STDERR "Error creating package.\n";
+  exit 1;
+}

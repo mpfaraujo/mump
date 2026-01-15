@@ -1,0 +1,42 @@
+#file "vitalia/world/specproc" 1.0
+# VitaliaMUD main SpecProc file
+# This file loads all other per-area specproc files
+
+# Basic assignments
+#include "0.spc"
+#include "12.spc"
+#include "20.spc"
+#include "30.spc"
+
+#if MINI
+#endfile
+#endif
+
+# Nothing below this point is loaded if in mini-mud mode
+# @@@ (this line is used by the zone installer)
+#include "5.spc"
+#include "16.spc"
+#include "18.spc"
+#include "25.spc"
+#include "39.spc"
+#include "40.spc"
+#include "42.spc"
+#include "50.spc"
+#include "51.spc"
+#include "52.spc"
+#include "53.spc"
+#include "54.spc"
+#include "61.spc"
+#include "63.spc"
+#include "65.spc"
+#include "70.spc"
+#include "79.spc"
+#include "97.spc"
+#include "98.spc"
+#include "110.spc"
+#include "120.spc"
+#include "134.spc"
+#include "150.spc"
+#include "173.spc"
+#include "181.spc"
+#include "190.spc"

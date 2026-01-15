@@ -1,0 +1,71 @@
+&r                .v~     &B';;'    ';' ,,   ,      ,;;  ';;   ,,
+&r               .(W      &B ;;     ,'  ''  ,;      ''    ;;   ''
+&r              /<M.      &B  ;;   ,'  ';; ';;'' .,'';.   ;;  ';;  .,'';.
+&r\~b__________/$@|\&w--------&B';, ,'    ;;  ;;   '' ,;;   ;;   ;;  '' ,;;&w-------.
+&r >@&y)$$$$$$$$(&r$&W( )&r#H&W>=======&B';;;     ;;  ;;   .,' ;;   ;;   ;;  .,' ;;&W===----->
+&r/_p~~~~~~~~~~\$@|/&w-----------&B;     ,;;, ';,' ';,';;.',;;, ,;;, ';,';;.'&w-----'
+&r              \<M`
+&m&u               &u&r`(B&m&u                           &u *&n &W Créditos &n
+&r&u                 &u&r`?_&r&u                                                       &u *&n
+
+   Atualmente, O Mundo de Vitália é mantido por:
+   &GBlug&n, que dedica algumas horas por dia para adicionar novos recursos ao
+MUD; &GMaegali&n, responsável pelo grupo de tradução e pelo grupo de Quests;
+e &GNemesis&n, que administra e organiza a construção de áreas para o MUD.
+
+   Nosso agradecimento especial a todos aqueles que ajudam a manter, e 
+contribuem com o desenvolvimento do Mundo de Vitália:
+   &Y*&g Boromir&n, que edita e mantém o nosso site, ajuda na tradução e na
+construção de novas áreas;
+   &Y*&g Edin&n, que ajuda na implementação de novas habilidades;
+   &Y*&g Silverbolt e Infernal&n, que constroem novas áreas para o jogo;
+   &Y*&g Boeder, Galaaz, Junior, Avispom, Hellraiser e Sodie&n, que ajudaram na
+tradução das áreas do MUD;
+
+   ... e finalmente, nosso agradecimento a &gVOCÊ&n que acredita em nosso
+trabalho e nos faz tão agradável companhia.
+
+   Os antigos deuses que ajudaram de uma forma ou de outra no crescimento e
+na implementação do antigo AbbaMUD e do Mundo de Vitália: Osiris, Chaykin,
+Abba, Pegasus, Leddy e RideNow.
+
+   &WVisite a página do Mundo de Vitália: &Bhttp://www.mud.com.br/&n
+
+&m________________________________________________ &B[&W Outras contribuições &B]&m ____&n
+
+   O ASCII Art da espada pequena que é vista no menu principal foi criado
+por Joan G. Stark <http://www.ascii-art.com>.  A espada maior, que aparece
+nos vários títulos, foi encontrada sem autor conhecido, e aperfeiçoada pela
+equipe do VitaliaMUD.
+
+&m______________________________________________________________ &B[&W Origem &B]&m ____&n
+
+                    C  I  R  C  L  E  M  U  D     3  .  0
+
+CircleMUD was developed from DikuMUD (Gamma 0.0) by Jeremy "Ras" Elson at
+Johns Hopkins University's Department of Computer Science.  All code unique
+to CircleMUD is protected under a copyright by the Trustees of the Johns
+Hopkins University.
+
+CircleMUD is freeware and can be downloaded via anonymous FTP from
+ftp.circlemud.org or ftp2.circlemud.org in pub/CircleMUD.  Its author can
+be contacted at jelson@circlemud.org.
+
+Type HELP CIRCLEMUD for more information.
+
+============================================================================
+
+                   Original game idea, concept, and design:
+
+          Katja Nyboe               [Superwoman] (katz@freja.diku.dk)
+          Tom Madsen              [Stormbringer] (noop@freja.diku.dk)
+          Hans Henrik Staerfeldt           [God] (bombman@freja.diku.dk)
+          Michael Seifert                 [Papi] (seifert@freja.diku.dk)
+          Sebastian Hammer               [Quinn] (quinn@freja.diku.dk)
+
+------------------------------------------------------------------------------
+Additional contributions from Michael Curran, Bill Wisner, Mads Haar, and
+Stephan Dahl.
+
+Originally developed at:
+  DIKU - The Department of Computer Science at the University of Copenhagen.

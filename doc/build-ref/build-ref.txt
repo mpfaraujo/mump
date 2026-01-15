@@ -1,0 +1,83 @@
+                .v~
+               .(W      ';;'    ';' ,,   ,      ,;;  ';;   ,,
+              /<M.       ;;     ,'  ''  ,;      ''    ;;   ''
+\~b__________/$@|\--------;;   ,'  ';; ';;'' .,'';.   ;;  ';;  .,'';.-------.
+ >@)$$$$$$$$($( )#H>======';, ,'    ;;  ;;   '' ,;;   ;;   ;;  '' ,;;===----->
+/_p~~~~~~~~~~\$@|/---------';;;     ;;  ;;   .,' ;;   ;;   ;;  .,' ;;-------'
+              \<M`           ;     ,;;, ';,' ';,';;.',;;, ,;;, ';,';;.'
+               `(B
+_________________`?____________________[ Referência para Criação de Áreas ]___
+
+Autores: Juliano Ravasi Ferraz <blug@mud.linkway.com.br>
+	 Ana Carolina Cyrino <nemesis@mud.linkway.com.br>
+
+$Id: build-ref.txt,v 1.6 2001/12/09 00:49:36 blug Exp $
+
+################################################################################
+ Referência para Criação de Áreas
+################################################################################
+
+   Esta é a referência para a criação de áreas para o VitaliaMUD.  Esta
+referência é composta de vários arquivos, cada um explicando como se cria cada
+parte de uma área (objetos, monstros, salas, etc).
+
+   Cada área possui um número que pode variar entre 0 e 300.  Esse número é
+atribuído a cada nova área pelo responsável pelas áreas do MUD.  Cada sala,
+monstro, objeto ou loja do MUD tem um número, de acordo com o número da área,
+de forma que seja o número da área multiplicado por 100, somado com o número
+que define o item dentro da área.  Desta forma, a menor área pode ter 100
+salas, 100 objetos e 100 monstros, sendo a numeração como a seguir (tomando
+como exemplo, uma área com o número 25):
+
+   Salas: de 2500 até 2599;
+   Monstros: de 2500 até 2599;
+   Objetos: de 2500 até 2599;
+
+   Se for necessário, uma única área poderá ocupar o espaço de duas, para que
+todas as salas/monstros/objetos fiquem acomodados.  Assim, tomando o mesmo
+exemplo usado acima, ficaria desta forma:
+
+   Salas: de 2500 até 2699;
+   Monstros: de 2500 até 2699;
+   Objetos: de 2500 até 2699;
+
+--------------------------------------------------------------------------------
+
+   Os arquivos que compõe esta referência são:
+
+   room.txt
+	 Explica o formato do arquivo de salas, e como elas devem ser
+	 construídas.
+
+   mobile.txt
+	 Explica o formato do arquivo de monstros, e como eles devem ser
+	 construídos.
+
+   object.txt (incompleto)
+	 Explica o formato do arquivo de objetos, e como eles devem ser
+	 construídos.
+
+   aff-flags.txt
+	 A relação das flags de afetamento, que podem ser usadas tanto em
+	 monstros quanto em objetos.
+
+   shop.txt (a fazer)
+	 Explica o formato do arquivo de lojas, e como se configura
+	 corretamente uma loja.
+
+   spell.txt
+	 A relação de todas as magias do VitaliaMUD, e seus números, que são
+	 usados em objetos.
+
+   special.txt (a fazer)
+	 Explica é possível atribuir características especiais a salas,
+	 objetos ou monstros.
+
+   zone.txt
+	 Como se cria os arquivos de áreas, que definem como elas devem ser
+	 recolocadas.
+
+   hometown.txt
+	 Como se define cidades-lar no VitaliaMUD.
+
+--------------------------------------------------------------------------------

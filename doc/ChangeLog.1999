@@ -1,0 +1,1040 @@
+                .v~
+               .(W      ';;'    ';' ,,   ,      ,;;  ';;   ,,
+              /<M.       ;;     ,'  ''  ,;      ''    ;;   ''
+\~b__________/$@|\--------;;   ,'  ';; ';;'' .,'';.   ;;  ';;  .,'';.-------.
+ >@)$$$$$$$$($( )#H>======';, ,'    ;;  ;;   '' ,;;   ;;   ;;  '' ,;;===----->
+/_p~~~~~~~~~~\$@|/---------';;;     ;;  ;;   .,' ;;   ;;   ;;  .,' ;;-------'
+              \<M`           ;     ,;;, ';,' ';,';;.',;;, ,;;, ';,';;.'
+               `(B
+_________________`?______________________________[ Modificações no código ]___
+
+## 31/01/99
+
+recolocado o spell poison e sense life que tinham sumido (class.c)
+players paralisados nao podem fugir com flee (act.offensive.c)
+certas skills (steal, bash, kick) nao podem ser usadas
+	   por/em players mortos (act.offensive.c, act.other.c)
+
+## 10/05/99 -- (jr) Juliano Ravasi Ferraz <jferraz@linkway.com.br> comeca a
+		participar da criacao do AbbaMUD.
+
+-- jr -	comm.c; act.informative.c; act.item.c; fight.c; handler.c; limits.c;
+	shop.c; utils.c:
+	Colocadas algumas chaves ( {} ) de IFs, que estavam causando alguns
+	warnings no meu GCC.
+
+-- jr - db.c:index_boot:
+	Inicializar a variavel prefix, para evitar warnings.
+
+-- jr - +color.c; config.c; comm.c:
+	Adicionado suporte a cores.
+
+-- jr - comm.c:make_prompt:
+	Criacao de um prompt colorido, para facilitar a identificacao dos
+	valores.
+
+-- jr - comm.c:make_prompt:
+	Imortais que encarnarem (SWITCH) no corpo de mobs, verao um prompt
+	do tipo 'the beastly fido> ', para lembrarem do SWITCH.
+
+-- jr - util/autowiz.c:
+	Traduzida a rotina de criacao das WIZLIST e IMMLIST.
+
+-- jr - act.informative.c; interpreter.c; interpreter.h:
+	Comandos SKILL e SPELL, que mostram as skills e spells da classe do
+	player, de maneira muito melhor do que o antigo HELP SPELLS.
+
+## 12/05/99
+
+-- jr - act.informative.c:perform_immortal_where, print_object_location:
+	Bug que permitia imortais descobrirem a presenca de superiores
+	atraves do comando WHERE, semi-corrigido. A solucao ainda nao esta
+	completa, mas eu irei retornar a este ponto no futuro.
+
+-- jr - spells.c:spell_summon:
+	Corrigido bug que nao permitia os jogadores se protegerem da magia
+	summon. Aproveitando, essa spell foi traduzida.
+
+-- jr - act.informative.c:do_who:
+	Novo comando WHO, mais sofisticado e facil de ler.
+
+-- jr - spells.c:spell_identify:
+	Corrigido pequeno bug que nao separava o nome das spells de um
+	scroll ou staff.
+
+-- jr - config.c; act.item.c:perform_drop_gold, perform_give_gold:
+	Agora e' possivel definir em qual nivel sera permitida a doacao de
+	dinheiro para outros players.
+
+## 13/05/99
+
+-- jr - class.c; interpreter.c:nanny:
+	Rotina de criacao de players traduzida.
+
+-- jr - class.c:do_start:
+	Definidas as flags D_HIT, D_MANA, D_MOVE e AUTOEX automaticamente
+	para jogadores novos.
+
+-- jr - comm.c:close_socket:
+	Corrigido bug que mostrava informacoes de Losing player de Wizards
+	para wizards menos poderosos, mesmo com o INVIS ativo em nivel
+	superior.
+
+-- jr - interpreter.c:nanny:
+	Corrigido bug que mostrava informacoes de Bad PW de Wizards para
+	wizards menos poderosos.
+
+-- jr - constants.c:affected_bits[]:
+	Faltavam as flags BREATH e PARALYSE nesta array.
+
+## 14/05/99
+
+-- jr - utils.c:
+	Adicionei minhas funcoes de Gauge.
+
+-- jr - interpreter.h; act.other.c:do_gen_tog; structs.h; interpreter.c;
+	constants.c:preference_bits[]; comm.c:make_prompt:
+	O jogador pode ver como esta o HP do oponente durante a luta.
+
+## 16/05/99
+
+-- dp - magic.c; spell_parser.c; spells.c; spells.h:
+	Corrigido bug que derrubava o mud quando a magia improved armor
+	era lancada sobre a armor.
+
+## 18/05/99
+
+-- jr - class.c; strucs.h; act.informative.c; act.wizard.c; config.c;
+	interpreter.c:
+	Adicionado mais niveis.
+	Mortais:	1-100
+	Imortais:	101	LVL_IMMORT1
+			102	LVL_IMMORT2
+			103	LVL_IMMORT3
+			104	LVL_IMMORT4
+			105	LVL_GRIMM
+	Deuses:		106	LVL_HELPER
+			107	LVL_GOD
+			108	LVL_GRGOD
+			109	LVL_CREATOR
+			110	LVL_IMPL
+	LVL_GRIMM e' o ultimo nivel que se pode chegar matando mobs, e
+	ganhando experiencia. Os outros niveis so podem ser atingidos
+	atravez de um LVL_CREATOR ou LVL_IMPL.
+	LVL_HELPER tem alguns poderes de LVL_GOD, e e' designado para ser
+	uma preparacao para o jogador se tornar LVL_GOD, onde ele devera'
+	ajudar os outros jogadores (ensinando como jogar).
+
+-- jr - interpreter.c:nanny:
+	Criada proteção de nivel para os implementors.
+
+## 29/05/99
+
+-- jr - act.informative.c:
+	Comando WHOAMI mais informativo.
+
+-- jr - act.informative.c:
+	Corrigido pequenos bugs de exibicao.
+
+## 31/05/99
+
+-- jr - magic.c:mag_affects:
+	Modificado o calculo da magia improved armor, para previnir um apply
+	positivo no AC. Tempo das spells fly e fireshield divido por 4.
+
+## 01/06/99
+
+-- jr - objsave.c:Crash_load:
+	Adicionada estrutura para contagem do numero de objetos dos
+	jogadores.
+
+-- jr - interpreter.c:nanny:
+	Pequenas mudancas para informativos.
+
+-- jr - class.c:advance_level; limits.c:gain_exp, gain_exp_regardless:
+	Melhorada a rotina de avanco de niveis.
+
+-- jr - act.other.c:do_quit:
+	Rotina traduzida e corrigido parte do bug do LOADROOM.
+
+-- jr - act.informative.c:look_at_room:
+	Corrigido bug das cores no comando LOOK.
+	Rotina parcialmente traduzida.
+
+## 02/06/99
+
+-- jr - act.wizard.c:do_omni; constants.c; interpreter.c:
+	Adicionado o comando OMNI, para verificar como estao os mortais do
+	mud.
+
+## 03/06/99
+
+-- jr - handler.c:update_breath; act.wizard.c:do_set; interpreter.c:nanny;
+	class.c:do_start:
+	Corrigido bug que faziam imortais morrerem de falta de ar quando
+	voltavam para um nivel mortal. Explicacao:
+	BREATH() e' uma variavel byte (-126 ~ +127). O valor maximo era
+	calculado pela formula 5 * GET_CON(ch). Se a CON do jogador fosse
+	25 (maximo para lvl >= LVL_GRGOD), o resultado seria 125, mais 5
+	pontos que ele ganha na rotina, estourava a variavel, resultando
+	valor negativo.
+
+-- jr - handler.c:update_breath:
+	Adicionado syslog para quando o jogador morre de falta de ar.
+
+-- jr - handler.c:update_breath; magic.c:mag_affects:
+	Magia breath agora funciona corretamente.
+
+-- jr - constants.c:action_bits[]:
+	Faltavam as flags CAN-FLY e INTELLIGENT nesse vetor.
+
+-- jr - act.item.c:perform_put:
+	Colocando um item CURSED em um container, contamina o container.
+
+-- jr - act.movement.c:has_boat:
+	Deuses e espiritos podem andar na agua sem botes.
+
+-- jr - act.comm.c:
+	Traducao total do modulo.
+	Deuses podem escutar shouts de qualquer area do mud.
+	Deuses podem ouvir e falar em gossip/shout/auction de salas
+	SOUNDPROOF
+
+-- jr - utils.h:
+	Mudanca de "someone" para "alguem".
+
+-- jr - act.informative.c:do_spell, do_skill:
+	Rotinas traduzidas e adaptadas.
+
+## 04/06/99
+
+-- jr - act.informative.c:do_levels:
+	Ajustado o espacamento das colunas para as novas quantidades de
+	experiencia.
+
+-- jr - act.informative.c:do_consider:
+	Traduzido e adicionadas mais algumas mensagens.
+
+-- jr - act.informative.c:diag_char_to_char:
+	Traduzido.
+
+-- jr - handler.c:isname:
+	Nova funcao isname(), que aceita abreviacoes.
+
+-- jr - +osearch.c; db.c; interpreter.c; modify.c; structs.h; comm.h
+	Novo comando OSEARCH para Deuses, facilita para encontrar qualquer
+	tipo de item no mud. Muito melhor que o VNUM.
+
+## 05/06/99
+
+-- jr - act.informative.c:do_score:
+	Aperfeicoamento e traducao do comando SCORE.
+
+## 06/06/99
+
+-- jr - act.informative.c:look_at_target:
+	Corrigido bug que nao exibia corretamente as descricoes dos objetos
+	usando LOOK 2.BREAD ou LOOK 2.MAIL
+
+-- jr - utils.c:stop_follower:
+	Corrigido bug do comando FOLLOW SELF quando o sequidor esta'
+	visivel.
+
+-- jr - fight.c:make_corpse:
+	Mensagens dizendo que o corpse do jogador fui tirado da sala onde ele
+	estava e deixado na sala de ressurreicao.
+
+-- jr - spell_parser.c:call_magic:
+	Grandes Deuses podem lancar magias em salas !MAGIC. Rotina traduzida.
+
+-- jr - fight.c:damage:
+	Grandes Deuses podem atacar em salas PEACEFUL.
+
+-- jr - act.wizard.c:do_catch:
+	Adicionado comando CATCH para Deuses, que permite tomar qualquer item
+	de qualquer jogador em silencio, inclusive itens do corpo.
+
+-- jr - shop.c; shop.h:
+	Imortais Ajudantes e superiores podem comprar/vender em lojas a
+	qualquer horario. Todo o modulo de lojas traduzido.
+
+## 07/06/99
+
+-- jr - act.wizard.c:do_load:
+	Imortais ajudantes (LVL_HELPER) nao podem criar mobs, apenas objetos.
+
+-- jr - act.wizard.c:do_purge:
+	Imortais ajudantes (LVL_HELPER) nao podem destruir (PURGE) jogadores
+	ou salas inteiras.
+
+-- jr - act.wizard.c:do_teleport:
+	Bug que nao permitia teleportar mobs de level maior.
+
+-- jr - act.wizard.c:do_zreset:
+	Apenas Deuses Criadores (LVL_CREATOR) podem reiniciar (ZRESET) todas
+	as zonas de uma vez.
+
+*** Atualizacao 0.04.00 liberada **********************************************
+
+## 09/06/99
+
+-- jr - magic.c:mag_affects:
+	Corrigido o bug da magia improved armor que fixava o apply de ac
+	para -100, independente do nivel.
+
+## 10/06/99
+
+-- jr - act.informative.c:do_examine:
+	Corrigido bug do EXAMINE nao olhar dentro de 2.BAG.
+	Rotina traduzida.
+
+-- jr - act.informative.c:do_look, look_in_obj;
+	constants.c:color_liquid[], fullness[]:
+	Rotinas traduzidas.
+
+## 11/06/99
+
+-- jr - act.wizard.c:do_wizupd; interpreter.c:
+	Adicionado comando WIZUPD para implementadores, para forcar a
+	atualização dos arquivos wizlist e immlist.
+
+-- jr - utils.c:+is_important; interpreter.c:nanny:
+	Adicionado funcao is_important, que retorna se um determinado
+	personagem e' Implementador fixo ou nao. Deve ser alterado de acordo
+	com as mudancas no quadro de Implementadores do mud.
+
+-- jr - interpreter.c:nanny:
+	Corrigido pequeno bug no uso da flag PLR_INVSTART.
+
+-- jr - act.other.c:do_visible:
+	Corrigido bug que nao fazia o comando VISIBLE bloquear a
+	invisibilidade de um mortal com flag PLR_INVSTART.
+
+-- jr - limits.c:gain_exp:
+	Adicionado permissao para LVL_IMMORT ganhar exp ate' chegar a
+	LVL_GRIMM.
+
+-- jr - limits.c:gain_exp; fight.c:perform_group_gain, damage:
+	Adicionado limites de exp para cada kill.
+
+## 12/06/99
+
+-- jr - interpreter.c:
+	Adicionado abreviacao do comando GOSSIP, como sendo o ponto (.).
+
+-- jr - act.wizard.c:do_wiznet:
+	Melhorias feitas no comando WIZNET.
+	Possibilidade de abreviar ;#7 para substituir ;#107.
+
+## 13/06/99
+
+-- jr - act.other.c:do_gen_write;
+	act.wizard.c:do_advance, do_catch, do_wizupd;
+	comm.c:close_socket, reread_wizlists, unrestrict_game;
+	db.c:zone_update; fight.c:check_killer; handler.c:update_breath;
+	house.c:hcontrol_pay_house; interpreter.c:perform_dupe_check, nanny;
+	limits.c:check_autowiz; modify.c:do_skillset; objsave.c:Crash_load;
+	spells.c:spell_summon:
+	Corrigido alguns niveis de Syslogs, para acompanhar o novo numero de
+	niveis.
+
+-- jr - magic.c:mag_affects:
+	Adicionado limite de 24 horas para a duracao das magias. Duracao das
+	magias fly e fireshield retornado aos valores normais.
+
+-- jr - class.c:do_start:
+	Adicionado log para novos jogadores entrando no jogo pela primeira
+	vez.
+
+-- jr - act.wizard.c:do_omni:
+	Modificacoes para mostrar Idle e Linkless.
+
+## 15/06/99
+
+-- jr - structs.h; utils.h; act.wizard.c:do_hscore; interpreter.c:
+	Implementado comando HSCORE, para verificar/alterar o Holy Score de
+	um jogador.
+
+-- jr - act.wizard.c:do_wizutil, do_purge, do_advance; fight.c:check_killer:
+	Auto-pontuacao para o Holy Score.
+
+## 16/06/99
+
+-- jr - act.offensive.c:do_bash; fight.c:damage:
+	Modificacoes para a habilidade bash, traduzida.
+
+-- jr - act.offensive.c:do_bash:
+	Mobs podem usar skills.
+
+## 17/06/99
+
+-- jr - utils.h; comm.c:perform_act:
+	Adicionadas as macros ELEA(ch) e ARTI(ch) para as frases em portugues.
+	Novos comandos para a funcao act:
+	$l $L	ele - ela - aquilo
+	$r $R	o   - a   - o
+
+## 20/06/99
+
+-- jr - utils.h; fight.c:damage, perform_group_gain:
+	Varias modificacoes para uso com o novo sistema de imortalidade do
+	mud.
+
+-- jr - act.other.c:do_title:
+	Mortais nao podem mais usar titulos coloridos, para evitar o abuso.
+	Rotina traduzida.
+
+-- jr - act.other.c:perform_group:
+	Nao e' mais permitida uma diferenca de niveis maior que 12 entre os
+	membros de um grupo e o mestre do grupo. Nao e' mais permitido grupos
+	entre mortais e imortais.
+	Rotina traduzida.
+
+-- jr - act.other.c:do_not_here, print_group, do_group, do_ungroup, do_report,
+	do_hide, do_bandage, do_split:
+	Rotinas traduzidas.
+
+-- jr - act.other.c:do_sneak:
+	O jogador nao pode ficar mais que 24 horas andando silenciosamente.
+	Rotina traduzida.
+
+-- jr - structs.h; house.c; house.h; db.c:boot_db; comm.c:heartbeat;
+	constants.c:
+	Adicionado recurso de roomsave, para preservar o conteudo das salas
+	3063 e 3068 quando o mud precisa ser desligado ou reiniciado.
+
+## 23/06/99
+
+-- jr - structs.h; db.c:parse_object; act.wizard.c:do_stat_object; utils.h;
+	shop.c: handler.c:equip_char; spells.c:spell_identify:
+	Nivel minimo para equipamentos.
+	Nos arquivos de objeto do mud uma nova variável é posta após o
+	final da 3a. linha numerica, ficando:
+	<weight> <value> <rent> <level>
+
+-- jr - db.c:parse_object:
+	Bitvectors de affection possiveis agora em equipamentos. Nova
+	variavel apos a 1a. linha numerica dos objetos:
+	<type> <effects> <wear> <affections>
+
+-- jr - act.wizard.c:do_set:
+	SET PASSWORD pode ser usado pelos implementadores importantes.
+	Varios pequenos ajustes.
+	SET SYSLOG, SET HOLYLIGHT, SET NOSHOUT, SET NOTITLE.
+
+-- jr - act.offensive.c:do_gassist:
+	Velho bug do GASSIST corrigido atraves da reestruturacao da rotina.
+	Traduzido.
+
+-- jr - act.wizard.c:do_goto:
+	Imortais comuns nao podem usar goto para fugir de uma luta.
+
+## 24/06/99
+
+-- jr - spells.c:spell_enchant_weapon:
+	Alterados os valores de affect de hitroll e damroll.
+
+-- jr - class.c:
+	Valores das experiencias alterados.
+
+-- jr - spell_parser.c:do_cast:
+	Apenas Deuses podem ter mana infinita.
+
+-- jr - spell_parser.c:do_cast, mag_assign_spells;
+	spells.c:spell_raise_dead, spell_ressurect;
+	act.wizard.c:do_ressurect:
+	Agora a spell ressurect funciona corretamente, com os espiritos dos
+	jogadores mortos.
+
+## 26/06/99
+
+-- jr - fight.c:make_corpse; act.item.c:do_get;
+	act.informative.c:do_examine, look_in_obj;constants.c:
+	limits.c:point_update; spells.c:spell_ressurect, spell_raise_dead;
+	spec_procs.c:fido; magic.c:mag_summons; act.wizard.c:do_stat_object;
+	house.c:Crash_save, House_save, corpse_recreate:
+	Adicionado novo tipo de objeto: CORPSE, para transpor alguns limites
+	que o uso de CONTAINERS estavam oferecendo.
+
+-- jr - limits.c:gain_condition:
+	O jogador e' avisado que vai ter fome ou sede pouco antes de perder
+	hit points.
+
+## 27/06/99
+
+-- jr - act.informative.c:do_levels:
+	Comando LEVELS também exibe niveis imortais se o personagem for
+	imortal.
+
+-- jr - db.h; db.c:load_help; act.informative.c:do_help:
+	Nivel minimo para os topicos de help, previne que um jogador de nivel
+	1 possa ver HELP PURGE, ou HELP ADVANCE.
+
+-- jr - handler.c:update_breath:
+	Espiritos de mortos nao podem sentir falta de ar!
+
+-- jr - fight.c:die:
+	Pequeno teste de saniedade.
+
+## 30/06/99
+
+-- jr - handler.c:apply_ac:
+	Escudos influem em 20% do AC.
+
+-- jr - handler.c:affect_modify, affect_total:
+	Corrigido bug que fazia com que os Grandes Deuses nao permanecessem com
+	os stats fixos em 25.
+
+-- jr - db.c:init_char; class.c:do_start, do_newbie_equip; interpreter.c:nanny:
+	Pequenas alteracoes na forma com que um novo jogador e' criado.
+
+-- jr - act.movement.c:do_simple_move:
+	Parte da rotina traduzida. Mensagem de aviso de estar sentindo perigo
+	modificada para chamar mais a atencao do jogador.
+
+## 01/07/99
+
+-- jr - act.offensive.c:
+	Nao e' possivel atacar outros jogadores sem ser atraves do comando
+	MURDER. Traducao.
+
+-- jr - fight.c:death_cry:
+	Traducao das mensagens e remocao de codigo desnecessario.
+
+-- jr - fight.c:check_killer:
+	Agora os Deuses sao informados quando um jogador KILLER continua a
+	atacar jogadores, traducao.
+
+-- jr - act.wizard.c:do_wiznet:
+	A flag PRF_NOWIZ nao desativa mais a wiznet, apenas exclui o nome da
+	wizlist.
+
+-- jr - utils.h:
+	Adicionada a macro END_OF, para facilitar a concatenacao de sequencias
+	com sprintf.
+
+-- jr - fight.c:damage:
+	Removido limite de dano que um personagem ou monstro pode causar.
+
+## 02/07/99
+
+-- jr - act.informative.c:do_auto_exits:
+	Jogador pode ver portas fechadas no AUTOEXITS.
+
+-- jr - utils.c:middle_case:
+	Funcao para padronizar palavras no formato Xxxxxxxx.
+
+-- jr - interpreter.c:nanny:
+	Nomes de jogadores padronizados para o formato Xxxxxxxx.
+
+-- jr - utils.c:log, mud_log:
+	Retirado o dia-da-semana do syslog, para deixar arquivos menores, ja'
+	que nao tinha muita utilidade.
+
+-- jr - spell_parser.c:say_spell:
+	Imortais podem ler todas as magias, de qualquer classe.
+
+## 03/07/99
+
+-- jr - act.movement.c:do_simple_move:
+	Comandos de movimento obedecem salas GODROOM.
+
+-- jr - act.wizard.c:do_purge, room_purge:
+	Adicionado comandos PURGE ZONE (GrGod) e PURGE WORLD (Impl).
+
+-- jr - act.other.c:do_steal, check_thief; config.c:
+	Flag THIEF posta para funcionar.
+
+-- jr - board.c:Board_write_message:
+	Mortais nao podem mais usar cabecalhos coloridos nos boards.
+
+## 04/07/99
+
+-- jr - comm.c:init_game:
+	O mud nao reinicializa se houver algo de errado na inicializacao.
+	O mud salva todos os jogadores antes de ser finalizado.
+
+-- jr - ban.c:Valid_Name, Read_Invalid_List; interpreter.c:nanny:
+	Pequenas modificacoes. Corrigido bug onde era possivel criar dois
+	personagens com o mesmo nome, ao mesmo templo, como Bob e BOB.
+
+-- jr - structs.h; handler.c:invalid_align, equip_char; handler.h;
+	interpreter.c:nanny; objsave.c:(tudo);
+	house.c:House_load, House_save, House_listrent, save_load, save_save;
+	util/objconv.c:
+	Implementacao para AutoEQ.
+
+## 08/07/99
+
+-- jr - spells.c:spell_enchant_weapon:
+	Magia enchant weapon ajusta nivel minimo para uso das armas de acordo
+	com o nivel do encantador.
+
+## 09/07/99
+
+-- jr - spell_parser.c:mag_assign_spells; act.informative.c:do_score:
+	Magia waterwalk nao estava declarada...
+
+-- jr - fight.c:damage:
+	Nao e' mais possivel ganhar experiencia matando jogadores.
+	Jogadores ganham menos experiencia matando NPCs de nivel menor.
+
+-- jr - purgeplay.c:
+	Adaptado para a nova quantidade de niveis.
+
+## 10/07/99
+
+-- jr - structs.c; limits.c:mana_gain, hit_gain, move_gain, gain_condition:
+	Implementado a flag de sala ROOM_FROZEN, onde os jogadores tem seus
+	pontos e condicoes paralizados.
+
+-- jr - limits.c:check_idling:
+	O jogador nao e' mais mandado para o void se estiver congelado.
+	Rotina traduzida.
+
+-- jr - act.movement.c:do_simple_move:
+	Mensagem de proximidade de death traps aparece apenas uma vez se houver
+	mais que uma death trap por perto.
+
+-- jr - act.informative.c:look_at_room:
+	Nao e' mostrado as saidas da sala pelo autoexits se for uma death trap.
+
+-- jr - act.movement.c:do_simple_move:
+	Flag LOADROOM e' zerada se o jogador morrer em uma death trap.
+
+*** Atualizacao 0.05.00 liberada **********************************************
+
+## 22/07/99
+
+-- jr - config.c:
+	Rent gratuito, para preservar a saniedade dos Deuses...
+
+-- jr - db.c:save_char; act.other.c:do_quit; interpreter.c:nanny:
+	Loadroom totalmente adaptado ao sistema do AbbaMUD.
+
+## 25/07/99
+
+-- jr - act.informative.c:do_exits:
+	Mostra saidas com portas fechadas para imortais.
+
+-- jr - act.other.c:do_steal:
+	Corrigido bug que nao permitia roubar um item de uma pessoa se a vitima
+	nao estivesse vendo tal item.
+
+## 26/07/99
+
+-- jr - modify.c:count_pages:
+	Corrigido bug no calculo do tamanho da pagina na funcao page_string().
+
+## 30/07/99
+
+-- jr - act.wizard.c:
+	Traducao parcial do modulo, alguns comandos redesenhados.
+
+-- jr - spells.c:spell_summon:
+	NOSUMMON nao protege mais jogadores com flag PLR:THIEF.
+
+*** Atualizacao 0.05.02 liberada **********************************************
+
+## 01/08/99
+
+-- jr - act.item.c:
+	Correcoes na possibilidade de Deuses comerem qualquer coisa.
+
+## 08/08/99
+
+-- jr - config.c; interpreter.c; act.other.c:do_gen_tog, do_quest;
+	act.wizard.c:do_qcontrol; interpreter.h; structs.h:
+	Alteracoes no sistema de quest.
+	Adicionado comando QCONTROL para LVL_HELPER.
+
+-- jr - spells.c:spell_summon:
+	Mobs com flag MOB:NOSUMMON nao podem mais serem convocados...
+
+## 11/08/99
+
+-- jr - structs.h; utils.h; utils.c:auto_karma; act.other.c:check_thief;
+	act.wizard.c:do_purge, do_advance, do_wizutil, do_karma;
+	fight.c:check_killer:
+	Modificado o nome dos holy scores para 'Karma'.
+
+-- jr - act.wizard.c:do_wiznet:
+	Corrigindo confusao... NOWIZ volta a funcionar como antes.
+
+## 16/08/99
+
+-- jr - modify.c:next_page:
+	Corrigido bug do page_string() com textos com codigos de cores.
+
+-- jr - handler.c:+get_mobile_vis; handler.h:
+	Rotina auxiliar, utilizada no comando SET.
+
+-- jr - act.wizard.c:do_set:
+	Varios melhoramentos na funcao SET.
+
+## 17/08/99
+
+-- jr - act.item.c:perform_drop, perform_give:
+	Deuses podem soltar, doar e jogar fora itens amaldicoados.
+	Deuses podem dar itens a outros jogadores mesmo se estes estiverem com
+	as maos cheias.
+
+-- jr - mail.c:
+	Traducao completa.
+	Imortais Ajudantes e Deuses podem enviar correspondencias sem precisar
+	pagar nada.
+
+-- jr - handler.c:look_at_target:
+	Invertida a ordem de procura do comando look.
+
+-- jr - sysdep.h; comm.c; utils.c; utils.h; conf.h; Makefile:
+	Correcoes para o uso da funcao circle_random().
+
+## 20/08/99
+
+-- jr - spells.c:spell_ressurect, spell_raise_dead:
+	Corrigido bug que em alguns casos nao se era possivel ressucitar
+	jogadores pelo corpse (o nome do jogador nao era capturado corretamente
+	pela funcao get_name_by_id).
+
+-- jr - act.wizard.c:do_set:
+	Adicionado update_pos() no comando SET para fazer a vitima ficar
+	atordoada, incapacitada ou mortalmente ferida de acordo com o numero de
+	hit que for setado.
+
+-- jr - magic.c:mag_areas:
+	Espiritos mortos nao podem mais ser atingidos pelas magias de areas
+	(como a earthquake).
+
+-- jr - magic.c:mag_damage:
+	Corrigido o dano da magia harm.
+
+-- jr - spells.c:spell_disintegrate; class.c:init_spell_levels:
+	Corrigido o dano da magia disintegrate. Agora a magia mais potente do
+	jogo, para magos de nivel 85.
+
+-- jr - limits.c:hit_gain:
+	A recuperacao de Hp e' maior se o jogador estiver na paz e
+	tranquilidade de sua casa.
+
+-- jr - class.c:advance_level:
+	Calculos diferentes de ganhos para imortais e Deuses.
+
+## 22/08/99
+
+-- jr - fight.c:damage, +solo_gain, group_gain, perform_group_gain:
+	Corrigido erro no calculo do ganho de experiencia.
+	(ganhava-se quase 50% mais xp lutando em grupo)
+
+-- jr - fight.c:+compute_armor_class, hit; act.offensive.c:do_kick;
+	act.informative.c:do_score; spells.c:spell_identify:
+	Dex oferece uma bonus natural para o AC do personagem.
+
+-- jr - act.offensive.c:do_hit:
+	Checagem da flag de assassino ajustada logo no comando murder.
+
+## 23/08/99
+
+-- jr - act.wizard.c:do_trans:
+	Adicionado comando TRANSFER QUEST para transferir todos os jogadores
+	que estiverem participando da quest atual.
+
+## 24/08/99
+
+-- jr - interpreter.c:nanny; utils.c:do_newbie_equip:
+	Pequenos aperfeicoamentos na funcao do_newbie_equip.
+
+-- jr - structs.h; constants.c; spells.h; spell_parser.c:mag_assign_spells;
+	class.c:init_spell_levels; fight.c:compute_armor_class, hit,
+	perform_violence,+get_weapon_prof:
+	Implementado o Weapon Proficiences, que permite os guerreiros terem
+	desempenho melhor com os diversos tipos de armas.
+
+-- jr - interpreter.c; act.wizard.c:+do_align:
+	Adicionado comando ALIGN para que os imortais possam definir seu
+	proprio alinhamento.
+
+*** Atualizacao 0.05.03 liberada **********************************************
+
+## 06/09/99
+
+-- jr - act.social.c:do_action:
+	Corrigido pequeno quando usava codigos de act nas em algumas das
+	mensagens dos sociais.
+
+## 07/09/99
+
+-- jr - spells.h; spell_parser.c:mag_assign_spells, class.c;
+	magic.c:mag_points, mag_unaffects, mag_affects:
+	Adicionada magia aid, para clerigos nivel 45.
+
+-- jr - config.c; db.h; utils.c:+prune_crlf; db.c:do_reboot, boot_db; comm.c:
+	Greetings agora posto como arquivo externo ao codigo do mud.
+
+## 08/09/99
+
+-- jr - act.wizard.h; act.wizard.c:do_set:
+	Adicionado campos Weight e Height ao comando set.
+	Completado campos bhd e bha para mobs do comando set.
+
+-- jr - spell_parser.c:call_magic, spells.c:spell_imp_armor, spells.h:
+	Magia improved armor nao pode mais ser usada junto com a magia armor.
+
+-- jr - magic.c:mag_points, mag_unaffects:
+	Corrigido bug que nao atualizava a posicao do jogador apos o lancamento
+	de uma magia de cura.
+	Corrigida a mensagem de nao-efeito da magia heal quando o personagem
+	nao estava cego.
+
+-- jr - spell_parser.c:mag_assign_spells:
+	Heal nao e' uma magia tipo MAG_AFFECTS.
+
+-- jr - act.other.c:do_gen_write:
+	Mudanca do nivel do syslog para o BUG, TYPO e IDEA para normal.
+
+-- jr - limits.c:hit_gain:
+	Corrigido bug que nao fazia o ganho de hp ser maior dentro das casas.
+	Ganho aumenta conforme o maxhit do personagem.
+
+## 09/09/99
+
+-- jr - act.wizard.c:do_set
+	Reposto um par de chaves para fazer o comando SET PLAYER PASSWD voltar
+	a funcionar.
+
+*** Atualizacao 0.05.04 liberada **********************************************
+
+## 10/09/99
+
+-- jr - act.other.c:do_report:
+	Corrigido bug que reportava o AC fora do limite.
+
+## 15/09/99
+
+-- jr - act.offensive.c:do_backstab:
+	Corrigido bug que permitia qualquer classe usar backstab.
+
+-- jr - act.other.c:do_split:
+	Newbies nao podem mais dividir seu dinheiro com outros.
+
+-- jr - act.other.c:do_group:
+	Mobs nao sofrem limite de niveis para o GROUP.
+
+-- jr - act.comm.c:do_tell, do_reply:
+	Evitar que mobs sejam ordenados a falar telepaticamente.
+	LVL_HELPER e superiores podem usar tell em players com notell.
+	Mortais nao podem mais usar REPLY mais que uma vez por tell, para
+	evitar flooding.
+
+## 17/09/99
+
+-- jr - act.wizard.c:do_show:
+	SHOW RENT agora pede o parametro ao usuario se nao for fornecido.
+
+## 18/09/99
+
+-- jr - act.wizard.c:do_show; utils.h; structs.h:
+	SHOW GODROOMS agora mostra apenas as salas com flag de GODROOM.
+	SHOW SNOOP implementado, para mostrar os deuses que tiverem usando
+	snoop.
+
+-- jr - act.wizard.c:do_stat_character:
+	STAT FILE agora mostra corretamente a data do ultimo logon.
+
+-- jr - structs.h; db.c:store_to_char:
+	Adicionada variavel last_logon para poder informar corretamente a data
+	e hora do ultimo logon no comando STAT FILE.
+
+-- jr - act.wizard.c:+do_plrlist; interpreter.c:
+	Novo comando PLRLIST tirar listagens diretas do arquivo de players.
+
+-- jr - act.wizard.c:do_wizlock:
+	Adicionado syslog ao comando WIZLOCK.
+
+## 19/09/99
+
+-- jr - act.wizard.c:do_set:
+	SET IDNUM reimplementado.
+	SET NAME implementado.
+
+-- jr - ban.c:Valid_name:
+	Nao e' mais possivel criar personagens com nomes de mobs.
+
+-- jr - house.c:do_house:
+	Grandes Deuses podem ajustar os hospedes da casa de qualquer
+	personagem.
+
+## 20/09/99
+
+-- jr - act.informative.c:do_who:
+	Mudancas drasticas no comando. Remocao de codigo inutil (e inclusao de
+	mais codigo inutil, evidentemente).
+
+## 21/09/99
+
+-- jr - util/purgeplay.c:
+	Alteracao do tempo de ociosidade que o purgeplay tolera antes de apagar
+	um personagem do mud.
+
+-- jr - structs.h; constants.c; act.wizard.h; act.wizard.c:do_wizutil, do_set;
+	fight.c:check_killer, die; act.other.c:do_steal:
+	Adicionada flag H-THIEF que e' setada sempre que um jogador rouba
+	outro, independente de ter sido pego em flagrante ou nao.
+
+*** Atualizacao 0.05.05 liberada **********************************************
+
+## 22/09/99
+
+-- jr - act.wizard.c:do_plrlist:
+	Pequenas alteracoes para aumentar as opcoes de pesquisa do playerfile.
+
+-- jr - house.c:do_house:
+	Corrigido um bug que nao permitia Grandes Deuses a ajustar os hospedes
+	das casas.
+
+-- jr - shop.c:
+	Modificacao em praticamente todas as funções do arquivo, para usar
+	perform_tell() em vez de do_tell().
+
+## 24/09/99
+
+-- jr - structs.h; constants.c; limits.c; act.wizard.c:do_stat_object;
+	spells.c:spell_identify:
+	Novos tipos de objetos: ITEM_PORTAL e ITEM_MAGIC_BOOK.
+
+-- jr - spell.h; spells.c:spell_portal; spell_parser.c:mag_assign_spells;
+	act.movement.c:do_enter:
+	Nova magia 'portal', abre um elo de ligacao temporario entre duas salas
+	quaisquer do mud.
+
+-- jr - structs.h; utils.h; db.h; db.c:load_zone; constants.c;
+	act.wizard.c:print_zone_to_buf, do_show;
+	Adicionado suporte a Zone flags.
+
+## 25/09/99
+
+-- jr - spells.c:spell_portal, spell_recall, spell_summon, spell_teleport:
+	Uso das Zone flags.
+
+## 26/09/99
+
+-- jr - mobact.c:
+	Varias mudancas para atualizar o modulo para a versao bpl16.
+	Flag MOB:MEMORY temporariamente desativada.
+
+## 27/10/99
+
+-- jr - interpreter.c:
+	Retirado social stroke, que estava causando problemas pessoais
+	entre os jogadores do mud.
+
+## 02/11/99
+
+-- jr - structs.h; constants.c:
+	Nova flag !KILL para mobs, para ajustar em mobs que nao podem ser
+	atacados.
+
+-- jr - fight.c:damage:
+	Implementado o uso da nova flag !KILL para mobs.
+
+-- jr - act.wizard.h; act.wizard.c:do_set:
+	Implementado SET MOB NOKILL
+
+## 14/11/99
+
+-- jr - fight.c:damage:
+	check_killer() colocado antes das chamadas set_fighting(), para evitar
+	que o set_fighting() execute o check_killer() no sentido inverso.
+	Jogadores assassinos nao podem causar dano ate' serem perdoados.
+
+*** Atualizacao 0.05.06 liberada **********************************************
+
+## 19/11/99
+
+-- jr - act.wizard.c:do_stat_character:
+	Comando STAT PLAYER incrementado, e de visualizacao mais facil.
+
+-- jr - act.wizard.c:do_stat, do_stat_char_sk:
+	Implementado comando STAT PLAYER SKILL, para exibir facilmente as
+	skills de um jogador.
+
+## 23/11/99
+
+-- jr - act.offensive.c:do_rescue:
+	Corrigido bug que fazia o mud cair quando se usa RESCUE em determinadas
+	situacoes.
+
+-- jr - act.offensive.c:do_bash:
+	BASH nao pode mais ser usado contra jogadores.
+
+*** Atualizacao 0.05.07 liberada **********************************************
+
+## 24/11/99
+
+-- jr - mobact.c:
+	Flag MOB:MEMORY reativada, visto que nao e' ela que fazia o mud cair.
+
+## 28/11/99
+
+-- jr - fight.c:damage:
+	O personagem nao tenta mais atacar se morrer no fireshield do oponente.
+
+*** Atualizacao 0.05.08 liberada **********************************************
+
+## 30/11/99
+
+-- jr - act.comm.c:
+	Corrigido bug no TELL e no REPLY que permitia mortais verem se os mobs
+	estavam vivos no mud.
+
+-- jr - handler.c:get_player_vis:
+	Corrigido bug nesta funcao que fornecia resultados incorretos.
+
+## 04/12/99
+
+-- jr - act.item.c:perform_put:
+	Nao se pode colocar itens amaldicoados em containers que nao estejam
+	no proprio inventario.
+
+## 06/12/99
+
+-- jr - +util/extractpwd.c; +util/autoextractpwd.c:
+	Novas funcoes para estrair as senhas criptografadas do playerfile.
+	A saida (stdout) destes dois programas e' pronta para ser usada no
+	Apache.
+
+## 08/12/99
+
+-- jr - spec_procs:mayor:
+	Traduzido. O Prefeito nao fechava os portoes de Midgaard porque o
+	codigo mandava abrir/fechar 'gate', enquanto o correto seria 'portao'.
+
+-- jr - class.c:
+	Magia portal ativada para magos nivel 60.
+
+*** Atualizacao 0.06.00 liberada **********************************************
+
+## 10/12/99
+
+-- jr - handler.c:get_player_vis:
+	Trocado o uso de str_cmp para is_abbrev para permitir abreviacoes.
+
+-- jr - act.wizard.c:do_set:
+	Possibilidade de usar o comando SET com objetos.
+
+## 12/12/99
+
+-- jr - act.item.c:perform_drop, perform_drop_gold:
+	Imms nao podem doar nada.
+
+-- jr - act.item.c:perform_drop, perform_give, perform_give_gold;
+	spell_parser.c:call_magic:
+	Adicionado log de comandos de Imm.
+
+## 13/12/99
+
+-- jr - act.movement.c:do_enter:
+	Corrigido o bug que permitia qualquer jogador entrar em qualquer
+	objeto do mud.
+
+*** Atualizacao 0.07.00 liberada **********************************************

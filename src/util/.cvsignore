@@ -1,0 +1,16 @@
+Makefile
+*.d depend
+delobjs
+extractpwd
+listrent
+mailconv
+mudpasswd
+objconv
+playerconv
+plreport
+proccolor
+purgeplay
+purgewtmp
+sign
+wld2html
+utils install

@@ -1,0 +1,629 @@
+                 .v~
+                .(W      ';;'    ';' ,,   ,      ,;;  ';;   ,,
+               /<M.       ;;     ,'  ''  ,;      ''    ;;   ''
+ \~b__________/$@|\--------;;   ,'  ';; ';;'' .,'';.   ;;  ';;  .,'';.-------.
+  >@)$$$$$$$$($( )#H>======';, ,'    ;;  ;;   '' ,;;   ;;   ;;  '' ,;;===----->
+ /_p~~~~~~~~~~\$@|/---------';;;     ;;  ;;   .,' ;;   ;;   ;;  .,' ;;-------'
+               \<M`           ;     ,;;, ';,' ';,';;.',;;, ,;;, ';,';;.'
+                `(B
+__________________`?______________________________[ Modificações no código ]___
+
+Histórico de versões:
+ + VitaliaMUD v0.13.2 -- Jan 24, 2002
+ + VitaliaMUD v0.13.1 -- Jan 11, 2002
+ + VitaliaMUD v0.13.0 -- Jan  5, 2002
+ + VitaliaMUD v0.12.6 -- Nov 12, 2001
+ + VitaliaMUD v0.12.5 -- Nov  5, 2001
+ + VitaliaMUD v0.12.4 -- Oct  7, 2001
+ + VitaliaMUD v0.12.3 -- Sep 30, 2001
+ + VitaliaMUD v0.12.2 -- Aug 18, 2001
+ + VitaliaMUD v0.12.1 -- Aug 12, 2001
+ + VitaliaMUD v0.12.0 -- Aug 12, 2001
+ + VitaliaMUD v0.11.4 -- Aug  5, 2001
+ + VitaliaMUD v0.11.3 -- May 18, 2001
+ + VitaliaMUD v0.11.2 -- Apr  8, 2001
+ + VitaliaMUD v0.11.1 -- Apr  1, 2001
+ + VitaliaMUD v0.11.0 -- Apr  1, 2001
+ + VitaliaMUD v0.10.4 -- Jan 23, 2001
+ + VitaliaMUD v0.10.3 -- Dec 28, 2000
+ + VitaliaMUD v0.10.2 -- Nov 15, 2000
+ + VitaliaMUD v0.10.1 -- Oct 14, 2000
+ + VitaliaMUD v0.10.0 -- Oct  6, 2000
+
+Programadores:
+ + jr: Juliano Ravasi Ferraz <jferraz@linkway.com.br>
+ + mp: Marcos Paulo Araújo <mparaujo@ajato.com.br>
+ + ac: Ana Carolina de Melo Cyrino <aninhacy@uol.com.br>
+
+
+-- Jan 01, 2002 - jr
+
+ * main.c: Pequena mudança no formato da data da função log().
+
+ * character.c, interpreter.c: Correção de bug que permitia que jogadores se
+   livrassem do efeito da magia sleep saindo do jogo e entrando novamente.
+   + db.c: Pequena correção no uso de macro.
+
+ * act.informative.c, informative.c: Correção de bug que permitia olhar a sala
+   em algumas com o jogador dormindo.
+
+ * act.item.c: Implementação do tipo de objeto ITEM_TRAP. O objeto permite
+   "disparar" um ataque, ou magia, ou ambos, contra aquele que pegar o
+   objeto.
+   + spell_parser.c: Magias de ataque podem ser lançadas sobre o próprio
+     jogador sem necessidade de usar murder.
+   + cmd.wiz.info.c: Comando STAT OBJ atualizado.
+   + fight.c: Não tenta mandar mensagem de ataque quando o tipo de ataque
+     for TYPE_UNDEFINED.
+
+ * spec_procs.c, castle.c, mobact.c: Corrigidas algumas partes do código
+   que faziam mobs pegar objetos do chão sem as checagens necessárias.
+
+-- Jan 02, 2002 - jr
+
+ * act.informative.c: Corrigido bug do comando WHERE (mortais) que não dizia
+   nada quando o jogador estava sozinha na área.
+
+ * spells.h, spec_procs.c, character.c, class.c: Equilíbrio para as práticas
+   de habilidades e magias de imortais.
+
+ * text.c: Função para criar texto em colunas.
+
+ * interpreter.c, autotext.c: Menu principal agora usa um arquivo para
+   desenhar a figura à esquerda, permitindo mudança rápida e prática.
+
+-- Jan 03, 2002 - jr
+
+ * house.c: As casas agora são colocadas em ordem numérica crescente quando
+   são carregadas, e quando são criadas.
+
+-- Jan 04, 2002 - jr
+
+ * descriptor.c: Ocultação da senha do snoop durante a troca de senhas.
+
+ * stats.c: Adição de 40 bytes aos cálculos de tráfego de entrada e saída,
+   para aumentar a precisão das estatísticas geradas pelo MUD. Esses 40 bytes
+   são para os cabeçalhos TCP (20 bytes) e IP (20 bytes). A precisão não é
+   total, pois é impossível saber como o Kernel irá tratar o pacote depois
+   que o MUD envia a informação, mas isso já melhora muito.
+
+-- Jan 05, 2002 - jr
+
+ * interpreter.c: Comando APPEAR agora é nível 106 (LVL_DEMIGOD).
+
+VitaliaMUD v0.13.0 liberado.
+
+-- Jan 06, 2002 - jr
+
+ * handler.c: Corrigido problema que fazia com que os arquivos de objetos dos
+   jogadores desaparecessem misteriosamente. Na verdade, o comando STAT FILE,
+   quando chamava a função extract_char(), apagava os arquivos de jogadores
+   com status "crash".
+
+ * act.other.c: Corrigido problema que permitia que jogadores usassem RECALL
+   estando presos ou mortos.
+
+ * Adicionado suporte a mtrace().
+
+ * db.c, main.c: Limpeza da memória no encerramento do MUD quando o suporte
+   a mtrace() está ativado.
+   + shop.c: Limpeza das lojas.
+   + fight.c: Limpeza das mensagens de luta.
+   + clan.c: Limpeza dos clans.
+   + board.c: Limpeza dos quadros.
+   + act.social.c: Limpeza das mensagens de sociais.
+
+ * Correção de vários pequenos memory leaks. O principal memory leak que eu
+   estava procurando eu não pude encontrar.
+
+ * interpreter.c, character.c, cmd.wiz.modify.c, objsave.c:
+   Correção de bug que (novamente) causava erros nas contagens de horas de
+   jogo dos jogadores.
+
+ * act.informative.c: Remoção dos espaços em branco no comando SCORE, para
+   "ocupar menos espaço".
+
+-- Jan 07, 2002 - jr
+
+ * objsave.c: Corrigido bug que fazia com que objetos que são vestidos no
+   rosto e no nariz não voltassem vestidos quando se retornava ao jogo.
+
+ * Várias pequenas mudanças incorporadas de um outro branch, onde estou
+   transformando as áreas e salas em listas.
+
+-- Jan 09, 2002 - jr
+
+ * cmd.wiz.modify: Corrigido bug no comando PEACE que extrapolava os limites
+   da sala.
+
+-- Jan 11, 2002 - jr
+
+VitaliaMUD v0.13.1 liberado.
+
+-- Jan 12, 2002 - jr
+
+ * clan.c: Correção de minúsculo memory leak (uns 2 bytes por clã... :-P).
+
+ * log.c: Pequenas melhorias no sistema de log.
+
+-- Jan 24, 2002 - jr
+
+ * spell_parser.c: Adicionada a flag TAR_SELF_ONLY a todas as magias skin like
+   something.
+
+ * magic.c: Adicionado limite de nível (diferença máxima de 10 níveis) a todas
+   às magias skin like rock, steel and diamond.
+
+ * interpreter.c: Comando TELEPORT passa para nível 106.
+
+VitaliaMUD v0.13.2 liberado.
+
+-- Jan 25, 2002 - jr
+
+ * db.c: Pequenas melhoras na leitura dos arquivos *.spc, acompanhando as
+   mudanças da versão 0.0.2 do libbx.
+
+-- Jan 27, 2002 - mp
+
+ * limits.c: Personagens sonham durante o sono, dependendo da saúde.
+
+-- Feb  2, 2002 - jr
+
+ * (tudo): Incorporação do branch p-link à versão padrão do respositório.
+ 
+------ Início das mudanças no branch p-link ------
+
+-- Jan 12, 2002 - jr (p-link)
+
+ * Implementação de extração 'atrasada' para personagens, de forma que os
+   personagens não são extraídos no momento que morrem. Estes permanecem
+   no jogo até o próximo ciclo, mesmo mortos, dificultando alguns tipos
+   de quedas.
+
+ * As áreas e salas foram transformadas em listas. Novos parsers, melhores e
+   mais inteligentes, e muitas, MUITAS mudanças por todo o código do MUD.
+   + Novos arquivos: zone.c, zone.h
+
+ * Implementados os comandos CREATE e DESTROY, para criar e destruir coisas
+   com o MUD online. Graças à implementação acima, isso começa a se tornar
+   possível.
+   + Novo arquivo: cmd.wiz.creation.c
+
+-- Jan 23, 2002 - jr (p-link)
+
+ * (tudo): Os protótios de mobs foram colocados em uma lista, junto com a
+   lista de salas dentro das áreas. A estrutura Character foi dividida em
+   duas, Player e Mobile, mantendo a Character como base de ambas. Character
+   mantém informações comuns a PCs e NPCs, como sexo, nível, nome, etc. As
+   estruturas contém Character como seu primeiro membro, permitindo casting
+   direto de uma estrutura para outra. Essas duas mantém informações relativas
+   a apenas o tipo específico. No caso da estrutura Mobile, esta é linkada a
+   uma outra estrutura: MobProto. Todas essas mudanças aumentaram muito a
+   robustez do código do mud, mas por outro lado, confundir as estruturas e
+   tentar acessar um membro de Player no Mobile, ou vice-versa, tem um preço
+   muito mais caro.
+   + Novos arquivos: player.c, player.h, mobile.c, mobile.h, mob-proto.c,
+     mob-proto.c
+
+ * Mudança no formato do playerfile, em decorrência das mudanças acima.
+
+ * Várias pequenas correções de defeitos que foram sendo encontrados durante
+   todo esse processo, incluindo uma meia dúzia do CircleMUD...
+
+ * player.c: Suporte a senhas MD5, aumentando a segurança do MUD.
+
+ * cmd.wiz.info.c: Buffer dinâmico para o comando STAT ROOM.
+
+ * player.c: Na função save_char(), limpeza da estrutura PlayerStore quando
+   não for possível ler a atual.
+
+-- Jan 28, 2002 - jr (p-link)
+
+ * Os protótipos de objetos foram colocados em lista. Criadas novas macros
+   para simplificar um pouco a vida, e algumas mudanças nas estruturas
+   Object (antigo obj_data) e ObjStore (antigo obj_file_elem). Como a
+   compatibilidade dos rent files já foi pro saco mesmo, aproveitei e
+   adicionei 2 novos campos de valores para os objetos (V4 e V5). Por
+   enquanto livres, mas nunca se sabe o que será necessário no futuro...
+   + Novos arquivos: obj-proto.c, obj-proto.h
+
+ * O shop.c foi a minha maior dor-de-cabeça na mudança dos protótipos dos
+   objetos. Todo o código dependia muito da igualdade objeto-carregado <->
+   protótipo-de-objeto. Foram necessárias inúmeras adaptações, e como
+   conseqüência, eu condenei o sistema de lojas. Irá funcionar dessa forma
+   por pouco tempo, e em breve estarei refazendo-o a partir do zero.
+
+ * Morre os bitvectors fixos de 64 bits... estavam dando muita dor de cabeça.
+   Os bitvectors que ainda estão folgados, como PLR, MOB e PRF, foram
+   alterados para 32 bits (na verdade, continuam bitvector_t, que agora é
+   u_int32_t). Para acomodar o bitv AFF, que estaria próximo da saturação
+   (29 de 32 flags disponíveis), eu criei um novo sistema de bitvectors,
+   usando uma array char[] de tamanho definível, e novas macros para
+   ajustá-la: CHK(), SET(), CLR() e TOG(). Assim, se um dia chegarmos a...
+   200 ou 300 flags, não será necessário mudar de sistema. O ponto fraco
+   dessa técnica é a impossibilidade de tratar duas flags juntas. Cada flag
+   deve ser verificada ou ajustada uma de cada vez. Inicialmente, o tamanho
+   do bitv AFF é de 64 bits.
+
+ * Mudança na "flag" de syntax check. O antigo argumento "-c" continua sendo
+   aceito, e agora é possível usar também "-cstd", que mostra os erros
+   encontrados no carregamento do mud em um formato mais padronizado:
+
+   $ bin/vitalia -c
+   vitalia: Syntax check mode enabled.
+   (...)
+   SCHECK: Loading mobiles...
+   SYSERR: 12.mob:23: Mob #1202: Format error.
+   SCHECK: Loading objects...
+   WARNING: 12.obj:46: Obj #1203: redundant keywords.
+
+   $ bin/vitalia -cstd
+   vitalia: Std syntax check mode enabled.
+   (...)
+   Loading mobiles...
+   lib/world/mob/12.mob:23: Mob #1202: Format error.
+   Loading objects...
+   lib/world/obj/12.obj:46: Obj #1203: redundant keywords.
+
+   Isso permitiu uma integração muito fácil com o VIM, e eu aproveitei para
+   fazer a correção das palavras-chave que estavam repetidas (que o MUD
+   acusava mais de 1000 erros) em 25 minutos, tarefa que sem a ajuda dessa
+   integração levaria umas 3 horas no mínimo.
+
+ * zone.c, room.c, mob-proto.c, obj-proto.c:
+   Implementação de "keep-going" quando no modo de syntax checking, ou seja,
+   mesmo depois de encontrar erros na leitura de salas, mobs ou objetos, o
+   MUD tenta ao máximo continuar lendo e carregando, mostrando todos os erros
+   encontrados. Assim, é possível ver todos os erros de um arquivo de uma
+   só vez, sem precisar ficar naquela tarefa "corrige, testa, corrige, testa,
+   corrige..." até todos os erros estarem corrigidos.
+
+-- Jan 30, 2002 - jr (p-link)
+
+ * text.c:
+   Encontrado o Memory Leak que estava me deixando maluco.  Não é à toa que
+   nenhum Memory Profiler achava o bendito: ele estava dentro da glibc,
+   um bug da função realloc().  De acordo com o info da glibc:
+
+   "If you pass a null pointer for PTR, `realloc' behaves just like
+   `malloc (NEWSIZE)'."
+
+   Só que não funciona bem assim.  O sistema vmString usava realloc() para
+   alocar e realocar memória, só que cada vez que ele era usado para alocar
+   memória, ele desperdiçava algumas dezenas de bytes.  Enfim, depois de
+   fazer algumas mudanças para usar malloc() para alocar, os resultados:
+
+   Inicialização completa do MUD, antes:
+   # of Allocations: 104196      Total Bytes: 6771953
+
+   Depois:
+   # of Allocations:  61723      Total Bytes: 4748849
+
+   Quase 2Mb de memória desperdiçados.
+
+ * Conversão da lista de Descriptors de single para double-linked.
+
+ * playerconv.c: Conversor de playerfile.
+
+-- Jan 31, 2002 - jr (p-link)
+
+ * objconv.c: Conversor de objetos.
+
+ * listrent.c: Adição de algumas funcionalidades, suporte a casas.
+
+ * Os comandos mlist, olist e rlist foram incorporados em um único módulo,
+   economizando algumas funções e estruturas que, possuiam cópias idênticas
+   nos 3 módulos.
+   + Arquivos excluidos: rlist.c, mlist.c, olist.c
+   + Novos arquivos: gen-list.c
+
+ * gen-list.c: Adicionados os argumentos zon:.. e spec:.. aos comandos ?list,
+   além da opção "spec" para o argumento show:...
+
+ * email.c, ban.c, cmd.wiz.system.c: As listas xnames, xhosts e xusers, que
+   eram baseadas em funções (arquivo list.c) foram convertidas para macros,
+   com o auxílio da estrutura Txt.
+
+ * utils.h, defs.h: Remoção do antigo sistema de listas baseado em funções.
+   + Arquivos excluidos: list.c
+
+-- Feb  1, 2002 - jr (p-link)
+
+ * cmd.wiz.info.c: Comando OWHERE aperfeiçoado.
+
+------ Fim das mudanças no branch p-link ------
+
+-- Feb  2, 2002 - jr
+
+ * Os módulos act.*.c mudaram de nome para cmd.*.c.
+
+ * db.c: Divisão da função index_boot() em duas, para simplificar.
+
+ * plugin.c, plugin.h: Suporte a plugins, que podem ser carregados durante o
+   jogo! O carregamento, por enquanto, é feito apenas através de comandos.
+   + plugins/demo-spec.c: Plugin de demonstração, de uma nova spec-proc para
+     a puff.
+   + interpreter.c: Comandos PLOAD e PUNLOAD.
+
+-- Feb  3, 2002 - jr
+
+ * cmd.item.c: Correção do bug que permitia criação de dinheiro através do
+   comando JUNK.
+
+ * player.c, player.h: Nova flag PRF_HOLYPOWER, para ativar ou desativar
+   alguns dos poderes dos Deuses.
+   + cmd.other.c: Comando HOLYPOWER.
+   + cmd.info.c: Commando TOGGLE.
+   + cmd.wiz.modify.c: Comando SET PLAYER HOLYPOWER.
+
+ * room.c, room.h: Novas flags de porta: EX_DENY_OPEN e EX_DENY_CLOSE, que
+   impedem abertura e o fechamento de portas da maneira usual.
+   + cmd.move.c: Uso das flags pelos comandos OPEN e CLOSE.
+
+ * room.c, room.h: Criação de campos-extra em salas (opção OX).
+   + cmd.wiz.info.c: Comando STAT ROOM.
+
+ * spec_procs.c: Nova specproc "magik", permite a abertura e o fechamento de
+   portas através de palavras ditas na sala. Usa os "campos-extra" (vide
+   item acima).
+   OX magik "frase" {open|close|lock|unlock} {north|south|...}
+
+ * magic.c: Magias fireshield e thistlecoat não podem mais serem usadas ao
+   mesmo tempo.
+
+ * plugin.c, plugin.h: Algumas melhorias, suporte ao envio de parâmetros para
+   o plugin sendo carregado.
+
+-- Feb  4, 2002 - jr
+
+ * socket.c: Chamadas para ssRecordInput() e ssRecordOutput() são agora dois
+   pointers configuráveis.
+
+-- Feb  5, 2002 - jr
+
+ * player.c: Compatibilidade de senhas para a função check_passwd().
+
+ * main.c: Carregamento de plugins na inicialização do MUD.
+
+ * descriptor.c, fight.c, interpreter.c: Suporte a alguns dos eventos possíveis
+   para plugins.
+
+ * stats.c: Módulo stats foi transformado em dois plugins: stats e mrtg.
+   + Novos arquivos: plugins/stats.c, plugins/mrtg.c
+   + utils.c: Função abbr_num() foi transferida para cá.
+
+ * cmd.info.c: Mais uma mudança no formato do comando SCORE. Digitando apenas
+   SCORE, o comando mostra apenas as informações mais básicas sobre o
+   personagem, e digitando 'SCORE +' ou 'SCORE ++', informações mais detalha-
+   das são exibidas. Espero agora conseguir agradar os gregos e os troianos.
+
+ * objsave.c: Correção do carregamento de objetos, que criava recipientes de
+   líquido com as palavras-chave erradas.
+
+ * mobile.c: Corrigido bug que criava mobs sem dinheiro e sem experiência.
+
+-- Feb  6, 2002 - jr
+
+ * shop.c: Corrigido bug que derrubava o mud ao tentar vender objetos nas
+   lojas. Defeito decorrente do projeto p-link.
+
+ * cmd.wiz.show.c: Comando SHOW ZONES não mostra mais a lista de salas de uma
+   área, uma vez que não é necessário, pois há o comando RLIST para isso.
+
+ * handler.c: extract_char() remove os objetos do corpo do personagem
+   imediatamente, no momento que a chamada é executada.
+
+-- Feb  7, 2002 - jr
+
+ * mime.c, mime.h: Novo módulo para composição de mensagens no formato MIME
+   (ou seja, com anexos, codificação, etc).
+
+ * cmd.wiz.approve.c: Os comandos APPROVE, REJECT e CHPASS foram separados
+   em um módulo diferente, onde podem compartilhar algumas estruturas e
+   dados em comum. Aperfeiçoamento destes comandos. O corpo das mensagens
+   agora é lido de fora do código do MUD, e construído no momento da
+   composição das mensagens, substituindo campos entre «» por dados
+   fornecidos nas funções.
+
+ * email.c, email.h: Simplificação da interfaçe de envio de e-mails.
+   + mail.c, cmd.wiz.approve.c: Mudanças relacionadas à nova interface do
+     módulo email e ao uso do novo módulo mime.
+
+-- Feb  8, 2002 - jr
+
+ * helper/: O helper morreu.  (sublime, não??)
+
+ * main.c: O MUD agora ajusta as variáveis de ambiente PATH, VITALIA e
+   VITALIA_LIB na inicialização. Na variável PATH é adicionado o diretório
+   bin/ do MUD. As variáveis VITALIA e VITALIA_LIB são criadas contendo,
+   respecitivamente, o diretório base e o diretório lib/ do MUD.
+
+ * email.c: O envio de e-mails agora é feito chamando o programa vitalia-smtp,
+   que não é mais parte essencial básica do VitaliaMUD.
+
+ * email.c, cmd.wiz.show.c: Comando SHOW MAILQUEUE não existe mais.
+
+-- Feb 15, 2002 - jr
+
+ * (tudo): Mudanças drásticas na organização da tabela de comandos.
+   Cada comando e subcomando possui uma definição de suas propriedades
+  '(nivel, posição e função) registradas em variáveis no próprio arquivo onde
+   se encontra a função. Essas variáveis são importadas no módulo
+   interpreter.c, onde são usadas para construir a lista de comandos.
+   Agora existem duas listas de comandos, uma para comandos em inglês e outra
+   para comandos em português. Ambas são criadas dinamicamente e
+   simultaneamente durante a inicialização do MUD. Quando o jogador digita
+   um comando, esse comando será procurado na lista que concorda com sua
+   preferência. Mobs usam SEMPRE os comandos em inglês.
+
+ * special.c, special.h, spec_procs.c: Várias mudanças nas specprocs,
+   especialmente por conta das modificações acima. As specprocs agora não
+   possuem mais um número fixo de argumentos, e pode variar de acordo com o
+   evento invocado.
+
+ * player.h, player.c: Nova flag PRF_PT, que é usada quando o jogador prefere
+   digitar comandos em português.
+   + cmd.other.c: Novo comando LANG para selecionar a tabela de comandos
+     que deverá ser usada.
+   + cmd.wiz.modify.c: Comando SET PLAYER PT.
+
+ * cmd.wiz.system.c: Comando RELOAD foi transferido para cá.
+
+ * cmd.social.c: Mudanças no sistema de sociais. O arquivo de socials agora
+   tem o formato bx, e é possível carregar e recarregar os sociais com o
+   MUD online.
+   + cmd.wiz.system.c: Comando RELOAD SOCIALS.
+
+-- Feb 16, 2002 - jr
+
+ * interpreter.c: Correção (mais uma vez) do bug que errava a contagem de
+   tempo de jogo dos jogadores, dessa vez afetando os jogadores recém
+   criados.
+
+ * plugin.c, plugin.h: Novo evento on_player_speech() implementado. É chamado
+   quando um jogador fala em qualquer canal do MUD. Pode ser útil no futuro,
+   para criar controlador de flood ou filtro de palavrões.
+   + Novos arquivos: channels.h
+   + cmd.comm.c, cmd.wiz.comm.c, clan.c: Chamadas ao evento.
+
+ * players.h, levels.h: Os níveis padrões (LVL_IMPL, LVL_GOD, etc) foram
+   passados para um arquivo à parte, por serem usados pela função log(), que
+   é prototipada por padrão. O arquivo levels.h é incluído pelo log.h.
+
+ * plugins/cmdutil.c: Com a confusão que ficou por existir duas tabelas de
+   comandos, criei um plugin com 3 comandos que ajudam com informações sobre
+   os comandos. SHOW COMMAND mostra informações básicas sobre um comando
+   qualquer, SHOW CMDPARITY mostra a paridade entre os comandos das duas
+   tabelas e SHOW CMDABBREV mostra os comandos que combinam com uma
+   determinada abreviação.
+
+-- Feb 17, 2002 - jr
+
+ * fight.c, special.c: Não tentar executar SpecProcs de mobs que estão sendo
+   extraídos.
+
+-- Feb 19, 2002 - jr
+
+ * editor.c editor.h: Melhorias na interface do Editor. O controle específico
+   agora é feito no módulo que usa o Editor, e não no próprio. Isso permite
+   que o Editor seja usado em qualquer lugar sem a necessidade de recompilar
+   o módulo editor.c.
+   + ban.c, boards.c, clan.c, cmd.wiz.util.c, interpreter.c, mail.c:
+     Mudanças em todas as funções que usavam o Editor, para se adaptarem à
+     nova interface.
+   + descriptor.c: Se a conexão do jogador cair durante o uso do Editor,
+     close_socket() chama a função editor_stop() para cuidar dos dados que
+     ficaram retidos, ao invés de tentar cuidar manualmente da situação.
+     Inclusive, a forma antiga tinha um memory-leak que eu descobri quando eu
+     fui acertar a função...
+
+ * modify.c, utils.c: Função smash_tilde() transferida para o módulo utils.c,
+   e não é mais parte obrigatória do Editor. Se necessário, a função que usa
+   o Editor deverá usar smash_tilde() após receber o resultado do Editor.
+   + ban.c, cmd.wiz.util.c: Uso manual do smash_tilde().
+
+-- Feb 24, 2002 - jr
+
+ * boards.c, character.c, clan.c, cmd.comm.c, cmd.fight.c, cmd.info.c,
+   cmd.item.c, cmd.move.c, cmd.wiz.comm.c, cmd.wiz.modify.c, handler.c,
+   house.c, room.c, shop.c, spell_parser.c, spells.c: Aumento do uso da
+   flag HOLYPOWER.
+
+ * defs.h: Como o padrão C99 define, os tipos u_intN_t foram substituídos
+   por uintN_t. Preciso verificar se o Cygwin suporta essas novos tipos.
+
+-- Mar  9, 2002 - jr
+
+ * configure.in, aclocal.m4: Realmente, como suspeitei na anotação acima, o
+   Cygwin não tem suporte a uintN_t, como o padrão C99 define. Fiz uma macro
+   no aclocal.m4 e uma chamada no configure.in para fazer essa checagem
+   durante o configure.
+
+-- Mar 13, 2002 - jr
+
+ * fight.c: Função set_fighting() aceita um novo parâmetro, que especifica
+   a habilidade ou o ataque utilizado para iniciar a luta.
+   + character.h: Nova variável para a estrutura ChSpecials.
+   + character.c: Zeragem dessa variável.
+   + castle.c, spec_procs.c: Atualização das chamadas à set_fighting().
+   + cmd.wiz.info.c: Atualização do comando STAT PLAYER.
+
+ * spec_procs.c, class.h: Macros LEARNED, MINGAIN e MAXGAIN movidas para o
+   arquivo class.h.
+
+ * character.c: Novo evento interno on_player_flee(), que é chamado sempre
+   que um jogador abandona a luta (seja por flee, escape, comando recall ou
+   magia word of recall). O evento se encarrega de diminuir a experiência
+   do jogador que fugiu,
+   + cmd.fight.c: Atualização dos comandos FLEE e ESCAPE.
+   + cmd.other.c: Atualização do comando RECALL.
+   + spells.c: Atualização da magia word of recall.
+
+ * character.c: on_player_flee(): Detrimento da habilidade combo attack se
+   o jogador fugir da luta após ter usado combo attack.
+   + spell_parser.c: Alguns aprimoramentos no worsen_skill().
+
+-- May  3, 2002 - jr (depois de um longo tempo distante)
+
+ * interpreter.c: Adicionado o comando VSTAT à listagem, que havia se perdido
+   durante a transição do sistema de comandos (vide Feb 15, 2002).
+
+-- May  4, 2002 - jr
+
+ * magic.c: Magia 'skin like diamond' não acumulava duração, quando deveria.
+
+ * cmd.comm.c: Correção da chamada à função event_special() para o comando SAY.
+
+-- May  9, 2002 - jr
+
+ * cmd.fight.c: Correção de bug quando um NPC usava o comando ESCAPE.
+
+ * spells.c: Correção de bug quando um NPC lançava ressurect ou raise dead.
+
+-- May 11, 2002 - jr
+
+ * cmd.item.c, cmd.other.c, fight.c, magic.c:
+   Correção de alguns bugs no manuseio dos bitvectors de afetamento (SET() e
+   CLRALL()).
+
+ * cmd.move.c:
+   Correção de um bug nos comandos de movimento, que instruiam o MUD a não
+   executar specprocs.
+
+ * cmd.wiz.modify.c:
+   Comando SET NAME não alterava o "Keyword" do jogador cujo nome era alterado,
+   ficando assim inacessível até que este saísse do jogo.
+
+-- May 12, 2002 - jr
+
+ * room.c: Checagem se o sector-type das salas é válido.
+
+-- May 19, 2002 - jr
+
+ * player.c: Correção de um bug que fazia com que o primeiro personagem criado
+   ficasse sem fôlego.
+
+ * plugin.c, plugin.h: Evento on_player_command adicionado.
+   + plugins/demo-events.c: Demonstração do evento on_player_command.
+ 
+ * interpreter.c: Suporte aos eventos on_player_command, on_player_enter e
+   on_player_quit.
+
+ * plugins/debug.c: Plugin para ajudar na depuração de erros.
+
+ * descriptor.c: Não mostrar prompt para conexões com a flag DSC_PAUSE.
+
+-- May 22, 2002 - jr
+
+ * email.c: Correção de erro de lógica que fazia com que sites com nomes
+   semi-coincidentes fossem atingidos pela mesma entrada nos XHOSTS. Ex:
+   a entrada "brasnet.com.br" atingia também "canbrasnet.com.br".
+
+ * cmd.wiz.approve.c: O comando REJECT agora ajusta o título do personagem
+   apagado para o motivo de sua rejeição, para facilitar uma possível
+   consulta futura.
+
+-- May 23, 2002 - jr
+
+ * (tudo): Substituição das chamadas às antigas funções buf*() pelas novas
+   vmStr*().

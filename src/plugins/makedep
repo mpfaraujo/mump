@@ -1,0 +1,17 @@
+#!/usr/bin/perl
+# vim:ts=3:sts=0
+
+print "# VitaliaMUD plugin dependency file.\n";
+print "# This is a generated file, *DO*NOT*EDIT*.\n";
+ARG: for $ARG (@ARGV) {
+	$HANDLE = "";
+	open (FL, "< $ARG") or die "Couldn't open $ARG: $!";
+	while (<FL>) {
+		chop;
+		if (/PLUGIN_HANDLE\("(.+?)"\)/) { $HANDLE = $1; }
+		if (/PLUGIN_DEP\("(.+?)"\)/ and $HANDLE ne "") {
+			print "$HANDLE $1\n";
+			next ARG;
+		}
+	}
+}

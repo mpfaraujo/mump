@@ -1,0 +1,27 @@
+CircleMUD v3.0 Shop File~
+#308~
+302
+304
+305
+-1
+1.70
+0.70
+-1
+Desculpe, eu não tenho esse item.~
+Você não parece ter esse item.~
+Eu não negocio este tipo de mercadoria.~
+Eu não posso pagar por isso!~
+Você não pode pagar por isso, Vândalo!~
+Serão %d moedas, obrigado!~
+Eu lhe darei %d moedas por isso.~
+0
+2
+304
+0
+308
+-1
+9
+12
+14
+20
+$~

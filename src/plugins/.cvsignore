@@ -1,0 +1,4 @@
+Makefile
+*.d *.so
+plugins.dep
+plugins.list

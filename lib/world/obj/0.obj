@@ -1,0 +1,230 @@
+#0
+bug~
+um bug~
+Este objeto é RUIM!  Se você está vendo isso, deve haver um bug no jogo.
+Por favor, reporte imediatamente usando o comando BUG.~
+~
+13 0 0
+0 0 0 0
+0 0 0
+#2
+chave~
+uma chave~
+Uma chave com aparência ligeiramente irreal está aqui.~
+~
+18 cdfq a
+0 0 0 0
+1 0 0 108
+#5
+corpo~
+o corpo de um monstro~
+O corpo de um monstro está aqui.~
+~
+25 cdq 0 0
+0 0 0 0
+1000 0 100000 0
+#10
+pão viagem lemba~
+um pão de viagem~
+Um pão de viagem foi deixado aqui.~
+~
+19 g 1
+24 0 0 0
+1 50 50
+E
+pão viagem lemba~
+O pão de viagem é a comida tradicional dos elfos durante viagens, sendo
+chamado de lembas.  Dizem que eles saciam a fome dos cansados viajantes
+rapidamente.
+~
+#11
+punhado morangos silvestres~
+um punhado de morangos silvestres~
+Um punhado de apetitosos morangos silvestres foi deixado aqui.~
+~
+19 g 1
+24 0 0 0
+1 50 50
+E
+punhado morangos silvestres~
+Esses morangos devem ter vindo de algum lugar muito especial... São grandes,
+vermelhos, cheirosos... Você começa a salivar só de pensar em comê-los!
+Hum... Que tal fazer uma torta com eles?
+~
+#31
+portal~
+um portal nebuloso~
+Um portal nebuloso flutua aqui.~
+~
+26 cdeg 0 0
+0 0 0 0
+0 0 0 0
+#32
+portal~
+um portal~
+Você vê um portal aberto aqui.~
+~
+26 cdeg 0 0
+0 0 0 0
+0 0 0 0
+#33
+saída~
+a saída do portal~
+Você vê a saída do portal, brilhando por entre as névoas.~
+~
+26 cdeg 0 0
+0 0 0 0
+0 0 0 0
+#40
+bandagem bandagens~
+várias bandagens~
+Várias bandagens foram deixadas aqui.~
+~
+11 0 abcdefghilm 0
+0 0 0 0
+0 0 0 0
+#63
+mapa midgaard~
+um mapa de Midgaard~
+Um mapa de Midgaard foi deixado aqui.~
+~
+12 e ao
+0 0 0 0
+1 67 20
+E
+mapa midgaard~
+ ,----------,                    :
+ | Mapa de  |                    |
+ | Midgaard |    Tabuleiro <--   +   --> Zona
+ '----------'    de Xadrez       |       Newbie
+                          (Grande Campo)
+                                 |
+                                 +
+                                 |
+                                 |
+                       Campos <--+
+                                 |
+                                 |
+                             Altar do
+                              Templo
+             :                   |
+             |                   |
+       <-- Fonte -- Leitura -- Templo -- Doacoes
+             |                   de
+             :                Midgaard                Recepcao
+                                 |      Correios    _,-'
+                   Assoc.        |           |  _,-'
+                 Clerigos -- Praca do -- Grunting---Bar
+                              Templo     Boar Inn
+                                 |
+        Assoc. Loja de           |              Loja de
+       Druidas Magica  Padaria   |    Armazem   Armas
+           |       |      |    Praca     |        |        Portao
+      <--Portao----+------+---Mercado----+--------+--------Leste-->
+         Oeste     |      |      |       |        |         |
+           |    Assoc.  Loja de  |    Loja de   Assoc.     Loja de
+         (Estr.  Magos  Armaduras|    Animais  Guerreiros  Agua
+          Muro)                  |
+           |                     |                    Loja de Mapas
+           |                   Praca                        |
+           +--  (Beco  ---+----Comum-----(Beco Escuro)------+
+           |  Miseravel)  |      |       |        |         |
+           |            Grubby   |    Assoc.   O Dique   Deposito
+           |             Inn     |    Ladroes     |      Deserto
+         (Estr.               Dep. de             |
+          Muro)                Lixo               |
+           |             Esgoto-'                 |
+           |                                   Rio de
+  <==== [Ponte] ============================== Midgaard =============>
+           |
+           |
+           +-----------+-(Passeio)--+-------------+----------+
+           |           |            |             |          |
+           |           +            +----Cafe     +---Vintem |
+           |           |  Parque--v |             |          |
+           |  Quartel  |         +--+--+          |          |
+           |    de ----+----+----+--o--+-----+----+---Escrit |
+           |  Guarda   |                          | Prefeito |
+           |           +            +-(Esmeralda)-+          |
+       (Passeio)       |            |                    (Passeio)
+           |           +---(Estrada-+-do Parque)--+          |
+           |                        |             |          |
+           |           +-(Esmeralda)+             +---Rua    |
+           |           |                          |   Olmo   |
+           |           +                          +          |
+           |           |                          |          |
+  Portao<--+-----------+-------(Passeio)----------+----------+
+    Sul                                           |
+                                              Cemiterio
+~
+#64
+mapa newbie sobre-terrâneo~
+um mapa da Zona Newbie~
+Um mapa da Zona Newbie foi deixado aqui.~
+~
+12 e ao
+0 0 0 0
+1 131 20
+E
+mapa newbie sobre-terraneo~
+ ,--------------,                                             Sacada
+ | Zona Newbie  |                                            _,-'|
+ |--------------|                                        _,-'    |
+ | Ala superior |           Sala da              Escadarias      |
+ '--------------'           Estatua--Antecamara----Norte         |
+                               |                     |           |
+                               |                     |           |
+                          Antecamara                 |           |
+                           Iluminada                 |        Sacada
+                               '                     |       _,-'
+                               ,                     |   _,-'
+  Comeco da   Antecamara      Um     Antecamara  Escadarias
+   Passagem------Suja--------Nexus-  -Iluminada-----Sul
+      |           '            |                     |
+      |           ,            |                     |
+      |        Pequeno      Mais da              Passagem
+<--Entrada      Quarto-  -Antecamara             Estreita
+                               |                     '
+                               |                     ,
+   Final da   Antecamara     Outro                Sala do
+<--Passagem----Iluminada-----Canto------  ------Alquimista
+                                               _,-'
+~
+#65
+mapa newbie sub-terrâneo~
+um mapa da Zona Newbie - Sub-terrâneo~
+Um mapa da Zona Newbie foi deixado aqui.~
+~
+12 e ao
+0 0 0 0
+1 263 20
+E
+mapa newbie sub-terraneo~
+ ,--------------, Curva na                  Interseccao               Outro
+ | Zona Newbie  | Passagem--------------------em 'T'------------------Canto
+ |--------------|     |                          |                      |
+ | Ala inferior |     |                          |                      |
+ '--------------'     |        Canto na          |          Outra       |
+                      |       Antecamara---------|----------Curva       |
+                      |            |             |            |         |
+                      |            |             |            |         |
+                   A Sala          |             |        Passagem      |
+                  Vermelha---------|-------------|--------Dividida      |
+                 _,-'              |             |            |         |
+                                   |             |            |         |
+     Uma Sala     Passagem   Cruzamento de       |            |     Canto do
+       Maior----Leste-Oeste---Corredores---------|------------|------Quarto
+         |                         |             |            |
+         |                         |             |            |
+        Uma                        A  _,-'     Outro     Interseccao
+     Passagem-------------------Entrada        Canto----de Passagens
+         |                         |                          |
+         |                         |                          |
+         |                     Curva na     Desvio para  Mais outro
+         |                     Passagem--------o sul--------Canto
+         |                                       |
+         |                                       |
+     Uma Sala                                Uma Sala
+      Grande----------------------------------Grande
+~
+$

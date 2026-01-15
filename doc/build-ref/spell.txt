@@ -1,0 +1,113 @@
+                .v~
+               .(W      ';;'    ';' ,,   ,      ,;;  ';;   ,,
+              /<M.       ;;     ,'  ''  ,;      ''    ;;   ''
+\~b__________/$@|\--------;;   ,'  ';; ';;'' .,'';.   ;;  ';;  .,'';.-------.
+ >@)$$$$$$$$($( )#H>======';, ,'    ;;  ;;   '' ,;;   ;;   ;;  '' ,;;===----->
+/_p~~~~~~~~~~\$@|/---------';;;     ;;  ;;   .,' ;;   ;;   ;;  .,' ;;-------'
+              \<M`           ;     ,;;, ';,' ';,';;.',;;, ,;;, ';,';;.'
+               `(B
+_________________`?____________________[ Referência para Criação de Áreas ]___
+
+Autores: Juliano Ravasi Ferraz <blug@mud.linkway.com.br>
+	 Ana Carolina Cyrino <nemesis@mud.linkway.com.br>
+
+$Id: spell.txt,v 1.7 2001/11/30 04:51:49 blug Exp $
+
+################################################################################
+ Magias
+################################################################################
+
+   1	armor
+   2	teleport
+   3	bless
+   4	blindness
+   5	burning hands
+   6	call lightning
+   7	charm person
+   8	chill touch
+   9	clone
+  10	color spray
+  11	control weather
+  12	create food
+  13	create water
+  14	cure blind
+  15	cure critic
+  16	cure light
+  17	curse
+  18	detect align
+  19	detect invis
+  20	detect magic
+  21	detect poison
+  22	dispel evil
+  23	earthquake
+  24	enchant weapon
+  25	energy drain
+  26	fireball
+  27	harm
+  28	heal
+  29	invisible
+  30	lightning bolt
+  31	locate object
+  32	magic missile
+  33	poison
+  34	prot from evil
+  35	remove curse
+  36	sanctuary
+  37	shocking grasp
+  38	sleep
+  39	strength
+  40	summon
+  41	ventriloquate
+  42	word of recall
+  43	remove poison
+  44	sense life
+  45	animate dead		(não implementado)
+  46	dispel good
+  47	group armor
+  48	group heal		(não implementado)
+  49	group recall		(não implementado)
+  50	infravision
+  51	waterwalk
+  52	stoneskin
+  53	fireshield
+  54	improved armor
+  55	disintegrate
+  56	identify		(magos)
+  57	talkdead
+  58	raise dead
+  59	ressurect
+  60	vamp touch
+  61	breath
+  62	fly
+  63	paralyse
+  64	aid
+  65	portal
+  66	skin like wood
+  67	skin like rock
+  68	skin like steel
+  69	skin like diamond
+  70	burst of flame
+  71	burst of fire
+  72	ignite
+  73	invigor
+  74	minor healing
+  75	lightning blast
+  76	regeneration
+  77	thistlecoat
+  78	cascade hail
+  79	dance of fireflies
+  80	stinging swarm
+  81	fury of air
+  82	evoke crow
+  83	evoke wolf
+  84	evoke bear
+  85	evoke lion
+  86	create nectar
+ 201	identify		(pergaminho)
+ 202	fire breath		(não implementado)
+ 202	gas breath		(não implementado)
+ 202	frost breath		(não implementado)
+ 202	acid breath		(não implementado)
+ 202	lightning breath	(não implementado)
+ 207	youth			(poção)
+ 208	fire storm		(em testes, não use)

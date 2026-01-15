@@ -1,0 +1,61 @@
+CircleMUD v3.0 Shop File~
+#2505~
+2504
+2545
+2546
+3010
+3100
+3101
+-1
+2.1
+0.5
+19
+17
+-1
+Não existe isso em nosso estoque - tente a lista (list)!~
+Você não pode vender o que você não TEM!~
+Desculpe, não sou comprador disso.~
+Eu gostaria de comprar isso, mas eu não posso pagar.~
+Bah, volte quando você puder pagar!~
+Isso lhe custará %d moedas - obrigado.~
+Você leva %d moedas por isso!~
+0
+2
+2505
+112
+2518
+-1
+0
+28
+0
+0
+#2506~
+3050
+3051
+3053
+-1
+2.5
+0.3
+2
+3
+4
+10
+-1
+Repita, por favor?~
+Você não parece carregar isso!~
+O quê eu pareço? Um otário?~
+Desculpe, mas não posso pagar o suficiente por esse item.~
+Você não pode pagar por isso!~
+Você está fazendo um negócio por apenas %d!~
+Eu pagarei %d por isso.~
+0
+2
+2506
+112
+2519
+-1
+0
+28
+0
+0
+$~

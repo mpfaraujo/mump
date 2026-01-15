@@ -1,0 +1,219 @@
+{header}
+&B                 __   __   _    ________   ___ o°  __       _     ___
+&W       O MUNDO  &B|  |.' .'.'_| .'_    _.' .' _ `.  |  |    .'_|  .' _ `.
+&W            DE  &B|  ' .'  |  |    |  |   |  ' |  | |  |    |  | |  ' |  |
+&B                |  .'    |  |    |  |   |  .-.  | |  |___ |  | |  .-.  |
+&B                |.'      |_.'    |_.'   |_.' |_.' |____.' |_.' |_.' |_.'&n
+&B _______________________________________________________________[&W INFO &B]_______&n
+
+{#109 todo}
+- drink, sip, eat, taste
+- get, drop, put, donate
+- wear, wield, hold, remove
+- consider, hit, kill
+- alias
+- habilidades e magias
+- clan
+{index}
+   Esse texto existe para servir como um guia para os novos jogadores do
+Mundo de Vitália.  Aqui você encontrará informações úteis para iniciar seu
+jogo, dicas para uma melhor jogabilidade e uma fonte rápida para consultas
+de comandos.
+
+   Para facilitar a leitura e organizar as informações, o INFO é dividido em
+diversas partes.  Para acessar cada uma das partes, você deve digitar o
+comando &gINFO&n seguido do nome da parte que você quer ler.  Exemplo: &gINFO
+COMIDA&n.  Não é necessário escrever em maiúsculas, elas são usadas aqui
+apenas para destacar os comandos.
+
+   Eis os seguintes tópicos abordados no INFO:
+   &gINFO AJUDA           &nComo obter ajuda com comandos e outras informações.
+   &gINFO CONFIG          &nConfigurações iniciais para jogar.
+   &gINFO OBSERV          &nAprendendo a observar os lugares.
+   &gINFO COMUNIC         &nConheça e se comunique com os outros jogadores.
+   &gINFO MOVIM           &nAnde pelo mundo e explore novos lugares.
+{ajuda help}
+   No Mundo de Vitália há um completo sistema de ajuda que abrange todos os
+comandos, habilidades e magias, e também várias outras informações sobre o
+Mundo de Vitália.  Para acessar o sistema de ajuda, você deve digitar o
+comando &gHELP&n, opcionalmente seguido do nome do comando que você deseja
+consultar.  Digitando apenas &gHELP&n, você verá o índice de todos os capítulos
+da ajuda.  É uma forma de se conhecer a maior parte dos comandos do jogo.
+
+   No sistema de ajuda também há informações que não estão relacionadas
+diretamente com comandos, como as magias e outras informações
+características do jogo.
+
+   Tente digitar estes comandos:
+   &gHELP&n
+   &gHELP OBJETOS&n
+   &gHELP INFORMACOES&n
+   &gHELP AC&n
+{configurar terminal cores}
+   Uma das características mais marcantes do MUD, é a portabilidade e a
+facilidade para se acessar.  A portabilidade é decorrente do protocolo que é
+usado para a conexão: o TelNet.  O TelNet é um protocolo muito antigo, que é
+usado desde pouco tempo após o surgimento da InterNet, e portanto,
+praticamente todo sistema operacional possui um cliente de TelNet.  Contudo,
+o protocolo nem sempre é implementado da mesma forma em todos os sistemas.
+Você pode configurar o MUD para que haja maior compatibilidade com o seu
+cliente de TelNet.
+
+   Um recurso que pode ser ativado são as cores.  Elas facilitam a leitura
+das informações apresentadas pelo MUD.  Se o programa que você está usando
+para jogar MUD suporta cores, é recomendável que você ative, através do
+comando &gCOLOR NORM&n.  Logo que você digitar esse comando, você deverá ver uma
+frase onde a palavra "cores" aparece colorida.  Se a palavra não aparecer
+colorida, ou se aparecerem símbolos estranhos, então significa que seu
+programa não as suporta, e você pode desligar as cores pelo comando &gCOLOR
+DESL&n.
+
+   Alguns programas usam uma codificação diferente para cores, e elas podem
+aparecer trocadas para você.  Nesse caso, você pode consultar a ajuda para o
+comando &gTERM&n, que serve para selecionar o tipo de terminal (programa de
+TelNet) que você usa.
+{observar ver olhar}
+   Uma das coisas mais importantes é saber observar onde você está, e o que
+há a sua volta.  Os comandos para observar são: &gLOOK&n, &gEXAMINE&n e &gREAD&n.
+
+   Quando você digita &gLOOK&n apenas, você olha ao redor de você mesmo, para a
+sala onde você está.  O comando lhe fornecerá o nome da sala que você está,
+a descrição de como ela é, as direções para onde você pode ir, as pessoas e
+os objetos que você pode ver, dessa forma:
+
+&cO Templo de Midgaard&n                      <---- título da sala
+   Você está a sul do hall do Templo...   <-.
+com blocos gigantes de mármore, com...      |
+são cobertas por velhas pinturas de...      |
+   Grandes degraus descem logo após...       >- descrição
+monte sobre o qual o templo está...         |
+logo abaixo. Para oeste você pode...        |
+Doações é uma pequena sala para o...      <-'
+&c[ Saídas: n e s w d ]&n                     <---- saídas
+&gUm caixa automático está aqui.&n            <---- objetos
+&yUm pequeno gatinho leal está aqui.&n        <---- personagens
+
+   Você pode também pode olhar para os objetos, para ver como eles são, ou
+personagens, para ver sua descrição e o quê estão vestindo.  Para isso, você
+deve usar o comando &gLOOK&n, seguido do nome do objeto ou personagem que você
+quer ver.
+
+   Como exemplo, digitando &gLOOK CAIXA&n, o jogo lhe dirá:
+
+Há uma pequena nota no caixa, onde se lê:
+Para usar, digite 'BALANCE', 'WITHDRAW' <quantia>, ou 'DEPOSIT <quantia>'.
+Por favor, informe qualquer estranha ocorrência ao gerente do banco.
+
+   Neste caso, o jogo até lhe ensina como se usa o caixa automático.  Veja o
+exemplo de um personagem.  Digitando &gLOOK GATINHO&n, o jogo lhe dirá:
+
+O gatinho parece ser um gracioso, pequenino e destemido lutador.
+O gatinho está em excelente condição.
+
+   O jogo permite que você abrevie os comandos e os nomes dos objetos, para
+tornar a digitação mais rápida e prática.  Os comandos acima poderiam ser
+digitados apenas &gL CAI&n (look caixa) ou &gL GAT&n (look gatinho).  Tome cuidado
+quando for abreviar, pois você pode atacar o monstro errado, falar com a
+pessoa errada, ou descartar o objeto errado.
+
+   O comando &gEXAMINE&n (pode ser abreviado &gEXA&n) serve para examinar o interior
+de um objeto.  É útil principalmente para ver quais objetos estão guardados
+dentro de caixas ou sacolas, ou quais objetos estão no corpo de um monstro
+que foi morto.
+
+   O comando &gREAD&n serve para ler anotações, placas, quadros e outros
+objetos.
+{comunicar conversar}
+   O MUD é um ótimo lugar para conversar e conhecer novos amigos. Para saber
+quem está jogando MUD ao mesmo tempo que você, use o comando &gWHO&n. Ao
+digitar esse comando, o jogo lhe mostrará uma lista com os jogadores que estão
+conectados. A lista contém essas informações:
+
+  [ 14 &cDru&n ] &BMoira&n a Iniciada no Primeiro Círculo
+  [ 70 &cCle&n ] &BBeatus&n o Curador
+  [ 30 &cLad&n ] &BMichaelis&n o Arrancador              (notell)   <-- flags
+  [ 88 &cGue&n ] &BRasmussen&n o Dragoon                 (2ª Enc)   <-- encarnações
+  [ 56 &cMag&n ] &BMargaux&n a Bruxa             [SoMagos: Líder]
+    ^   ^       ^        ^                    ^
+    |   |       |        |                    |
+  nível |     nomes    títulos               clã
+        classe
+
+   Há várias formas de conversar com outros jogadores.  A primeira e mais
+simples é usando o comando &gSAY&n. Esse comando serve para dizer uma frase
+para as pessoas que estão na mesma sala que você. Você pode usar o comando
+&gLOOK&n para ver quem lhe faz companhia.  Para dizer uma frase, digite o
+comando &gSAY&n seguido da frase que você quer falar, por exemplo:
+
+&gsay olá! todos estão bem?&n
+
+   Você pode conversar com outros jogadores que estejam distantes de você, mas
+para isso você precisa de um comando diferente, para falar por telepatia. O
+comando é o &gTELL&n, e você deve digitá-lo seguido do nome da pessoa que você
+quer conversar, e da frase, assim:
+
+&gtell beatus olá beatus, você não quer me ajudar?&n
+
+   Uma forma de falar com a maior parte dos jogadores ao mesmo tempo, não
+precisando necessariamente estarem na mesma sala que você, é usando
+o canal "tagarelar". Contudo, para usar esse canal você deverá alcançar pelo
+menos o nível 3 no jogo. Então, quando quiser dizer uma frase nesse canal, use
+o comando &gGOSSIP&n, dessa maneira:
+
+&ggoss olá a todos!&n
+
+   Lembre-se que a maioria dos comandos podem ser abreviados.  No caso
+especial dos comandos &gSAY&n e &gGOSSIP&n, você pode usar as abreviações &g'&n
+(apóstrofo ou aspas-simples) e &g.&n (ponto-final) respectivamente:
+
+&g' olá! todos estão bem?&n      (equivale ao SAY)
+&g. olá a todos!&n               (equivale ao GOSSIP)
+{movimentar andar}
+   Neste jogo, há muitos lugares para serem explorados: cidades, castelos,
+rios, reinos, lojas, etc. Atualmente, o Mundo de Vitália possui mais de 3000
+salas, todas em português. Mas você deve estar pensando agora em como é que
+você visita todos estes lugares, não está?
+
+   Pois bem, a primeira coisa que você precisa conhecer quanto a isso é que
+há 10 direções possíveis para se andar de uma sala para outra.  Essas
+direções são: Norte (&gN&n), Sul (&gS&n), Leste (&gE&n), Oeste (&gW&n), Noroeste (&gNW&n),
+Nordeste (&gNE&n), Sudeste (&gSE&n), Sudoeste (&gSW&n), para cima (&gU&n), e para baixo (&gD&n).
+Todos os comandos são as abreviações dos nomes em inglês.
+
+   Nem todas as salas possuem todas essas direções.  Você poderá ver para
+quais direções você pode andar através do comando &gLOOK&n, onde mostra as
+saídas da sala em que você está.  Ao digitar o comando &gLOOK&n, uma das
+informações que aparece é essa:
+
+&c[ Saídas: n e s w d ]&n
+
+   Esse exemplo indica que a partir de tal sala, você pode caminhar para as
+direções norte, leste, sul, oeste ou para baixo.  Para seguir, por exemplo,
+para o norte, você digita o comando &gN&n (abreviação de &gNORTH&n), e seu
+personagem sairá da sala que está e entrará na sala adjacente.  Ao entrar na
+sala adjacente, o jogo automaticamente lhe dará a descrição da sala, sem que
+você precise digitar o comando &gLOOK&n.
+
+   Sempre é bom olhar para onde você está indo antes de caminhar até tal
+lugar.  Há duas maneiras de fazer isso.  A primeira é através do comando
+&gEXITS&n (ou &gEX&n, abreviado), que mostra as saídas da sala em que você se
+encontra, junto com o título de cada sala.  Através do título você pode
+decidir se é seguro seguir tal direção.  A segunda maneira é olhando para a
+saída, usando o &gLOOK&n.  Para isso você indica a direção para a qual você quer
+olhar, por exemplo: &gLOOK NORTH&n (ou &gL N&n, abreviado).
+
+   Há alguns lugares onde você encontrará portas fechadas, ou até mesmo
+trancadas.  Para abrir, fechar, trancar ou destrancar uma porta, são usados
+os seguintes comandos: &gOPEN&n, &gCLOSE&n, &gLOCK&n e &gUNLOCK&n.  As portas costumam ter
+nomes (isso quando não são chamadas simplesmente de "portas").  Quando você
+tentar caminhar para a direção de uma porta fechada, o jogo lhe responderá
+algo assim:
+
+A grade está fechada.
+
+   Neste exemplo a porta é, na verdade, uma grade.  Você deve tentar abrir a
+grade através do comando &gOPEN GRADE&n.  Se a grade possuir fechadura e estiver
+trancada, o comando &gOPEN&n não funcionará.  Você deverá estar carregando a
+chave dessa grade, e usar o comando &gUNLOCK GRADE&n, para só então conseguir
+usar o &gOPEN&n para abrí-la.  Analogamente, os comandos &gCLOSE&n e &gLOCK&n são usados
+para fechar e trancar portas.

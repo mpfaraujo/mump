@@ -1,0 +1,24 @@
+#3
+Bandar, A Cidade Maldita~
+399 45 2
+*
+M 0 304 1 308 	Guerrand
+G 1 302 100 	uma poção marrom
+G 1 304 100 	a poção ônix
+G 1 305 100 	a poção
+M 0 311 1 330 	o oráculo
+E 1 301 10 16 	a espada do oráculo
+E 1 303 10 5 	a armadura do oráculo
+M 0 306 1 316 	papai
+M 1 307 1 316 	mamãe
+M 1 308 1 316 	irmão
+M 1 309 1 316 	irmã
+M 0 305 1 311 	o grande monstro peludo
+M 0 303 4 306 	a zumbi fêmea
+M 0 301 4 301 	um zumbi
+M 0 310 2 333 	o feiticeiro do labirinto
+M 0 310 2 334 	o feiticeiro do labirinto
+M 0 300 1 321 	o guardião do labirinto
+O 0 300 1 320 	um aviso muito importante
+S
+$

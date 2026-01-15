@@ -1,0 +1,78 @@
+# VitaliaMUD utils Makefile.in - Makefile template used by 'configure'
+#
+
+# System configuration
+SHELL	= /bin/sh
+
+CC	= @CC@
+INSTALL	= @INSTALL@
+
+SRCDIR	= ..
+BASEDIR	= $(SRCDIR)/..
+INCDIR	= $(SRCDIR)/h
+BINDIR	= $(BASEDIR)/bin
+
+MYFLAGS	= @MYFLAGS@ -DUTIL
+CFLAGS	= @CFLAGS@ $(MYFLAGS) -I$(INCDIR)
+LDFLAGS	= @LDFLAGS@
+LIBS	= @LIBS@
+LIBCRYPT= @LIBCRYPT@
+
+# Source and object files
+SOURCES	:= $(wildcard *.c)
+BINARIES:= $(patsubst %.c,%,$(SOURCES))
+DEPS    := $(patsubst %.c,%.d,$(SOURCES))
+
+INSTALL_TARGETS := $(patsubst %,install-%,$(BINARIES))
+
+BINARIES_NEEDCRYPT = mudpasswd
+BINARIES_NOLIB = $(filter-out $(BINARIES_NEEDCRYPT), $(BINARIES))
+
+# Default rule (must be the first one)
+default: all
+
+# Makefile dependencies
+include $(SRCDIR)/common.mk
+
+Makefile: Makefile.in
+	$(MAKE) -C $(BASEDIR) src/util/Makefile
+
+# General Rules
+.PHONY: all clean distclean
+
+all: utils
+
+utils: $(BINARIES)
+
+install: $(INSTALL_TARGETS)
+
+$(INSTALL_TARGETS): install-%: %
+	$(call INSTALL_FILE,$<)
+
+# Rules to build binaries
+-include $(DEPS)
+
+ifdef MAKE_DEPS
+$(DEPS): %.d: %.c
+	$(call MESSAGE,Finding dependencies of,$<)
+	$(EXEC) $(CC) $(CFLAGS) -MM -o $(patsubst %.c,%,$<) -c $< > $@
+endif
+
+$(BINARIES_NOLIB): %: %.c
+	$(call MESSAGE,Compiling and linking,$<)
+	$(EXEC) $(CC) $(CFLAGS) $(LDFLAGS) -MMD -o $@ $<
+
+$(BINARIES_NEEDCRYPT): %: %.c
+	$(call MESSAGE,Compiling and linking,$<)
+	$(EXEC) $(CC) $(CFLAGS) $(LDFLAGS) -MMD -o $@ $< $(LIBCRYPT)
+
+# Utility
+tags: $(SOURCES)
+	$(call MESSAGE,Creating,$@)
+	$(EXEC) ctags $^
+
+clean:
+	-rm -f $(BINARIES) *.o
+
+distclean:
+	-rm -f tags *.d

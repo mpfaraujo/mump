@@ -1,0 +1,132 @@
+OBJETOS
+
+   Os seguintes comandos permitem que você manuseie os objetos existentes no
+MUD.  Para obter ajuda para um comando, digite HELP <comando>.
+
+   GET TAKE  - Pegar objetos ou moedas.
+   DROP      - Soltar objetos ou moedas do chão.
+   JUNK      - Jogar objetos fora.
+   DONATE    - Doar objetos ou dinheiro.
+   PUT       - Colocar objetos dentro de outros.
+   GIVE      - Dar objetos ou moedas a outras pessoas.
+   WEAR      - Vestir roupas ou armaduras.
+   WIELD     - Empunhar armas.
+   GRAB HOLD - Segurar bastões, sacolas ou outros objetos.
+   INVENTORY - Ver o que você está carregando.
+   EQUIPMENT - Ver o que você está vestindo.
+   REMOVE    - Retirar alguma roupa ou armadura do corpo ou guardar armas.
+   EAT TASTE - Comer ou experimentar comidas.
+   DRINK SIP - Beber ou experimentar bebidas.
+   FILL POUR - Encher ou esvaziar copos, botas ou cantis.
+   EXAMINE   - Examinar objetos.
+#
+INFORMACOES INFORMAÇÕES
+
+   Os seguintes comandos lhe passam informações sobre o seu personagem,
+ajuda, os outros jogadores conectados, novidade, hora e tempo, etc.
+   Para obter ajuda para um comando, digite HELP <comando>.
+
+   LOOK      - Descrever a sala, itens ou pessoas.
+   SCORE     - Estatísticas e informações sobre seu personagem.
+   WHO       - Mostrar quem está conectado e jogando no momento.
+   TIME      - Data e hora atuais, no calendário do MUD.
+   WEATHER   - Como está o tempo (clima) no momento.
+   WHERE     - Os jogadores que estão na sua área.
+   WIZLIST   - Lista dos Deuses atuais do MUD.
+   IMMLIST   - Lista dos Imortais atuais do MUD.
+   INFO      - Informações básicas para novatos.
+   NEWS      - As últimas novidades sobre o MUD.
+   POLICY    - Regras de comportamento para os jogadores. &+f!!IMPORTANTE!!&+n
+   CREDITS   - Quem ajudou a construir o MUD.
+   TOGGLE    - Verificar como estão as várias opções do seu personagem.
+   AUTOEXITS - Ativar ou desativar a exibição das saídas da sala.
+   HELP      - Quer mesmo que eu diga?
+
+Informações úteis (não são comandos):
+Para consultar estas informações, digite HELP <tópico>.
+
+   VITALIAMUD    - Breve histórico do Mundo de Vitália.
+   AC            - Explicação sobre nível de armadura.
+   ALINHAMENTO   - Explicação sobre alinhamento.
+   AREAS         - Resumo das áreas disponíveis para exploração no MUD.
+   ASSOCIACOES   - Explicação sobre as associações das classes de personagem.
+   CASAS         - Explicação sobre o uso das casas.
+ + CLASSES       - As classes disponíveis no MUD.
+   CONEXAO       - Explicação sobre problemas de conexão.
+   CORES         - Como usar cores em suas mensagens no MUD.
+   DEUSES        - Explicação sobre os poderes dos Deuses.
+   EXPERIENCIA   - Explicação sobre experiência.
+   FLAGS         - Descrição das varias "flags" de personagens.
+   HIT POINTS    - Explicação sobre pontos de vida.
+   IDADE         - Explicação sobre idade.
+   IMORTAIS      - Explicação sobre os jogadores que atigem a imortailidade.
+   MANA          - Explicação sobre pontos de magia.
+   MOVIMENTOS    - Explicação sobre pontos de movimento.
+   LOJAS         - Como funcionam as lojas.
+   QUADROS       - Como utilizar os quadros de mensagens.
+   STR           - Força do personagem.
+   INT           - Inteligência do personagem.
+   WIS           - Sabedoria do personagem.
+   DEX           - Destreza do personagem.
+   CON           - Constituição do personagem.
+   CHA           - Simpatia do personagem.
+   HITROLL       - Capacidade de acerto de golpes.
+   DAMROLL       - Potência de golpes.
+   ZMUD          - Explicação sobre bugs existentes em alguns clientes.
+#
+COMBATE
+
+   Os seguintes comandos são usados durante um combate, ou para iniciar um
+combate.  Para obter ajuda para um comando, digite HELP <comando>.
+
+   KILL HIT       - Inicia o ataque a um oponente.
+   MURDER         - Inicia o ataque a outro jogador, lhe tornando um ASSASSINO!
+   WIELD          - Empunha uma arma.
+   FLEE           - Foge de um combate.
+   WIMPY          - Foge automaticamente de um combate.
+   ASSIST GASSIST - Presta assistência a outros lutadores na sala.
+   HITBAR         - Exibe a barra de energia do oponete automaticamente.
+   CONSIDER       - Saber se um monstro será facil ou dificil de matar.
+   KICK           - Chutar o oponente. (apenas guerreiros)
+   BASH           - Derrubar o oponente. (apenas guerreiros)
+   RESCUE         - Resgata um companheiro. (apenas guerreiros)
+   BACKSTAB       - Ataca o oponente por tras. (apenas ladroes)
+#
+GRUPOS
+
+   Os seguintes comandos são usados para a formação de grupos de jogadores e a
+interação entre seus membros.  Assim se torna mais fácil a exploração do MUD.
+Para obter ajuda para um comando, digite HELP <comando>.
+
+   FOLLOW     - Seguir alguém.
+   GROUP      - Adicionar membros ao grupo ou exibí-los.
+   UNGROUP    - Chutar alguém para fora do seu grupo.
+   GSAY GTELL - Dizer algo para todos do grupo.
+   REPORT     - Reportar suas condições físicas para o grupo.
+   GASSIST    - Prestar assistência a quem estiver lutando em seu grupo.
+   QUEST      - Entrar ou sair do grupo de busca.
+   QSAY       - Dizer algo para todos do grupo de busca (quest).
+#
+UTILITARIOS
+
+   Os seguintes comandos são de utilidade geral.  Para obter ajuda para um
+comando, digite HELP <comando>.
+
+   ! ^        - Repetir o comando anterior.
+   AWAY       - Colocar sua conexão em estado away, para quando for se afastar.
+   BUG        - Reportar os bugs que você encontrar no MUD.
+   IDEA       - Oferecer idéias para melhoria do MUD.
+   TYPO       - Avisar sobre erros ortograficos no MUD.
+   QUIT       - Sair do mud.
+   SAVE       - Salvar seu personagem.
+   BRIEF      - Alternar a exibição das descrições das salas.
+   COMPACT    - Alternar o modo compacto de exibir informações.
+   COMMANDS   - Listagem geral de todos os comandos.
+   BANDAGE    - Faz bandagens em alguém que esteja atordoado.
+   TITLE      - Altera seu título.
+   DISPLAY    - Altera a visualização do seu prompt no MUD.
+   COLOR      - Altera o nível de cores que o MUD irá enviar para você.
+   STRIPCLR   - Permite a filtragem de cores usadas por outros jogadores.
+   TERM       - Permite a seleção do tipo de terminal usado para jogar.
+#
+$

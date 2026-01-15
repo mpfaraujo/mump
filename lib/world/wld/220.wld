@@ -1,0 +1,110 @@
+Organização desta área:
+
+  00 - 09	-> (reservado)
+  10 - 14	-> O Banco de Vitália (Sethik, Tantalus, Thorgrim)
+  15 - 19	-> A Confraria da Família Daguerreo(Gex)
+
+  -- jr -
+
+********************************************************************************
+* O Banco de Vitália
+********************************************************************************
+
+#22010
+O Banco de Vitália~
+   Você está em uma sala construída com grandes blocos de pedra
+cuidadosamente esculpidos com relevos que formam imagens.  Apesar da
+simplicidade da sala sua amplitude lhe impressiona; talvez por ser bem
+desprovida e com poucos móveis, exceto por uma escrivaninha longa e inúmeras
+estantes com escrituras.  Há um grande mosaico feito com pedaços de vidros
+coloridos que formam a imagem de Maegali.
+   Para norte há uma pesada porta de pedra que leva ao cofre do banco.  Ao
+sul você vê um portão.  Há um pequeno aviso aqui.
+~
+220.1 cdrs 0
+ON banco
+D N
+Para norte há uma pesada porta de pedra que leva ao cofre do banco.
+~
+porta pedra cofre~
+:n 2 a porta do cofre
+ab -1 22011
+D S
+~
+~
+0 -1 3041
+E
+aviso~
+-----------------------------------------------[Banco de Vitália]------
+Aviso:
+
+Para saber mais sobre nossos serviços, inclusive empréstimos, entrar em
+contato com um dos presidentes do banco, Srs. Sethik, Tantalus ou Thorgrim.
+
+Atenciosamente.
+-----------------------------------------------[Banco de Vitália]------
+~
+S
+#22011
+O Cofre~
+   Você está em uma sala não muito grande, construída com blocos de pedra de
+bom tamanho.  O local não tem janelas nem ventilação mas se encontra numa
+temperatura amena.  Algumas esferas emitem uma boa iluminação.  Há algumas
+estantes com gavetas numeradas.
+   Para sul há o Banco de Vitália.
+~
+220.1 cdfrs 0
+D S
+Para sul está o Banco de Vitália.
+~
+porta pedra cofre~
+:n 2 a porta do cofre
+ab -1 22010
+S
+
+********************************************************************************
+* A Confraria da Família Daguerreo
+********************************************************************************
+#22015
+A Confraria da Família Daguerreo~
+   Você está em um amplo salão onde várias mesas e cadeiras estão postas ao
+redor.  Nada é feito com demasiada opulência; as mesas e cadeiras são de
+madeira, com diferentes ornamentos e belos formatos.  A sua cor branca
+encanta todo o local.
+   Uma mesa de mármore negro pode ser visto ao fundo, e nela aventureiros
+conversam sobre aventuras e missões, discutindo sobre mapas e pergaminhos.
+Poções podem ser vistas em algumas mesas, mas as bebidas comuns como água e
+cerveja são as preferidas .
+   As paredes são decoradas com imagens em tapeçaria da bela cidade de
+Ipsen, berço do primeiro Daguerreo, e de fatos importantes ocorridos durante
+toda a história dessa grande família.  Há uma porta no final do salão,
+aproximando-se dela você pode ouvir barulhos de poucas pessoas conversando.
+~
+220.2 dr 0
+D N
+~
+~
+0 -1 22016
+D S
+~
+~
+0 -1 -1
+S
+#22016
+A Sala Especial~
+   Essa sala é freqüentemente usada em reuniões fechadas.  Assim, terá que
+retirar-se caso lhe seja solicitado.  Há também momentos em que provas,
+aventuras, missões e até salvamentos serão feitos a partir dessa sala.
+   Esse local é diferente de outros, pois aqui não se consegue definir o
+formato das paredes e nem mesmo o próprio limite de espaço.  Tetos e pisos
+são de cores claras e alegres, e as paredes azuis e brancas.  Se olhar bem,
+parece que um arco-íris passa pela sala, deixando um rastro de paz e
+harmonia em sua extensão.
+~
+220.2 dfr 0
+D S
+~
+~
+0 -1 22015
+S
+$

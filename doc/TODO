@@ -1,0 +1,96 @@
+                 .v~
+                .(W      ';;'    ';' ,,   ,      ,;;  ';;   ,,
+               /<M.       ;;     ,'  ''  ,;      ''    ;;   ''
+ \~b__________/$@|\--------;;   ,'  ';; ';;'' .,'';.   ;;  ';;  .,'';.-------.
+  >@)$$$$$$$$($( )#H>======';, ,'    ;;  ;;   '' ,;;   ;;   ;;  '' ,;;===----->
+ /_p~~~~~~~~~~\$@|/---------';;;     ;;  ;;   .,' ;;   ;;   ;;  .,' ;;-------'
+               \<M`           ;     ,;;, ';,' ';,';;.',;;, ,;;, ';,';;.'
+                `(B
+__________________`?_________________________[ Modificações a serem feitas ]___
+
+#     ,---------------------------------------------------------------.
+#     | * completo e testado           + em processo de implementacao |
+#     | ? completo, em testes          - a ser feito                  |
+#     | / em processo de reparo                                       |
+#     |                                                               |
+#     | Fix: reparar defeito           Chg: alterar recurso           |
+#     | Imp: implementar recurso       Rem: remover recurso           |
+#     `---------------------------------------------------------------'
+
+Habilidades:
+   - Imp: Construir novo sistema de magias/habilidades, mais inteligente
+   - Chg: Controle sobre práticas, treinamento e aprendizagem de magias e habilidades
+
+   - Imp: Scan (ladrões)
+   - Imp: Climb (guerreiros e ladrões)
+   - Fix: Mount
+   - Fix: Spy deve mostrar mensagens diferentes para DTs
+
+Magias:
+   - Fix: Remove curse não funcionar em containers se houver outro objeto amaldiçoado dentro
+   - Imp: Control weather
+   - Fix: Disintegrate
+
+Áreas:
+   - Chg: Modificar o sistema dos Caminhos Iniciais
+   - Imp: Serviço dos correios de Nova Thalos
+
+Sistema:
+   - Imp: Controle externo do mud via FIFO
+
+Plugins:
+   - Imp: Sobrecarga de comandos
+   - Imp: Listagem dos plugins não carregados
+   - Imp: Evento on_new_descriptor
+   - Imp: Evento on_new_player
+   - Imp: Evento on_player_linkless
+   - Imp: Evento on_player_recon
+   - Imp: Evento on_finish_db
+   - Imp: Evento on_system_shutdown
+
+Misc:
+   - Imp: creation -> CRSET
+   - Imp: Informatizar o banco de Vitalia
+   - Fix: Refazer o sistema de lojas
+   - Fix: CLAN MAIL e MAIL não devem usar Mail_store()
+   - Fix: Trocar send_to_char() -> ch_print[f]()
+   - Imp: Aprovação automática
+   - Imp: (idéia) Objetos que só podem ser vestidos a partir da 2ª enc
+
+   - Fix: /format do Editor não formatar linhas começando com '>' ou '|'
+   - Imp: Tamanho de terminal configurável (diferente de 24x80)
+   - Fix: Acertar o "look and fell" do CLAN WHO para ser similar ao WHO
+   - Imp: Salas: ROOM_DESERT, ROOM_GLACIER, ROOM_SWAMP
+   - Imp: Dar mais sentido para o Charisma
+   - Imp: Uma forma do mud se auto-manter na memória
+   - Fix: Salvamento de ouro nos corpos
+
+   - Imp: Modo de execução 'read-only'
+   - Imp: Gênero gramatical para objetos
+   - Fix: cast 'identify' 0.thing encontra objetos equipados
+   - Imp: Sistema de tarefas pendentes
+      - Imp: procura pelo plrlist por e-mail
+   - Imp: Banca de jornais
+
+   - Imp: Perfís de cores
+   - Imp: Nível padrão de wiznet
+   - Fix: Esquecimento do REPLY quando se dá quit
+   - Fix: WHERE usado para encontrar outros deuses superiores, invisiveis
+   - Fix: STAT OBJ usado para encontrar outros deuses superiores, invisiveis
+   - Imp: Controle de FLOOD
+   - Imp: Aperfeiçoar plrlist
+     - Procura por Clã
+     - Formato de saída configurável
+     - Sistema de busca mais "humano" (ex: plrlist level 101-105 and host linkway)
+
+   - Chg: Melhorar o comando shutdown
+     - Imp: Opção para reiniciar apenas quando o MUD tornar-se deserto
+   - Fix: Verificar p[kt]_allowed e p[kt]_flag
+   - Fix: HPs de Imortais
+   - Imp: Comando para ajustar flags AFF
+
+Idéias:
+   - Casa de leilões
+   - Cadeiras
+   - Sobreposição de objetos (Comando PUT OVER, flags NOUNDER, NOOVER, NOHIDE)
+   - Mover objetos (Comando PUSH, flag MOVEABLE)

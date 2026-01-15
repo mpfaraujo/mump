@@ -1,0 +1,142 @@
+                 __   __   _    ________   ___ o°  __       _     ___
+       O MUNDO  |  |.' .'.'_| .'_    _.' .' _ `.  |  |    .'_|  .' _ `.
+            DE  |  ' .'  |  |    |  |   |  ' |  | |  |    |  | |  ' |  |
+                |  .'    |  |    |  |   |  .-.  | |  |___ |  | |  .-.  |
+                |.'      |_.'    |_.'   |_.' |_.' |____.' |_.' |_.' |_.'
+ ______________________________________________________________________________
+
+   Esse guia, foi elaborado na finalidade de sanar suas dificuldades com os
+comandos básicos no começo do jogo.  Se você não entender isso direito, pode
+ficar calmo que suas dúvidas serão tiradas no jogo por um deus, e se
+desejar, você pode mesmo sozinho tentar descobrir, digitando HELP e INFO
+quando estiver conectado.  Ao entrar no jogo, o primeiro comando que você
+deve digitar é o POLICY, e leia tudo com calma, para depois se preocupar com
+os que vem a seguir.  Boa sorte!
+
+
+                                 MOVIMENTAÇÃO
+                                 ============
+
+Comando                        Função
+-------                        ------
+n  (ou north)                  Segue para norte
+s  (ou south)                  Segue para sul
+e  (ou east)                   Segue para leste
+w  (ou west)                   Segue para oeste
+u  (ou up)                     Segue para cima
+d  (ou down)                   Segue para baixo
+l  (ou look)                   Olha a sala que você está
+exits                          Vê as saídas da sala
+
+
+                             MANUSEIO DE OBJETOS
+                             ===================
+
+Comando                        Função
+-------                        ------
+wear <objeto>                  Veste o objeto especificado, por exemplo, wear bota
+hold <objeto>                  Segura o objeto especificado, também acende uma luz
+wield <arma>                   Empunha a arma especificada, essencial para você lutar
+remove <objeto>                Para de usar determinado objeto, por exemplo, remove bota
+look <objeto>                  Olha para o objeto que você quer, por exemplo, look machado
+look em <objeto>               Olha dentro do ¨objeto¨, por exemplo, look in mochila
+get <objeto>                   Pega o objeto especificado, por exemplo, get cantil
+put <objeto> em <bolsa>        Coloca um objeto em uma bolsa com o nome especificado
+get <objeto> em <bolsa>        Pega um objeto em uma bolsa com o nome especificado
+drop <objeto>                  Largar o objeto especificado, por exemplo, drop cantil
+donate <objeto>                Doa um item para a Sala de Doações
+junk <objeto>                  Use este comando para descartar o item que você não quer mais
+give <objeto> <pessoa>         Da o objeto especificado a pessoa que digitar
+eat <comida>                   Come alguma coisa, por exemplo, eat pao
+drink <recipiente>             Bebe o líquido que estiver dentro do recipiente especificado
+fill <recipiente> em fonte     Enche o recipiente de água, deve ser usado em alguma fonte
+pour <recipiente> fora         Esvazia o recipiente
+recite <pergaminho>            Recita um pergaminho qualquer
+balance                        Vê quantas moedas você tem no banco, use apenas no templo
+deposite <nº> moedas           Deposita no banco o nº de moedas que você quiser por
+with <nº> moedas               Retira do banco o nº de moedas que você quer sacar
+
+
+                                 COMUNICAÇÃO
+                                 ===========
+
+Comando                        Função
+-------                        ------
+tell <nome> <mensagem>         Fala uma mensagem para uma pessoa que você determinar
+say <mensagem>                 Fala com todos que estão na mesma sala que você
+gt <mensagem>                  Fala com o seu grupo
+auction <mensagem>             Usado para leiloar algo
+grat <mensagem>                Use para anunciar que passou de nível, ou para parebenizar alguém
+gossip <mensagem>              Fala com todos que estão jogando
+pray <mensagem>                Use para falar com os deuses (use com sabedoria e sem repetição)
+shout <mensagem>               Fala com os que estão na mesma área que você, use where para ver
+
+   Observação: Os canais auction, grat, gossip, pray e shout só podem ser
+usados quando você atingir o nível 3.
+
+
+                           COMANDOS USADOS EM LOJAS
+                           ========================
+
+Comando                        Função
+-------                        ------
+list                           Serve para ver o que está a venda
+buy <objeto>                   Compra o item que você quer, por exemplo, buy bolsa
+value <objeto>                 Ver o preço do item especificado, ou melhor, quanto ele vale
+sell <objeto>                  Vende o item que você quer, por exemplo, sell bolsa
+
+
+                          COMANDOS USADOS EM COMBATE
+                          ==========================
+
+Comando                        Função
+-------                        ------
+hitbar                         Mostra o hp do inimigo durante uma batalha
+flee                           Foge de uma luta
+wimp <nº de Hp>                Foge automaticamente duma luta quando seu Hp atinge o especificado 
+consider <inimigo>             Mostra a dificuldade que você terá para matar o inimigo
+kill <inimigo>                 Você começa a lutar com o inimigo especificado
+cast <magia> <alvo>            Solta determinada magia em seu alvo
+fol <nome do jogador>          Segue o jogador determinado
+group all                      Cria um grupo com os que estão te seguindo
+report                         Mostra os seus dados para o grupo (Hp, Mn, Mv e Ac)
+group                          Vê os dados dos membros do seu grupo
+ga                             Quando seu grupo estiver lutando, digite para dar assistência
+
+
+                              COMANDOS DIVERSOS
+                              =================
+
+Comando                        Função
+-------                        ------
+score                          Vê os seus dados, como Hp, Mn, Mv, Xp, Ac e muitos outros
+who                            Vê quem está jogando
+inv                            Vê o que tem no seu inventário, ou seja, o que você carrega  
+equip                          Vê o que você está usando no corpo
+read <objeto>                  Usado para ler alguma coisa, por exemplo, read quadro
+sleep                          Você dorme, recuperando Hp
+medit                          Você medita, recuperando Mn
+rest                           Você descansa, recuperando Mv
+wake                           Você acorda
+stand                          Você levanta
+practice                       Serve para praticar as suas magias ou suas habilidades
+quit                           Use esse comando para sair do jogo
+
+
+                                  GLOSSÁRIO
+                                  =========
+
+Hp          Isso é a sua saúde, quando ela acabar, você morre.
+Mn          Isso é sua mana, sua quantidade de magia.
+Mv          Isso é seu movimento, quando acabar, você não pode mais andar.
+Ac          Isso é sua armadura, quanto menor, menos os mobs acertam em você.
+Str         Quer dizer força.
+Int         Sua inteligência, quanto maior, mais créditos para praticar suas magias ou habilidades você ganha por nível.
+Wis         Sua sabedoria, quanto maior, menos créditos você vai ocupar para praticar uma magia ou habilidade.
+Dex         Isso é a sua destreza. Quanto maior, mais você acertará golpes e desviará de golpes durante uma luta.
+Con         Sua constituição, quanto maior, mais Hp você ganhará por nível.
+Cha         Sua simpatia. Quanto maior, menor são as chances de um monstro agressivo o atacar.
+HitRoll     Quanto maior, mais chances você terá para acertar o mob numa luta.
+DamRoll     Isso é o dano que você causará no mob quando o acertar.
+Xp          Experiência, é disso que você precisa para avançar os níveis, você ganha Xp matando mobs.
+Mob         Abreviação de 'mobile', que em outras palavras são os monstros que você deve matar.

@@ -1,0 +1,210 @@
+#42
+O Escaldante Deserto de Kubalai~
+4299 260 2 a
+*
+*
+M 0 4215 1 4264    Íbis             
+E 1 4220 10 2                  o selo de Osíris
+E 1 4221 10 17                 o fogo de Anúbis
+E 1 4222 10 16                 a glória de Rá
+*
+M 0 4214 3 4262    múmia
+E 1 4227 15 9                  o toque de Thot
+*
+M 0 4214 3 4263    múmia 
+E 1 4227 15 9                  o toque de Thot
+*
+M 0 4268 1 4265    Grande Faraó
+E 1 4218 15 3                   antigo colar com um ankh dourado
+E 1 4219 15 6                   coroa do faraó     
+*
+M 0 4214 3 4261    múmia
+E 1 4227 15 9                   o toque de Thot
+*
+M 0 4213 2 4269    estátua 
+E 1 4200 15 21                  maldição de Baphamet         
+*
+M 0 4213 2 4269    estátua
+E 1 4200 15 21                  maldição de Baphamet     
+*
+M 0 4270 4 4259    miragem
+G 1 4223 20                     poção da miragem    
+*
+M 0 4274 1 4258    Esfinge
+E 1 4216 10 17                  cajado da sabedoria
+*
+M 0 4206 3 4253    escorpião
+E 1 4213 20 16                  ferrão de um escorpião
+*
+M 0 4202 3 4254    áspide
+G 1 4224 15                     presas de uma áspide          
+*
+M 0 4206 3 4256    escorpião
+E 1 4213 20 16                  ferrão de um escorpião  
+*
+M 0 4204 4 4252    gigantesco redemoinho 
+*
+M 0 4212 5 4249    um Sir'kas    
+E 1 4201 20 16                  garras de um Sir'kas
+*
+M 0 4212 5 4249    um Sir'kas
+E 1 4201 20 16                  garras de um Sir'kas
+*
+M 0 4205 5 4248    cão Gra'lan
+*
+O 0 4288 1 4247                 um pequeno tanque de água
+*
+M 0 4204 4 4246    gigantesco redemoinho
+M 0 4206 3 4238    escorpião
+E 1 4213 20 16                  ferrão de um escorpião
+*
+M 0 4270 4 4239    miragem
+G 1 4223 20                     poção da miragem
+*
+M 0 4200 1 4243    Tam'ala
+E 1 4214 15 21                  mandíbula de um Tam'ala 
+E 1 4226 20 16                  tentáculo de um Tam'ala 
+*
+M 0 4202 3 4244    áspide
+G 1 4224 15                     presas de uma áspide
+*
+M 0 4201 4 4245    demônio de areia
+G 1 4225 20                     frasco com areia
+*
+M 0 4212 5 4237    um Sir'kas
+E 1 4201 20 16                  garras de um Sir'kas
+*
+M 0 4203 3 4235    besouro de areia
+E 1 4217 20 11                  carapaça de um besouro de areia
+*
+M 0 4270 4 4234    miragem
+G 1 4223 20                     poção da miragem
+*
+M 0 4201 4 4232    demônio de areia
+G 1 4225 20                     frasco com areia
+*
+M 0 4252 4 4230    urubu
+M 0 4203 3 4229    besouro de areia
+E 1 4217 20 11                  carapaça de um besouro de areia
+*
+M 0 4201 4 4266    demônio de areia
+G 1 4225 20                     frasco com areia
+*
+M 0 4244 3 4268    verme de areia
+E 1 4215 20 12                  pele de um verme de areia
+*
+M 0 4205 5 4225    cão Gra'lan
+M 0 4205 5 4225    cão Gra'lan
+*
+M 0 4203 3 4228    besouro de areia
+E 1 4217 20 11                  carapaça de um besouro de areia
+*
+M 0 4212 5 4286    um Sir'kas
+E 1 4201 20 16                  garras de um Sir'kas
+*
+M 0 4212 5 4286    um Sir'kas
+E 1 4201 20 16                  garras de um Sir'kas
+* 
+M 0 4244 3 4223    verme de areia
+E 1 4215 20 12                  pele de um verme de areia
+*
+M 0 4204 4 4221    gigantesco redemoinho
+M 0 4256 4 4220    camelo
+M 0 4252 4 4274    urubu
+M 0 4205 5 4271    cão Gra'lan
+M 0 4205 5 4215    cão Gra'lan
+M 0 4256 4 4216    camelo
+M 0 4256 4 4217    camelo
+M 0 4256 4 4217    camelo
+*
+M 0 4270 4 4218    miragem
+G 1 4223 20                     poção da miragem
+*
+M 0 4201 4 4213    demônio de areia
+G 1 4225 20                     frasco com areia 
+*
+M 0 4202 3 4212    áspide
+G 1 4224 15                     presas de uma áspide
+*
+M 0 4244 3 4284    verme de areia
+E 1 4215 20 12                  pele de um verme de areia  
+*
+M 0 4252 4 4283    urubu
+M 0 4204 4 4275    gigantesco redemoinho
+M 0 4252 4 4280    urubu
+*
+M 0 4210 4 4203    nômade
+E 1 4205 30 6                    turbante nômade                         
+E 1 4206 30 12                   manto pardo                        
+E 1 4207 20 16                   Krishnar                         
+*
+M 0 4210 4 4203    nômade
+E 1 4205 30 6                    turbante nômade   
+E 1 4206 30 12                   manto pardo   
+E 1 4207 20 16                   Krishnar  
+*
+M 0 4208 4 4201    nômade
+E 1 4205 30 6                    turbante nômade  
+E 1 4206 30 12                   manto pardo  
+E 1 4207 20 16                   Krishnar  
+*
+M 0 4209 4 4202    nômade cavaleiro
+E 1 4205 30 6                    turbante nômade  
+E 1 4206 30 12                   manto pardo  
+E 1 4208 15 7                    botas de montaria 
+*
+M 0 4210 4 4202    nômade
+E 1 4205 30 6                    turbante nômade  
+E 1 4206 30 12                   manto pardo  
+E 1 4207 20 16                   Krishnar  
+*
+M 0 4208 4 4205    nômade
+E 1 4205 30 6                    turbante nômade  
+E 1 4206 30 12                   manto pardo  
+E 1 4207 20 16                   Krishnar  
+*
+M 0 4209 4 4205    nômade cavaleiro
+E 1 4205 30 6                    turbante nômade  
+E 1 4206 30 12                   manto pardo  
+E 1 4208 15 7                    botas de montaria 
+*
+M 0 4209 4 4204    nômade cavaleiro
+E 1 4205 30 6                    turbante nômade  
+E 1 4206 30 12                   manto pardo  
+E 1 4208 15 7                    botas de montaria 
+*
+M 0 4209 4 4204    nômade cavaleiro
+E 1 4205 30 6                    turbante nômade  
+E 1 4206 30 12                   manto pardo  
+E 1 4208 15 7                    botas de montaria 
+*
+M 0 4208 4 4209    nômade
+E 1 4205 30 6                    turbante nômade  
+E 1 4206 30 12                   manto pardo  
+E 1 4207 20 16                   Krishnar  
+*
+M 0 4211 1 4208    gênio
+E 1 4202 20 12                   capa  
+E 1 4203 20 8                    tapete 
+E 1 4204 20 13                   faixa  
+*
+M 0 4208 4 4207    nômade
+E 1 4205 30 6                    turbante nômade  
+E 1 4206 30 12                   manto pardo  
+E 1 4207 20 16                   Krishnar  
+*
+M 0 4210 4 4207    nômade
+E 1 4205 30 6                    turbante nômade  
+E 1 4206 30 12                   manto pardo  
+E 1 4207 20 16                   Krishnar  
+*
+M 0 4207 1 4210    Chefe Nômade
+E 1 4209 20 13                   faixa real  
+E 1 4210 20 8                    largas botas de seda 
+E 1 4211 15 22                   argola Kubalai 
+E 1 4212 20 19                   brinco de pedra  
+*
+O 0 4288 1 4288
+*
+S
+$

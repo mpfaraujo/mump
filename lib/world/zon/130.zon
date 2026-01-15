@@ -1,0 +1,153 @@
+#130
+A Torre do Barão de Cailveh~
+13099 190 1 b
+*
+M 0 13037 1 13049           alfaiate
+G 1 3043 100
+G 1 3071 100
+G 1 3076 100
+G 1 3081 100
+*
+M 0 13032 1 13054           Mochaaska
+G 1 13020 100
+G 1 13021 100
+*
+M 0 13033 1 13052           proprietária da loja
+G 1 3030 100
+G 1 3031 100
+G 1 3032 100
+G 1 3037 100
+*
+M 0 13029 1 13045           Salaylia
+G 1 13018 100
+G 1 13019 100
+*
+M 0 13031 1 13042           farmacêutico
+G 1 13016 1000
+G 1 13017 1000
+*
+M 0 13036 2 13038           garotinha
+*
+M 0 13035 3 13040           cidadão
+M 0 13035 3 13050           cidadão
+*
+M 0 13034 1 13047           ministro da cidade
+E 1 13015 15 13                           cinturão branco
+*
+M 0 13030 1 13044           dono da ferraria 
+M 0 13028 1 13046           Calintra    
+M 0 13027 1 13048           bela mulher 
+M 0 13026 1 13048           elegante cavalheiro
+M 0 13025 1 13048           homem          
+M 0 13024 1 13048           contador de histórias      
+M 0 13023 1 13048           balconista          
+M 0 13022 1 13027           professora     
+M 0 13021 1 13028           homem     
+*
+D 0 13028 1 1 100
+M 0 13020 1 13024           dona da casa
+*
+D 0 13024 2 1
+M 0 13019 1 13035           velho homem
+*
+D 0 13035 3 1
+M 0 13018 1 13036           lenhador desocupado     
+*
+D 0 13036 3 1
+M 0 13017 1 13032           fazendeiro        
+*
+D 0 13032 1 1
+M 0 13016 1 13037           dona de casa 
+*
+D 0 13037 3 1
+M 0 13015 3 13017           vaca   
+M 0 13015 3 13018           vaca   
+M 0 13015 3 13016           vaca        
+*
+D 0 13016 0 1
+M 0 13014 1 13015           colono da fazenda          
+*
+D 0 13015 2 1
+M 0 13013 1 13061           primo visitante      
+E 1 13013 15 7                              par de perneiras desgastadas
+E 1 13014 15 13                            cinto manchado
+*
+D 0 13061 2 1
+M 0 13012 1 13073           empregada        
+*
+M 0 13008 1 13056           arrogante proprietária                   
+E 1 13010 20 19                             diamante cintilante                              
+M 0 13007 1 13056           humilde peticionário   
+*
+D 0 13056 3 1
+M 0 13011 2 13014           segurança do quarto               
+E 1 13012 15 11                             escudo de face prateada
+*
+M 0 13011 2 13014           segurança do quarto            
+E 1 13011 15 16                             enorme clava
+*
+D 0 13014 1 1
+M 0 13010 1 13077           assistente              
+*
+D 0 13077 2 2
+M 0 13009 1 13057           fazendeiro          
+*
+M 0 13006 1 13057           elegante homem          
+G 1 13009 15 0
+*
+M 0 13002 1 13057           Gilzaan           
+E 1 13006 15 2                               anel prateado de Cailveh
+*
+D 0 13057 0 1
+M 0 13005 1 13060           servo         
+*
+D 0 13060 2 1
+M 0 13004 1 13080           astrônomo da corte       
+*
+M 0 13003 1 13076           Necromocis        
+E 1 13007 20 8                               par de sandálias escolares
+E 1 13008 200 17                              livro da proteção
+*
+M 0 13000 1 13079           Barão de Cailveh   
+E 1 13000 1 17                                velha e frágil chave 
+E 1 13001 15 16                               mangual do Barão  
+E 1 13002 15 12                               manto sagrado  
+E 1 13003 15 14                               bracelete de pérolas  
+*
+D 0 13058 2 1           
+D 0 13058 0 1
+D 0 13058 1 1
+*
+M 0 13001 1 13058           Melinna    
+E 1 13004 15 19                               cruz de peltre   
+E 1 13005 15 5                                vestido branco liso
+*
+D 0 13081 0 2
+D 0 13071 4 1
+D 0 13071 1 1
+D 0 13075 5 1
+D 0 13066 3 1
+D 0 13070 0 1
+D 0 13064 2 1
+D 0 13065 0 1
+D 0 13067 2 1
+D 0 13062 0 1
+D 0 13059 3 1
+D 0 13023 3 1
+D 0 13023 1 1
+D 0 13023 0 1
+D 0 13034 1 1
+D 0 13022 1 1
+D 0 13022 3 1
+D 0 13033 1 1
+D 0 13021 1 1
+D 0 13021 3 1
+D 0 13031 3 1
+D 0 13025 1 1
+D 0 13029 3 1
+D 0 13026 1 1
+D 0 13026 3 1
+D 0 13000 7 1
+*
+S
+$

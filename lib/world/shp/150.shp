@@ -1,0 +1,55 @@
+CircleMUD v3.0 Shop File~
+#15019~
+15012
+3050
+3052
+-1
+1.2
+0.3
+2
+3
+4
+10
+-1
+Mas eu não tenho isso pra vender.~
+Mas você não tem esse item.~
+Eu não tenho interesse nisso.~
+Desculpe, mas eu não tenho como pagar por esse item.~
+Mas você não pode pagar por esse item.~
+Isso lhe custará %d moedas.~
+Aqui, você leva %d moedas por isso.~
+2
+2
+15019
+40
+15052
+-1
+2
+8
+20
+28
+#15022~
+15019
+15020
+-1
+1.1
+1.0
+-1
+Je suis tres desole, mais je n'ai pas ca.~
+Mais, je n'achete pas!~
+Mais, je n'achete pas!~
+Mais, je n'achete pas!~
+Si vous n'avez d'argent, vous ne pouvez p'acheter!~
+Ca coute %d piece d'or, s'il vous plait.~
+Oops... há algo errado aquí...~
+0
+2
+15022
+0
+15005
+-1
+6
+23
+0
+0
+$~

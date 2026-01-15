@@ -1,0 +1,78 @@
+{header}
+&r                .v~     &B';;'    ';' ,,   ,      ,;;  ';;   ,,
+&r               .(W      &B ;;     ,'  ''  ,;      ''    ;;   ''
+&r              /<M.      &B  ;;   ,'  ';; ';;'' .,'';.   ;;  ';;  .,'';.
+&r\~b__________/$@|\&w--------&B';, ,'    ;;  ;;   '' ,;;   ;;   ;;  '' ,;;&w-------.
+&r >@&y)$$$$$$$$(&r$&W( )&r#H&W>=======&B';;;     ;;  ;;   .,' ;;   ;;   ;;  .,' ;;&W===----->
+&r/_p~~~~~~~~~~\$@|/&w-----------&B;     ,;;, ';,' ';,';;.',;;, ,;;, ';,';;.'&w-----'
+&r              \<M`
+&m&u               &u&r`(B&m&u                           &u *&n &W Novidades &n
+&r&u                 &u&r`?_&r&u                                                       &u *&n
+
+{#106 index}
+&G  ----------------------------------------------------------------------------
+&G          Veja novidades relativas aos Deuses pelo comando NEWS IMM.
+&G  ----------------------------------------------------------------------------
+&n
+{index}
+&+C-&G=&Y>&+W 11 de maio de 2002 &+C&Y<&G=&C-&n
+
+   Uma quantidade ENORME de alterações na forma como áreas, salas, objetos,
+monstros e personagens são tratados internamente pelo MUD.  Essas alterações
+não são imediatamente visíveis aos jogadores, mas constitui uma parte
+importante da versão 0.14 do VitaliaMUD.  Devido a essas mudanças, é
+possível que o MUD ainda permaneça um pouco instável por algumas semanas.
+
+   &WPossibilidade de usar comandos em português!&n  A tabela de comandos foi
+duplicada, e agora há duas: a original em inglês e a nova em português.
+Para alternar entre uma tabela e outra, utilize os comandos &gLANG PT&n e &gLANG
+EN&n (para alternar para português e inglês, respectivamente).  Para conhecer
+os comandos em português, digite &gCOMANDOS&n e &gSOCIAIS&n após alternar.  Se você
+não souber como ficou a tradução para um determinado comando, você pode
+iniciá-lo com um hífen, e escrevê-lo em inglês mesmo (ex: &g-OPEN PORTA&n).
+Para mais informações, digite &gHELP LANG&n e &gHELP HIFEN&n.
+{#101 index}
+   &WObservação para imortais:&n Para conhecer os comandos para imortais, digite
+&gAJUDAWIZ&n após alternar a tabela de comandos.
+{index}
+
+   Implementação de senhas MD5, que permite uma segurança muito maior.
+Todos os jogadores continuam com o sistema antigo até efetuar a próxima
+mudança de senha.  No momento que você alterar sua senha, o MUD já usará
+esse novo sistema, e sua nova senha não terá limite de 8 caracteres para
+validação.
+
+   Os personagens tem lindos sonhos (ou terríveis pesadelos) durante o sono.
+
+   Comando &gSCORE&n foi enxuto, exibindo apenas as informações mais
+importantes.  Para exibir mais informações sobre o personagem, digita-se
+&gSCORE&n seguido de um ou dois sinais de positivo (&gSCORE +&n ou &gSCORE ++&n).
+
+   A habilidade &ycombo attack&n pode se detrir se você tiver que fugir da luta
+após tê-la usado.  Guerreiros, tomem cuidado!
+
+   Magia &yskin like diamond&n passa a acumular duração (não estava acumulando,
+como diz na ajuda).
+{#106 imm}
+&+B[&+WNovidades para Deuses&+B]&+n
+
+&+C-&G=&Y>&+W 11 de maio de 2002 &+C&Y<&G=&C-&n
+
+   Comandos &gRLIST&n, &gOLIST&n e &gMLIST&n aceitam os campos zon:... e spec:...
+   
+   Comando &gOWHERE&n aperfeiçoado.
+
+   Comando &gHOLYPOWER (PODERSAGRADO)&n implementado.  Permite ativar ou
+desativar grande parte dos poderes dos Deuses, permitindo fazer testes sem a
+necessidade de entrar com avatares.
+
+   Comando &gSHOW STATS&n passa a se chamar &gSHOW SYSSTATS&n, e o &gSHOW NEWSTATS&n
+passa a se chamar &gSHOW STATS&n.
+
+{#108 imm}
+   Capacidade de carregar e descarregar pedaços de código (plugins) com o
+MUD online, sem a necessidade de reiniciar.
+
+   Novas flags DN_OPEN e DN_CLOSE para saídas, que impedem que portas sejam
+abertas por comandos normais, e nova specproc "magik" que permite a abertura
+e o fechamento de portas usando "palavras mágicas".

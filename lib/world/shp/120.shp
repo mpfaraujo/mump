@@ -1,0 +1,171 @@
+CircleMUD v3.0 Shop File~
+#12011~
+3020
+3021
+3022
+3023
+3024
+3025
+12008
+-1
+2.25
+0.6
+5
+9
+-1
+Estamos sem esse item por enquanto.~
+Você não carrega isso. Pare de gastar meu tempo!~
+Essa é uma loja de armas e amaduras!  Procure outro lugar!~
+Uma bela arma de fato, mas mais do que eu posso pagar.~
+SEM CRÉDITO!~
+São %d moedas. Não vá se machucar!~
+Você leva %d moedas por isso.~
+0
+0
+12011
+0
+12006
+-1
+0
+28
+0
+0
+#12012~
+12006
+12007
+-1
+1.2
+0.6
+-1
+Não tenho nada parecido com isso. Desculpe.~
+Eu acho que você não tem isso.~
+Eu não compro dessas coisas, tente outra loja.~
+Não posso pagar por nada, sou apenas um míserio vendedor.~
+Sem dinheiro, sem negócio!~
+Isto lhe custará %d moedas.~
+Obrigado! Aqui está seu pagamendo de %d moedas.~
+1
+0
+12012
+0
+12032
+-1
+7
+13
+14
+19
+#12016~
+-1
+1.6
+0.3
+-1
+Nós não vendemos isso.~
+Eu vejo que você não tem isso.~
+Eu não compro isso. Tente outra loja.~
+Não posso comprar nada, ordens do chefe.~
+Sem dinheiro? Cai fora!~
+Olha que barato: apenas %d moedas.~
+Obrigado! Aqui estão suas %d moedas.~
+1
+0
+12016
+0
+12003
+12004
+12008
+12015
+12022
+12023
+-1
+9
+17
+18
+22
+#12034~
+3050
+3051
+3052
+3053
+3054
+12030
+-1
+1.85
+0.5
+2
+3
+-1
+Nós não temos desse item.~
+Você não tem esse item.~
+Eu não posso comprar isso, tente outra loja.~
+Estamos poupando despesas, volte outro dia.~
+Desculpe, mas você não pode pagar por isso.~
+Isso sai por apenas %d moedas.~
+Eu lhe pago %d moedas por isso.~
+2
+2
+12034
+96
+12042
+-1
+8
+18
+0
+0
+#12036~
+3000
+3001
+3009
+3010
+3011
+12006
+12007
+-1
+1.1
+0.8
+-1
+Não temos esse item em nosso estoque agora.~
+Pelo que vejo, você não tem esse item.~
+Hmmmm.... se eu estivesse de bom humor, eu poderia até pensar nisso, mas eu não estou.~
+O coletor de impostos do império passou por aqui hoje, estou sem caixa, desculpe.~
+Acho que você esqueceu de passar no banco!~
+São %d moedas. Divirta-se!~
+Você leva %d moedas por isso.~
+2
+2
+12036
+0
+12062
+-1
+0
+28
+0
+0
+#12037~
+3030
+3031
+3032
+3033
+3036
+12003
+-1
+1.75
+0.6
+-1
+Nós não trabalhamos com esse produto.~
+Ok, mas você poderia me mostrar antes?~
+Não estou interessado nisso hoje.~
+Não posso pagar por isso agora, volte amanhã.~
+Não aceitamos fiado!~
+O melhor preço da regiao: apenas %d moedas.~
+Muitíssimo obrigado, aqui estão suas %d moedas.~
+2
+2
+12037
+0
+12063
+-1
+6
+20
+0
+0
+$~

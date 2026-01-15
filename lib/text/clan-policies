@@ -1,0 +1,274 @@
+{header}
+&r                .v~     &B';;'    ';' ,,   ,      ,;;  ';;   ,,
+&r               .(W      &B ;;     ,'  ''  ,;      ''    ;;   ''
+&r              /<M.      &B  ;;   ,'  ';; ';;'' .,'';.   ;;  ';;  .,'';.
+&r\~b__________/$@|\&w--------&B';, ,'    ;;  ;;   '' ,;;   ;;   ;;  '' ,;;&w-------.
+&r >@&y)$$$$$$$$(&r$&W( )&r#H&W>=======&B';;;     ;;  ;;   .,' ;;   ;;   ;;  .,' ;;&W===----->
+&r/_p~~~~~~~~~~\$@|/&w-----------&B;     ,;;, ';,' ';,';;.',;;, ,;;, ';,';;.'&w-----'
+&r              \<M`
+&m&u               &u&r`(B&m&u                           &u *&n &W Políticas para Clãs &n
+&r&u                 &u&r`?_&r&u                                                       &u *&n
+
+{index}
+   Clãs são grupos de personagens que por se afinizarem entre si e por
+agirem e interagirem de forma semelhante, tanto no comportamento, quanto em
+suas crenças, se unem e dão origem a uma quase família.
+
+   Por fazerem parte de um mesmo grupo, podem ajudar-se entre si com
+equipamentos, com expedições visando a exploração de forma mais segura ao
+Mundo de Vitália e, principalmente, passar aos seus membros, os fundamentos
+essenciais da dignidade, da honra e da fidelidade.
+
+   Este arquivo é dividido em várias partes.  Digite os comandos abaixo para
+consultar a parte de interesse:
+   &gCLAN POL CRIAÇÃO           &nCriação e formação de clãs.
+   &gCLAN POL LÍDERES           &nPolíticas para os líderes de clãs.
+   &gCLAN POL MEMBROS           &nPolíticas para os membros de clãs.
+   &gCLAN POL NOVOS             &nPolíticas para convites de novos membros.
+   &gCLAN POL IMORTAIS          &nPolíticas para os membros imortais.
+{criacao criação formacao formação}
+&+B[&+WFormação de Clãs&+B]&+n
+   Cada clã é formado por um fundador, um sucessor e outros membros.  O
+número de membros de um clã deverá ser definido por seus dirigentes, havendo
+porém a necessidade de serem ocupadas oito posições na direção do Clã.
+
+   Estes oito dirigentes ocupariam níveis diferentes, com funções e poderes
+distintos.  O nível mais alto do Clã é o de Líder.
+
+   Poderão participar de um clã todos os jogadores que forem aceitos pela
+direção do mesmo.  Cada Clã poderá criar seu próprio sistema de
+arregimentação de novos membros e regras específicas para isto.
+
+   Os Clãs poderão ter um dos Deuses de Vitália como protetor.  Para que
+isto ocorra, caberá ao Líder do Clã entrar em contato com a divindade em
+questão e pedir-lhe permissão.  O canal de comunicação entre este Deus
+Protetor e seus protegidos deverá ser feito atraves de MudMail ou os quadros
+de aviso dos próprios Clãs.  O canal PRAY não deverá ser utlizado como via
+de comunicação.
+
+   Para que um Clã possa ser criado, há que se estabelecer diretrizes:
+
+&G1. Nome Oficial (NECESSÁRIO)&n
+   É a forma como o clã será conhecido no MUD.  O nome deverá estar dentro
+do contexto medieval, ter no máximo 40 letras e não poderá conter nomes
+ofensivos, nomes de outros MUDs ou de clãs existentes nestes, ou nomes de
+outros jogadores.
+
+&G2. Nome Curto (NECESSÁRIO)&n
+   É a forma como o clã será representado no MUD através do comando WHO, e
+também será usado em comandos como CLAN APPLY ou CLAN INFO.  Deve ser uma
+única palavra ou sigla, e ter no mínimo 3 e no máximo 12 letras.
+   O nome curto é sempre escrito com uma cor.  Você pode definir a cor com
+que o nome será exibido (uma das cores que constam no HELP CORES).
+
+&G3. História (NECESSÁRIO)&n
+   É a história de como o clã se formou no MUD.  Deverá estar dentro do
+contexto medieval, não poderá ter cores (exceto as que serão usadas para
+destacar subtítulos, se houverem) e não poderá ter referências a outros
+jogadores (exceto aos membros iniciais).  Poderá fazer referência a áreas ou
+mobs existentes no MUD.
+
+&G4. Líderes (NECESSÁRIO)&n
+   Tanto o Fundador como o Sucessor deverão ter atingido ou transposto o 50º
+nível do MUD, e deverão ter um bom histórico de vida, podendo dar bons
+exemplos.  Ambos irão possuir o mesmo nível de poderes dentro do clã.
+
+&G5. Membros (NECESSÁRIO)&n
+   Para o clã ser construído, o clã deverá ter seis membros iniciais, de nível
+superiror a 10, além do Fundador e Sucessor.  Estes seis membros iniciais
+poderão possuir cargos especiais na direção do clã.
+
+&G6. Sede (NECESSÁRIO)&n
+   A descrição de até dez salas que formarão a sede do Clã.  Estas salas
+deverão ser numeradas de 0 (zero) a 9 (nove), apenas para controle interno
+da ordem que serão escritas.  Obrigatoriamente, a sala onde ficarão os
+sentinelas deverá ser a primeira (de número zero).  As outras salas podem
+ser escritas em qualquer ordem.
+   Cada sala deve ser fornecida com as seguintes informações:
+   - Título da sala;
+   - descrição principal;
+   - características (fechada, escura, silenciosa, etc);
+   - saídas para outras salas;
+   - o quê se vê na direção de cada saída (ex: look north).
+   Se for desejado uma sala de doações ou uma sala restrita, inclua aquí
+suas informações.  Um mapa da sede do clã poderá ser fornecido, e ajudará
+bastante em sua construção.
+   Informe também qual sala no mundo atual deverá ser "conectada" à sede, e
+o caminho que deverá ser feito para se chegar à sede.
+
+&G7. Postos ou Posições (NECESSÁRIO)&n
+   São os postos existentes dentro do clã, em escala de nível, de iniciante
+até líder.  Deve-se fornecer o nível de poderes e o nome de cada posto (ou
+dois nomes caso haja diferença de gênero gramatical (ex: Duque/Duquesa)).  O
+nível de poderes de cada posto deve ser um dos seguintes:
+   - &cNovato&n:  deposit, donate, members, say
+   - &cMembro&n:  tudo o que o novato pode, mais: balance, withdraw
+   - &cMestre&n:  tudo o que o membro pode, mais: enroll, kick, mail
+   - &cRegente&n: tudo o que o Mestre pode, mais: demote, promote
+   - &cLíder&n:   tudo o que o Regente pode, mais: descript
+   Podem-se ter vários postos em cada um destes níveis, mas o posto mais
+baixo deverá obrigatoriamente ter nível "novato", e o posto mais alto deverá
+ter nível "líder".  Pode-se ter até um total de 12 postos dentro do clã.
+   Tanto Fundador como Sucessor terão nível de líderes do clã.  Se houver
+apenas um posto com nível "líder", ambos irão ocupar inicialmente este
+posto.  Sucessor e Fundador poderão ocupar postos diferentes, desde que o
+posto do Sucessor seja imediatamente inferior ao do Fundador, e que ambos
+tenham nível de "líder".
+
+&G8. Objetos (OPCIONAL)&n
+   Poderá ser criado um máximo de seis objetos que ficarão no clã, contendo
+símbolos, regras, lemas, brasões ou histórias do clã.  São objetos que
+ficarão fixos nas salas da sede do clã, e não terão outra utilidade além de
+serem observados.
+   Cada objeto deve ser fornecido com as seguintes informações:
+   - Nome do objeto;
+   - descrição básica do objeto (que aparecerá na sala);
+   - descrição detalhada do objeto (que aparecerá quando digitar look obj);
+   - número da sala onde o objeto ficará.
+   Os objetos, de uma forma geral, poderão ser: placas, papéis, papiros,
+tábuas, livros, estátuas, monumentos, etc).
+
+&G9. Sala de Cura Rápida (OPCIONAL)&n
+   Se desejar, uma das salas da sede do clã poderá ter a propriedade de
+curar mais rapidamente os jogadores que alí entrarem.  Caso seja desejado,
+diga qual sala deverá ter essa propriedade na relação descrita no item 6.
+Será cobrado 2 milhões de moedas do clã por mês (na vida real) para este
+benefício.
+
+&G10. Sala de Doações (OPCIONAL)&n
+   Se desejar, o clã poderá ter uma sala de doações de objetos, com isso,
+habilitando também o comando CLAN DONATE para os membros do clã.  Caso seja
+desejado, indique o número da sala que deverá possuir esta propriedade.
+
+&G11. Quadro de Mensagens (OPCIONAL)&n
+   Se desejar, poderá ser criado um quadro de mensagens para que os membros
+do clã possam colocar mensagens ou avisos relativos ao clã.  Também é um
+meio dos líderes comunicarem suas regras e decisões aos membros.
+   Caso seja desejado um quadro de mensagens, forneça o número da sala onde
+este deverá ficar.
+
+&G12. Fonte de Água (OPCIONAL)&n
+   O clã poderá também possuir uma fonte de água em sua sede.  Caso seja
+desejado, forneça o número da sala onde esta deverá ficar.
+
+&G13. Sentinela Personalizado (OPCIONAL)&n
+   Na porta de entrada de cada clã são colocados dois mobs (iguais) que
+bloqueiam a entrada de não-membros na sede do clã.  Se você desejar, esse
+mob pode ser personalizado, de acordo com o tema do clã.  Neste caso, você
+deve nos fornecer as seguintes informações: a descrição simples do mob (que
+aparece em verde quando se digita LOOK), e a descrição detalhada (que
+aparece quando se digita LOOK <mob>).
+
+&G14. Mascote (OPCIONAL)&n
+   O mascote é um mob que será carregado na sede do clã, e alí ficará
+transitando.  Se você desejar um mascote para o seu clã, você deve fornecer
+as seguintes informações: nome do mob, descrição simples (LOOK) e descrição
+detalhada (LOOK <mob>).
+
+   Todas estas informações devem ser enviadas para &Bmud@linkway.com.br&n, onde
+os Deuses irão analisar, para então aprovar a construção do clã, ou
+solicitar alguma modificação para o adequamento ao MUD.
+
+   A aprovação do clã poderá levar até uma semana, se não houverem
+adequações a serem feitas, e mais uma semana para ser construído.  No
+momento da construção serão cobrados 12 milhões de moedas de ouro para o
+serviço de construção, mais 2 milhões se houver uma sala de cura rápida.
+{lideres líderes}
+&+B[&+WPerfil dos Líderes de um Clã&+B]&+n
+   Para se tornar o Fundador de um Clã, o jogador deverá ter
+necessariamente, um nível maior que 50 e um bom histórico de vida.  O bom
+Líder é aquele que pode dar bons exemplos.
+
+   Tanto o fundador quanto seu sucessor possuem o mesmo nível de poder na
+formação de um clã.  Tanto um quanto outro deverão, necessariamente, ter um
+comportamento exemplar dentro do MUD e se isso não ocorrer, fundador ou
+sucessor poderão perder seus poderes dentro do Clã, e serão substituídos.
+No caso do fundador, a substituição será feita automaticamente pelo
+sucessor.  No caso do sucessor, o fundador poderá fazer sua escolha pessoal,
+passando pelo crivo dos seis membros mais graduados de seu Clã.  No caso em
+que ambos, fundador e sucessor, terem seus poderes e títulos confiscados por
+mal uso, assumirá o poder, o membro mais graduado e antigo do Clã e este
+convocará eleições gerais aos membros do Clã, podendo candidatar-se a Líder.
+
+&+B[&+WDeveres dos Líderes de um Clã&+B]&+n
+&+G1.&+n Caberá aos líderes do Clã manter seus membros informados sobre mudanças
+ocorridas no Clã, utilizando-se para isso, dos quadros de aviso existentes
+em suas sedes.
+
+&+G2.&+n Caberá aos líderes do Clã estabelerecem leis e regras para seus membros,
+e que as mesmas sejam sempre coerentes com as regras do POLICY de Vitália.
+Em caso de dúvida, prevalece sempre aquilo que estiver escrito no POLICY.
+
+&+G3.&+n Caberá aos líderes do Clã transmitirem aos seus novos membros, suas
+regras e suas leis, assim como todas as responsabilidades devidas para com o
+Clã.  Para isso, os líderes do Clã devem usar os quadros de avisos existentes
+em suas sedes.
+
+&+G4.&+n Os líderes dos Clãs são responsáveis pelas atitudes de seus membros, e se
+um de seus membros infringir as leis do POLICY, estes serão chamados pelos
+Deuses e pagarão pesadas multas, que serão debitadas da conta corrente do
+Clã.
+
+&+G5.&+n Os líderes dos Clãs poderão punir os membros rebeldes com expulsões,
+chamadas execrações públicas, que poderão ser feitas tanto na sede do Clã
+quanto no Templo de Midgaard, ficando a critério dos líderes a escolha.
+
+&+G6.&+n Os líderes dos Clãs poderão organizar pequenas quests internas, entre
+os membros do próprio clã.  Estas aventuras não devem se tornar motivos de
+brigas entre membros do clã e outros jogadores.  Os Deuses não interferirão
+nestas quests, e não serão responsáveis por eventuais perdas de objetos, ou
+outras interferências causadas por jogadores que não pertencem ao clã.
+{membros}
+&+B[&+WDeveres dos Membros de um Clã&+B]&+n
+   Todo aquele que tiver seu nome submetido e aprovado, tornando-se assim o
+membro de um Clã, torna-se assim, protegido por aquela bandeira, e deve
+portanto, respeita-la e defende-la com sua vida.
+
+   É dever de todo membro de um Clã, respeitar seus superiores assim como
+todos os outros membros menos graduados.
+
+   O jogador ao entrar em um Clã, deve estar ciente de que a ele deverá ser
+fiel e que lhe será vedada a entrada a outros Clãs.  Os únicos casos em que
+poderão haver excessão serão os casos em que o desligamento for feito de
+forma amistosa e ética e quando houver um consenso entre os membros de seu
+antigo Clã, com a aprovação destes.
+
+{membros novos}
+&+B[&+WNovos Membros de um Clã&+B]&+n
+   É expressamente proibida a arregimentação de novos membros de um Clã pelo
+canal Gossip.  Se membros de um Clã forem pegos agindo desta forma, serão
+punidos com a perda do canal.  Se acontecer uma primeira vez, apenas o
+membro infrator será punido.  Se isso se tornar frequente, o Clã será
+penalizado com multas.
+
+   É expressamente proibido aos membros de um Clã usarem o canal Gossip para
+pronunciarem seus Gritos de Guerra.  Os canais que deverão ser utilizados
+para este fim são SAY e CLAN SAY.  O canal SHOUT pode ser usado apenas
+durante as mesnadas.
+
+   É permitido o convite feito utilizando-se comunicação telepática (canal
+Tell) ou o comunicação simples (canal Say).  Também poderão se utilizar do
+MudMail para mandarem seus convites.  Bons jogadores costumam ser bons
+membros.
+
+   É permitido ajudar aos novos jogadores, os chamados "newbies", desde que
+esta ajuda não possa ser interpretada como aliciamento de um futuro membro.
+Que esta ajuda seja responsável, que se volte mais no sentido de orientar o
+novo jogador, auxiliando-o em suas dúvidas no que se refere à dinâmica do
+jogo, explicando regras, enfim, ajudando alguém a escrever sua história com
+honra e dignidade.  Poderão também, esporadicamente, ajudar a estes novos
+personagens com algum equipamento, mas sempre com prudência e bom-senso.
+{imortais}
+&+B[&+WImortais e Semi-Deuses&+B]&+n
+   Ao se tornar Imortal, o jogador passa para um novo plano evolutivo,
+perdendo assim, o contato direto com o mundo dos mortais.  Ao se tornar
+Imortal, o jogador não poderá mais interferir no Clã, devendo usar apenas o
+quadro de avisos da sede de seu Clã para se comunicar com os outros membros.
+Ao chegar ao nível de Semi-Deus, o jogador deverá se desligar do Clã.  É
+importante que o Líder do Clã, ao se deparar com a proximidade da
+imortalidade, já vá preparando seu sucessor.  E que este esteja pronto para
+assumir a liderança assim que o Fundador alcance o nível de Semi-Deus.
+Quando um Clã tiver um de seus membros atingindo o nível máximo (Semi-Deus),
+este terá seu nome elevado à Galeria de Semi-Deuses do Clã em questão.  Este
+membro será então cultuado e será uma verdadeira lenda entre os membros de
+seu grupo.

@@ -1,0 +1,22 @@
+&B                 __   __   _    ________   ___ o°  __       _     ___
+&W       O MUNDO  &B|  |.' .'.'_| .'_    _.' .' _ `.  |  |    .'_|  .' _ `.
+&W            DE  &B|  ' .'  |  |    |  |   |  ' |  | |  |    |  | |  ' |  |
+&B                |  .'    |  |    |  |   |  .-.  | |  |___ |  | |  .-.  |
+&B                |.'      |_.'    |_.'   |_.' |_.' |____.' |_.' |_.' |_.'&n
+&B ______________________________________________________________[&W Ajuda &B]_______&n
+
+   Para ler ajuda para um topico, digite HELP (topico).
+
+&gMOVIMENTACAO &n- Comandos para andar com o seu personagem pelas salas e todo
+               o Mundo de Vitália.
+&gCOMUNICACAO  &n- Comandos para conversar com outros jogadores do MUD.
+&gOBJETOS      &n- Comandos para o manuseio dos objetos que pode ser
+               encontrados durante suas jornadas pelo mundo.
+&gINFORMACOES  &n- Comandos para exibir informacoes sobre o seu personagem,
+               data, hora, tempo, niveis, jogadores, etc.
+&gCOMBATE      &n- Comandos para atacar oponentes ou para serem usados durante
+               as lutas.
+&gGRUPOS       &n- Comandos para formacao e interacao de grupos de jogadores.
+&gUTILITARIOS  &n- Outros comandos de utilidade geral.
+&gMAGIAS       &n- Ajuda para as magias do MUD.
+&gHABILIDADES  &n- Ajuda para as habilidades do MUD.

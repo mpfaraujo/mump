@@ -1,0 +1,86 @@
+# VitaliaMUD Makefile.in - Makefile template used by 'configure'
+#
+
+# System configuration
+SHELL	= /bin/sh
+SUBDIRS	= plugins util
+
+CC	= @CC@
+INSTALL	= @INSTALL@
+
+BASEDIR	= ..
+INCDIR	= h
+BINDIR	= $(BASEDIR)/bin
+
+MYFLAGS	= @MYFLAGS@
+CFLAGS	= @CFLAGS@ $(MYFLAGS) -I$(INCDIR)
+LDFLAGS	= @LDFLAGS@
+LIBS	= @LIBS@
+LIBCRYPT= @LIBCRYPT@
+
+# Source and object files
+SOURCES	:= $(wildcard *.c)
+HEADERS	:= $(wildcard h/*.h)
+OBJECTS	:= $(patsubst %.c,%.o,$(SOURCES))
+DEPS	:= $(patsubst %.c,%.d,$(SOURCES))
+
+# Default rule (must be the first one)
+default: all
+
+# Makefile dependencies
+include common.mk
+
+Makefile: Makefile.in
+	$(MAKE) -C $(BASEDIR) src/Makefile
+
+# General Rules
+.PHONY: all install plugins no-plugins utils clean distclean
+
+all: vitalia @PLUGINS_TARGET@ utils
+
+plugins:
+	$(MAKE) -C plugins all
+
+no-plugins:
+
+utils:
+	$(MAKE) -C util all
+
+install: vitalia
+	$(call INSTALL_FILE,$<)
+	@set -e; for subdir in $(SUBDIRS); do $(MAKE) -C $$subdir $@; done
+
+# Rules to build vitalia
+-include $(DEPS)
+
+ifdef MAKE_DEPS
+$(DEPS): %.d: %.c
+	$(call MESSAGE,Finding dependencies of,$<)
+	$(EXEC) $(CC) $(CFLAGS) -MM -o $(patsubst %.c,%.o,$<) -c $< > $@
+endif
+
+$(OBJECTS): %.o: %.c
+	$(call MESSAGE,Compiling,$<)
+ifndef MAKE_DEPS
+	$(EXEC) $(CC) $(CFLAGS) -MMD -o $@ -c $<
+else
+	$(EXEC) $(CC) $(CFLAGS) -o $@ -c $<
+endif
+
+
+vitalia: $(OBJECTS)
+	$(call MESSAGE,Linking,$@)
+	$(EXEC) $(CC) $(LDFLAGS) -o $@ $^ $(LIBS)
+
+# Utility
+tags: $(SOURCES) $(HEADERS)
+	$(call MESSAGE,Creating,$@)
+	$(EXEC) ctags $^
+
+clean:
+	-rm -f vitalia *.o
+	@set -e; for subdir in $(SUBDIRS); do $(MAKE) -C $$subdir $@; done
+
+distclean:
+	-rm -f tags *.d
+	@set -e; for subdir in $(SUBDIRS); do $(MAKE) -C $$subdir $@; done

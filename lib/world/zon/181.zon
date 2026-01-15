@@ -1,0 +1,57 @@
+#181
+Os Caminhos Iniciais~
+18199 3 1 ad
+*
+* Carregar os monstros
+*
+M 0 18110 1 18116         cobra naja na sala das façanhas
+G 1 18100 100               brincos para naja
+G 1 18100 100               brincos para naja
+G 1 18102 100               cotoveleiras para naja
+*
+* Carregar os objetos
+*
+R 0 18102 63		remover mapa da sala (se ainda existir algum)
+O 0 63 100 18102         mapa de Midgaard
+*
+* Podemos tentar remover os pães da sala de provisões antes de colocar novos
+* pães na mesma sala, para evitar que se acumulem muitos pães.
+* Se os pães forem pegos por algum jogador, estes comandos são simplesmente
+* ignorados
+*
+R 0 18109 3009		remover pão de viagem da sala das provisões
+R 1 18109 3009		remover pão de viagem da sala das provisões
+R 1 18109 3009		remover pão de viagem da sala das provisões
+O 1 3009 1000 18109       pão de viagem
+O 1 3009 1000 18109       pão de viagem
+O 1 3009 1000 18109       pão de viagem
+*
+* A mesma coisa para a fonte. Esse é particularmente útil para que a todo
+* reset tenha uma nova fonte (cheia) na sala.
+*
+R 0 18110 18106		remover fonte velha da sala
+O 0 18106 2 18110         Fonte Eterna
+*
+* Outros objetos. A mesma regra adotada nos objetos acima serão usadas
+* nestes.
+*
+R 0 18110 18107		remover a poronga de água da sala
+O 0 18107 200 18110       colocar nova poronga de água
+R 0 18111 18105           remover adaga da naja-rainha
+O 0 18105 200 18111       adaga da naja-rainha
+R 0 18112 18104           remover colete
+O 0 18104 200 18112       colete
+R 0 18112 18103           remover pétaso
+O 0 18103 200 18112       pétaso
+R 0 18112 18101           remover coxote
+O 0 18101 200 18112       coxote
+R 0 18113 18109           tirar archote da sala da luminosidade
+O 0 18109 200 18113       colocar archote na sala da luminosidade
+R 0 18114 18108           tirar pergaminho da sala do fortalecimento
+O 0 18108 200 18114       colocar pergaminho na sala do fortalecimento
+R 0 18115 18110           tirar livro da sala do aprendizado
+O 0 18110 200 18115       colocar livro na sala do aprendizado
+R 0 18117 18111           tirar msg da sala da esperança
+O 0 18111 200 18117       colocar msg na sala da esperança
+S
+$

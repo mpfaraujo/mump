@@ -1,0 +1,63 @@
+CircleMUD v3.0 Shop File~
+#6503~
+3022
+6504
+6505
+6510
+6512
+-1
+1.9
+0.3
+9
+5
+-1
+Nós não vendemos isso, desculpe!~
+Verifique seus pertences, você não tem isso.~
+Eu não trabalho com esse tipo de coisa.~
+Eu não posso comprar algo tão caro!~
+Você não pode pagar por isso, e não peça dinheiro aos Deuses!~
+Isso lhe custará %d moedas, por favor.~
+Você ganha %d moedas por isso.~
+1
+2
+6503
+0
+6516
+-1
+1
+22
+23
+28
+#6504~
+3000
+3003
+3010
+3011
+3031
+6013
+-1
+1.9
+0.2
+1
+15
+17
+19
+-1
+Não tenho esse item no estoque!~
+Você não está carregando isso!~
+Eu não compro isso, tente em outra loja.~
+Eu não posso pagar por esse grande tesouro!~
+Você não pode pagar por isso!~
+Isso lhe custará %d moedas.~
+Você ganhará %d moedas!~
+0
+2
+6504
+0
+6535
+-1
+6
+18
+20
+28
+$~

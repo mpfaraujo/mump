@@ -1,0 +1,59 @@
+#110
+As Mesnadas de Vitália~
+11099 0 0 abcde
+*
+* Objetos (cenário)
+*
+R 0 11015 11099		portais de saída
+R 0 11016 11099
+R 0 11017 11099
+R 0 11018 11099
+O 0 11099 4 11015
+O 0 11099 4 11016
+O 0 11099 4 11017
+O 0 11099 4 11018
+*
+* Vendedores
+*
+M 0 11011 1 11007	Pipoqueiro
+G 1 11027 50		  saquinho de pipocas
+G 1 11028 50		  taco mexicano
+G 1 11029 50		  nachos com queijo
+G 1 11030 50		  garrafa de água mineral
+G 1 11031 50		  garrafa de vinho tinto
+*
+M 0 11012 1 11011	Vendedor de Souvenires
+G 1 11015 50		  camiseta com um simpatico camelo estampado
+G 1 11016 50		  camiseta com uma raposa estampada
+G 1 11025 50		  apito de prata
+G 1 11017 50		  bandeirinha
+G 1 11018 50		  bandeirinha
+G 1 11019 50		  bandeirinha
+G 1 11020 50		  bandeirinha
+G 1 11021 50		  bandeirinha
+G 1 11022 50		  bandeirinha
+G 1 11023 50		  bandeirinha
+G 1 11024 50		  bandeirinha
+G 1 11033 50		  bandeirinha
+G 1 11034 50		  bandeirinha
+G 1 11035 50		  bandeirinha
+G 1 11036 50		  bandeirinha
+G 1 11037 50		  bandeirinha
+*
+* Portas
+*
+D 0 11005 1 2		arena
+D 0 11006 3 2		arena
+D 0 11006 1 2		arena
+D 0 11020 3 2		arena
+D 0 11007 0 2		arquibancadas
+D 0 11008 0 2		arquibancadas
+D 0 11009 1 2		arquibancadas
+D 0 11010 1 2		arquibancadas
+D 0 11011 2 2		arquibancadas
+D 0 11012 2 2		arquibancadas
+D 0 11013 3 2		arquibancadas
+D 0 11014 3 2		arquibancadas
+*
+S
+$

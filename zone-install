@@ -1,0 +1,114 @@
+#!/usr/bin/perl
+# »«»«»«»«»«»«»«»«»«»«»«»«»«»«»«»« VitaliaMUD »«»«»«»«»«»«»«»«»«»«»«»«»«»«»«»«
+#    File: zone-install (perl script)
+#   Usage: Install a new VitaliaMUD Zone
+#  Author: Juliano Ravasi Ferraz <jferraz@linkway.com.br>
+# Version: 1.0
+#
+# Part of VitaliaMUD utils, Copyright (C) 2000-2002 - Juliano Ravasi Ferraz
+# Copyright (C) 2002 - Juliano Ravasi Ferraz
+# »«»«»«»«»«»«»«»«»«»«»«»«»«»«»«»«»«»«»«»«»«»«»«»«»«»«»«»«»«»«»«»«»«»«»«»«»«»«
+
+@ext = ("zon", "wld", "obj", "mob", "shp", "spc");
+$dest="lib/world";
+$tmp=".pack";
+
+if ($#ARGV < 0) {
+  print STDERR "Missing filename.\n";
+  print STDERR "Usage: $0 <filename>\n";
+  exit 1;
+}
+
+$fname = $ARGV[0];
+
+if (! -e $fname) {
+  print STDERR "File not found.\n";
+  exit 1;
+}
+
+if (! -d "$dest") {
+  print STDERR "Destination directory $dest/ not found.\n";
+  exit 1;
+}
+
+for $e (@ext) {
+  if (! -d "$dest/$e") {
+    print STDERR "Creating $dest/$e...\n";
+    mkdir "$dest/$e",0777;
+  }
+}
+
+mkdir "$tmp",0777;
+system "tar xfz '$fname' -C $tmp";
+$exit_value = $? >> 8;
+
+if ($exit_value) {
+  system "rm -rf $tmp";
+  print STDERR "Failed to uncompress package.\n";
+  exit 1;
+}
+
+opendir DIR,"$tmp" or die;
+for $file (readdir(DIR)) {
+  next if ($file =~ /^\./);
+  $inc = 0;
+  if ($file =~ /(\d+)\.(zon|wld|obj|mob|shp)/) {
+    $n = $1; $t = $2;
+    print "Installing $file...\n";
+    rename "$tmp/$file", "$dest/$t/$file";
+    open NEWINDEX, "> $dest/$t/index.new";
+    if (-e "$dest/$t/index") {
+      open CURINDEX, "< $dest/$t/index";
+      while (<CURINDEX>) {
+	last if (/\$/);
+	if (/(\d+).$t/) {
+	  print NEWINDEX "$file\n" if ($1 > $n and $inc == 0);
+	  $inc = 1 if ($1 >= $n);
+	}	
+	print NEWINDEX;
+      }
+      close CURINDEX;
+      if ($madebackup{$t}) {
+	unlink "$dest/$t/index";
+      } else {
+	rename "$dest/$t/index", "$dest/$t/index.old";
+	$madebackup{$t} = 1;
+      }
+    }
+    print NEWINDEX "$file\n" if ($inc == 0);
+    print NEWINDEX "\$\n";
+    close NEWINDEX;
+    rename "$dest/$t/index.new", "$dest/$t/index";
+  } elsif ($file =~ /(\d+)\.(spc)/) {
+    $n = $1; $t = $2;
+    print "Installing $file...\n";
+    rename "$tmp/$file", "$dest/$2/$file";
+    open NEWINDEX, "> $dest/$2/index.new";
+    if (-e "$dest/$t/index") {
+      open CURINDEX, "< $dest/$2/index";
+      while (<CURINDEX>) {
+	if (/^#include "(\d+).$t"/) {
+	  print NEWINDEX "#include \"$file\"\n" if ($1 > $n and $inc == 1);
+	  $inc = 2 if ($1 == $n or ($inc == 1 and $1 > $n));
+	}	
+	$inc = 1 if (/@@@/ and $inc == 0);
+	print NEWINDEX;
+      }
+      close CURINDEX;
+      if ($madebackup{$t}) {
+	unlink "$dest/$t/index";
+      } else {
+	rename "$dest/$t/index", "$dest/$t/index.old";
+	$madebackup{$t} = 1;
+      }
+    }
+    print NEWINDEX "# @@@ (this line is used by the zone installer)\n" if ($inc < 1);
+    print NEWINDEX "#include \"$file\"\n" if ($inc != 2);
+    close NEWINDEX;
+    rename "$dest/$t/index.new", "$dest/$t/index";
+  }
+}
+closedir DIR;
+
+system "rm -rf $tmp";
+exit 0;

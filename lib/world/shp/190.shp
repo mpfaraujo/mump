@@ -1,0 +1,158 @@
+CircleMUD v3.0 Shop File~
+#19001~
+19001
+19027
+19029
+19034
+19006
+-1
+1.5
+1.0
+5
+6
+7
+-1
+Desculpe, não tenho esta arma.~
+Desculpe, você não parece ter isto...~
+Eu não compro este tipo de item. Tente outra loja.~
+Desculpe, esta arma é muito cara pra mim. Tente em Midgaard.~
+Arrume algum dinheiro se deseja comprar algo...~
+Ok, Você pagará %d moedas por isso. E nada de devoluções!~
+Aqui está, eu te darei %d moedas por isso.~
+0
+2
+19004
+0
+19011
+-1
+0
+28
+0
+0
+#19002~
+19026
+19024
+19036
+19002
+19025
+19023
+19028
+19030
+19031
+19033
+19035
+-1
+1.5
+0.7
+9
+-1
+Desculpe, não tenho esta armadura.~
+Desculpe, você não parece ter isto...~
+Eu não compro este tipo de item. Tente outra loja.~
+Desculpe, esta armadura é muito cara pra mim. Tente em Midgaard.~
+Arrume algum dinheiro se deseja comprar algo...~
+Ok, Você deve me pagar %d moedas por isso. E nada de fiado!~
+Aqui está, eu te darei %d moedas por isso.~
+0
+2
+19005
+0
+19010
+-1
+0
+28
+0
+0
+#19003~
+3050
+3051
+19009
+19010
+19011
+19012
+-1
+1.5
+0.6
+2
+3
+4
+10
+-1
+Uh oh, parece que eu não tenho isso.~
+Desculpe, mas não compro itens que você não possui ...~
+Esse não é meu ramo de negócios...~
+Desculpe, isso é muito caro para mim. Tente em Midgaard.~
+Vá embora vândalo! Você não tem tanto dinheiro.~
+Isso custará %d moedas!~
+Eu darei cerca de %d moedas por isso.~
+0
+2
+19006
+0
+19014
+-1
+0
+28
+0
+0
+#19004~
+19013
+19014
+19015
+19016
+19017
+-1
+1.5
+1.0
+1
+15
+16
+21
+-1
+Desculpe, infelizmente isto está em falta no momento.~
+Você não parece ser uma pessoa honesta vendendo o que não possui. Talvez eu devesse chamar os guardas?~
+Eu não lido com esse tipo de mercadoria.~
+Desculpe, eu estou sem dinheiro, tente em Midgaard, ou DÊ para mim de graça :-)~
+Você parece ter sido roubado.Tem certeza que possuia todo esse dinheiro? ~
+Isto custará %d moedas,por favor...~
+Eu darei cerca de %d moedas por isto, aqui está...~
+0
+2
+19007
+0
+19013
+-1
+0
+28
+0
+0
+#19005~
+19037
+19018
+19019
+19020
+19032
+-1
+1.5
+0.8
+17
+19
+-1
+Está muito barulho aqui. O que você disse que queria comprar memso?~
+Você não parece ser uma pessoa honesta vendendo o que não possui. Talvez eu devesse chamar os guardas?~
+Eu não lido com esse tipo de mercadoria.~
+Desculpe, eu estou sem dinheiro, tente em Midgaard, ou DÊ para mim de graça :-)~
+Você está bêbado ou o que??? - NADA DE FIADO!~
+Isto custará %d moedas,por favor...~
+Eu darei cerca de %d moedas por isto, aqui está...~
+0
+2
+19008
+0
+19016
+-1
+0
+28
+0
+0
+$~

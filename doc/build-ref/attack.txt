@@ -1,0 +1,45 @@
+                .v~
+               .(W      ';;'    ';' ,,   ,      ,;;  ';;   ,,
+              /<M.       ;;     ,'  ''  ,;      ''    ;;   ''
+\~b__________/$@|\--------;;   ,'  ';; ';;'' .,'';.   ;;  ';;  .,'';.-------.
+ >@)$$$$$$$$($( )#H>======';, ,'    ;;  ;;   '' ,;;   ;;   ;;  '' ,;;===----->
+/_p~~~~~~~~~~\$@|/---------';;;     ;;  ;;   .,' ;;   ;;   ;;  .,' ;;-------'
+              \<M`           ;     ,;;, ';,' ';,';;.',;;, ,;;, ';,';;.'
+               `(B
+_________________`?____________________[ Referência para Criação de Áreas ]___
+
+Autores: Juliano Ravasi Ferraz <blug@mud.linkway.com.br>
+	 Ana Carolina Cyrino <nemesis@mud.linkway.com.br>
+
+$Id: attack.txt,v 1.1 2001/03/10 19:00:15 jferraz Exp $
+
+################################################################################
+ Tipos de Ataques
+################################################################################
+
+  Núm	 Tipo de golpe				Habilidade
+----------------------------------------------------------------
+    0 -> golpe, golpear		(hit)		exotics
+    1 -> ferroada, ferroar	(sting)		daggers
+    2 -> chicoteada, chicotear	(whip)		whips
+    3 -> retalhada, retalhar	(slash)		swords
+    4 -> mordida, morder	(bite)		exotics
+    5 -> cacetada, cacetear	(bludgeon)	bludgeons
+    6 -> esmagada, esmagar	(crush)		bludgeons
+    7 -> moída, moer		(pound)		bludgeons
+    8 -> arranhada, arranhar	(claw)		talonous arms
+    9 -> espancada, espancar	(maul)		bludgeons
+   10 -> açoitada, açoitar	(thrash)	whips
+   11 -> furada, furar		(pierce)	daggers
+   12 -> explosão, explodir	(blast)		exotics
+   13 -> esmurrada, esmurrar	(punch)		exotics
+   14 -> esfaqueada, esfaquear	(stab)		daggers
+
+
+   Para criar armas que possam ser usadas pela habilidade 'backstab', deve-se
+usar o tipo 11 (furar, pierce).
+
+
+-> PSbyN:
+   Em breve vou colocar uma lista bem grande de armas e seus respectíveis
+golpes, já que isso pode ajudar a quem tiver dúvidas.

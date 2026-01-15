@@ -1,0 +1,1714 @@
+                .v~
+               .(W      ';;'    ';' ,,   ,      ,;;  ';;   ,,
+              /<M.       ;;     ,'  ''  ,;      ''    ;;   ''
+\~b__________/$@|\--------;;   ,'  ';; ';;'' .,'';.   ;;  ';;  .,'';.-------.
+ >@)$$$$$$$$($( )#H>======';, ,'    ;;  ;;   '' ,;;   ;;   ;;  '' ,;;===----->
+/_p~~~~~~~~~~\$@|/---------';;;     ;;  ;;   .,' ;;   ;;   ;;  .,' ;;-------'
+              \<M`           ;     ,;;, ';,' ';,';;.',;;, ,;;, ';,';;.'
+               `(B
+_________________`?______________________________[ Modificações no código ]___
+
+## Dec 15, 1999
+
+-- jr - Mudanca da forma como as datas sao escritas nos comentários do código e
+	no ChangeLog.
+	(10/12 e' 10 de dezembro ou 12 de outubro??)
+
+-- jr - house.c:corpse_recreate:
+	Modificacao para evitar que o mud tente criar corpses de jogadores ja'
+	excluidos.
+
+-- jr - spells.c:spell_ressurect, spell_raise_dead;
+	act.wizard.c:do_stat_obj:
+	Alteracoes para suportar a modificacao acima.
+
+## Jan 12, 2000
+
+-- jr - interpreter.c:search_block:
+	Trocado strcmp e strncmp por str_cmp e strn_cmp para evitar problemas
+	de maiusculas/minusculas.
+
+## Jan 23, 2000
+
+-- jr - structs.h; constants.c;	act.item.c:perform_wear;
+	act.informative.c:do_equipment:
+	Adicionado flag OBJ:TWO_HANDS. Objetos com esta flag ocuparao os
+	espacos WIELD e HOLD ao mesmo tempo.
+
+-- jr - act.item.c:
+	Traducao.
+
+## Jan 24, 2000
+
+-- jr - config.c; conf.h.in; cnf/configure.in; comm.c:process_input:
+	Liberado o uso de acentos.
+
+*** Atualizacao 0.08.00 liberada **********************************************
+
+## Jan 30, 2000
+
+-- jr - comm.c:
+	Locale é ajustado apenas depois de carregar o resto do mud.
+
+*** Atualizacao 0.08.01 liberada **********************************************
+
+## Feb 03-04, 2000
+
+-- jr * Atualizacao de base para bpl12
+
+-- jr - class.c:
+  - +level_exp, +title_male, +title_female: Novo sistema de tabela de niveis.
+
+-- jr - act.informative.c:
+  - look_at_char, look_at_room: Sem efeito se nao houver descriptor.
+  - do_score, do_levels: Alteracoes para o novo sistema de tabela de niveis.
+
+-- jr - act.item.c:
+  - perform_drop_gold: Uso de hide_invisible.
+
+-- jr - act.offensive.c:
+  - do_flee: Nao conseguir fugir se estiver atordoado.
+
+-- jr - act.other.c:
+  - do_display: Exibir ajuda se for usado argumento invalido.
+
+-- jr - act.wizard.c:
+  - do_stat_character: Nao tenta dizer o nome da magia se ela nao existir.
+  - do_advance:	Alteracoes para o novo sistema de tabela de niveis.
+  - do_dc: Nao se pode mais detectar presenca de superiores com dc.
+    Descriptor e' setado para futuro fechamento, ao inves do fechamento
+    imediato.
+
+-- jr - boards.c:
+  - Board_load_board: Verificacao de erro de ausencia de arquivo de board.
+
+-- jr - comm.c:
+  - game_loop: Uso do d->close_me, novo sistema de prompt.
+  - make_prompt: Mudanca no sistema de criacao de prompt.
+
+## Feb 07-08, 2000
+
+-- jr * Atualizacao de base para bpl13a
+
+-- jr - tudo:
+  - Troca das macros IS_AFFECTED() por AFF_FLAGGED().
+  - Troca de d->connected por STATE(d).
+  - Troca de (GET_CLASS(ch) == CLASS_xxxx) por (IS_xxxx(ch)).
+  - Ajustes para o uso da nova funcao log().
+
+-- jr - act.comm.c:
+  - do_say, do_gsay, perform_tell: Nao tenta usar PRF_NOREPEAT se for NPC.
+
+-- jr - act.item.c:
+  - do_eat, do_drink: Nao tenta usar GET_COND em NPCs.
+
+-- jr - act.other.c:
+  - do_save: Nao salva se o auto_save estiver ativo, para evitar duplicacao de
+    itens quando os jogadores sincronizam o save com algo que faca o mud cair.
+    Eles continuam pensando que estao salvando.
+
+-- jr - act.wizard.c:
+  - do_trans, do_teleport: Uso de hide_invisible para nao exibir mensagens do
+    tipo "alguem aparece em um sopro de fumaca."
+
+-- jr - class.c:
+  - +saving_throws, +thaco: Novas funcoes para a modificacao das tabelas de
+    THAC0 e saving-throws.
+
+-- jr - comm.c:
+  - heartbeat, +sanity_check: Funcoes para checagem de overflow das variaveis
+    buf.
+  - process_input: Adicionado suporte a historico de comandos.
+
+-- jr - graph.c:
+  - Aperfeicoamentos na skill TRACK e na funcao hunt_victim().
+
+## Feb 12, 2000
+
+-- jr * Continua a atualizacao de base para bpl13a
+
+-- jr - spell_parser.c:
+  - Adicionada magia animate dead.
+
+## Feb 13, 2000
+
+-- jr - structs.h, interpreter.c, interpreter.h, act.other.c:do_gen_tog,
+	constants.c:
+  - Adicao da flag PRF_ASCII.
+
+-- jr - act.informative.c:do_toggle:
+  - Exibir status das flags PRF_ASCII e PRF_HITBAR.
+
+-- jr - utils.c:+proc_ascii; comm.c:process_output:
+  - Adicionado tradutor "on-the-fly" para caracteres ascii, que pode ser
+    ativado ou desativado atraves da flag PRF_ASCII.
+
+## Feb 14, 2000
+
+-- jr - interpreter.c; act.wizard.c; limits.c; act.movement.c:
+  - Novo comando PORTAL para ImmAjudantes e superiores.
+  - Alterado a maneira que e' feita a contagem de tempo para portais sumirem
+    e corpos apodrecerem. Objetos com timer=0 nao apodrecem no tick seguinte.
+  - Pode-se entrar em portais que levam para a sala 0, e nao pode mais em
+    portais que levam para NOWHERE.
+
+## Feb 15, 2000
+
+-- jr - constants.c; structs.h; interpreter.h; interpreter.c;
+	act.informative.c:do_auto_exits, do_exits, do_look;
+	act.movement.c:find_door; house.c:hcontrol_build_house:
+  - Adicionado mais direcoes ao MUD. Alem de norte, sul, leste, oeste,
+    para cima e para baixo, existe agora: nordeste, noroeste, sudeste,
+    sudoeste, dentro e fora. A nova tabela de direcoes para uso interno e para
+    criacao de areas:
+      0 = Norte      4 = Cima       8 = Sudeste
+      1 = Leste      5 = Baixo      9 = Sudoeste
+      2 = Sul        6 = Noroeste  10 = Dentro
+      3 = Oeste      7 = Nordeste  11 = Fora
+
+-- jr - act.movement.c:do_simple_move:
+  - Imortais não precisam ser alertados da presença de Death Traps.
+
+-- jr - boards.c:
+  - Traducao do sistema de boards.
+
+## Feb 16, 2000
+
+-- jr - comm.c:
+  - process_output: Retirado o proc_ascii() desta funcao, pois ele estava
+    traduzindo inclusive IACs que sao enviados ao cliente.
+  - write_to_output: Colocado o proc_ascii() nesta funcao.
+    Adicionado um novo argumento 'raw' nesta funcao. Se este tiver o valor
+    TRUE, nao se tentara traduzir os caracteres de 8-bits.
+  - process_input: Criada estrutura de interpretacao de IACs recebidos do
+    cliente. Atualmente, qualquer IAC e' ignorado.
+
+## Mar 03, 2000
+
+-- jr - +spirits.c:
+  - +AutoRaise_corpse: Funcao para ressucitar automaticamente pelo corpse,
+    independente de estarem online ou offline. A verificacao e' feita e a
+    funcao correta e' automaticamente chamada.
+  - +Raise_offline: Funcao para ressucitar jogadores no modo offline. Apos
+    criado o personagem virtualmente, esta funcao o ressucita e salva o
+    personagem novamente no playerfile.
+  - +Raise_save_objs: Funcao auxiliar para Raise_offline, para salvar todos
+    os itens do corpo do jogador no rentfile.
+  - +Raise_online: Funcao para ressucitar personagens. Pode ser usada na funcao
+    AutoRaise_corpse, nas magias ressurect e raise dead, e no comando
+    ressurect dos Deuses.
+
+-- jr - limits.c:
+  - point_update: Adaptacoes para o uso de AutoRaise_corpse, permitindo assim
+    que os jogadores possam ser ressucitados automaticamente dentro de 7
+    dias-mud.
+
+-- jr - spells.c:
+  - spell_raise_dead: Adaptacoes para o uso de Raise_online.
+  - spell_ressurect: Adaptacoes para o uso de Raise_online.
+
+-- jr - act.wizard.c:
+  - do_ressurect: Adaptacoes para o uso de Raise_online.
+
+## Mar 04, 2000
+
+-- jr - db.c:
+  - do_reboot, boot_db: Nao e' mais usado prune_crlf com o greetings.
+    O arquivo de greetings nao deve mais conter a mensagem de login.
+
+-- jr - comm.c:
+  - new_descriptor: Envio da mensagem de login separadamente do arquivo de
+    greetings.
+
+-- jr - structs.h; constants.c:
+  - Nova estrutura para a variavel imm_names[], que possui os nomes para
+    os níveis de imortais, agora com diferenças entre masculino e feminino.
+  - Nome "Imortal Ajudante" alterado para "Semi-Deus".
+
+-- jr - act.informative.c:do_who:
+  - Adaptacoes para modificacao da variavel imm_names[].
+
+-- jr - act.wizard.c:do_set:
+  - Adaptacoes para modificacao da variavel imm_names[].
+
+## Mar 05, 2000
+
+-- jr - utils/autowiz.c:
+  - Nome "Imortal Ajudante" alterado para "Semi-Deus".
+
+-- jr - act.item.c:do_eat:
+  - Semi-Deuses também podem comer qualquer coisa.
+
+-- jr - interpreter.c:
+  - Semi-Deuses também podem usar o comando PAGE.
+
+## Mar 06, 2000
+
+-- jr - act.movement.c:find_door:
+  - Possibilidade de usar OPEN, CLOSE, LOCK, UNLOCK, PICK indicando apenas a
+    direção.
+
+-- jr - struct.h;comm.c:new_descriptor:
+  - Adicionado nova variável "rawip" à estrutura descriptor_data, que conterá
+    o IP verdadeiro da conexão em format unsigned long int.
+
+-- jr - constants.c;act.informative.c:do_users:
+  - Mudanças para exibir o IP contido em rawip. Nova array conn_types[] que
+    possui nomes reduzidos dos estados das conexões.
+
+-- jr - act.wizard.h;act.wizard.c:+do_multiconn:
+  - Novo comando "MULTICONN" que mostra todas as conexões que utilizam IP
+    idêntico ao de outras conexões.
+
+-- jr - act.other.c:do_gen_write:
+  - GrImms não percebem mais a presença de superiores que usam os comandos
+    BUG, TYPO e IDEA.
+
+## Mar 16, 2000
+
+-- jr - figth.c
+  - damage: Proteção que impede de um personagem morrer em um fireshield.
+  - hit: Execução do fireshield movido para esta função.
+  - dam_message: Tradução e adição de novas mensagens.
+
+## Mar 17, 2000
+
+-- jr - figth.c
+  - damage: É possível causar dano estando KILLER, porém ele será reduzido.
+  - raw_kill: Imortais não morrem mais de verdade.
+
+## Mar 18, 2000
+
+-- jr - act.movement.c:
+  - Tradução de várias rotinas.
+
+## Mar 19, 2000
+
+-- jr - fight.c:
+  - update_pos: Ajustes para melhor funcionamento com plrs mortos.
+
+-- jr - act.other.c; act.movement.c:
+  - do_fly: Mudança na forma como o comando fly é usado.
+
+-- jr - magic.c:
+  - mag_affects: Mudanças na magia fly.
+
+-- jr - limits.c:
+  - check_idling: Espíritos não são enviados para o vazio.
+
+-- jr - handler.c:
+  - check_one_fly: Mudanças na magia fly.
+
+## Mar 28, 2000
+
+-- jr - shop.c:trade_with, get_selling_obj; shop.h:
+  - Lojistas não compram mais itens amaldiçoados ou containers com outros itens
+    dentro.
+
+-- jr - act.informative.c:
+  - Correção das mensagens para o uso de acentos.
+  - do_score: Distinção de sexo para as mensagens.
+  - list_one_char: Tradução
+  - do_time: Tradução
+
+-- jr - constants.c:
+  - Tradução dos dias da semana.
+  - Tradução dos meses.
+
+-- jr - utils.c:+is_same_obj:
+  - Função para checar se 2 itens são iguais.
+
+-- jr - act.informative.c:
+  - list_obj_to_char: Resumo das listagens de objetos (INVENTORY, LOOK IN).
+
+## Mar 30, 2000
+
+-- jr - comm.c:game_loop:
+  - Processamento de cores quando for simplesmente enviar o prompt.
+
+## Apr 01, 2000
+
+-- jr - house.c:corpse_recreate; fight.c:make_corpse:
+  - Tradução dos corpses.
+
+-- jr - spell_parser.c:mag_assign_spells;
+  - Magia curse agora também é MAG_DAMAGE.
+
+-- jr - magic.c:mag_affects:
+  - Mudanças nas magias bless e curse.
+
+-- jr - act.wizard.c:do_purge:
+  - Comando purge ajusta a flag PLR_DEAD automaticamente.
+
+## Apr 02, 2000
+
+-- jr - db.c:save_char:
+  - Mudanças para que seja possível salvar um jogador mesmo que ele esteja
+    linkless. É necessário o host de acesso do player para salvar no arquivo,
+    e esta informação só está disponível se o jogador estiver conectado. Para
+    contornar isso, é carregado a informação anterior do jogador no pfile.
+
+-- jr - spell_parser.c:say_spell:
+  - Tradução.
+
+-- jr - act.informative.c:do_weather; act.item.c:
+  - Tradução.
+
+## Apr 05, 2000
+
+-- jr - handler.c:update_breath, check_one_fly; figth.c:damage:
+  - Adição da palavra (RIP) nos logs de mortes de jogadores, para facilitar a
+    filtragem do syslog pelo autorun.
+
+-- jr - act.item.c:perform_drop:
+  - Não logar quando imortais deixarem itens no depósito de lixo.
+
+## Apr 06, 2000
+
+-- jr - structs.h; constants.c; comm.c:game_loop, new_descriptor,
+	+init_descriptor, +cancel_adns_query, close_socket:
+  - Adição de duas novas flags de conexão CON_NSLOOKUP e CON_REJECT.
+  - Resolução de nomes agora é feita em background, utilizando a lib adns.
+
+## Apr 08, 2000
+
+-- jr - interpreter.c:nanny:
+  - Salvamento do personagem na criação.
+
+## Apr 10, 2000
+
+-- jr - structs.h:
+  - Novos campos para as saídas das salas: "name" que conterá o nome da saída e
+    "genre" que definirá o gênero do nome da saída (porta fechada, portão
+    fechado).
+
+-- jr - db.c:
+  - setup_dir: Mudanças para a leitura dos campos "name" e "genre" a partir
+    do arquivo de salas.
+
+-- jr - act.wizard.c:
+  - do_stat_room: Mostra o conteúdo do campo "name" no STAT ROOM.
+
+-- jr - utils.c:
+  - +door_name: Função para retornar facilmente o nome de uma porta.
+
+-- jr - act.informative.c:
+  - look_in_direction: Mudanças para a exibição correta das mensagens do tipo
+    "a porta está fechada".
+
+-- jr - act.movement.c:
+  - do_doorcmd: Tradução, uso dos novos campos "name" e "genre" dos nomes das
+    portas.
+  - has_boat: É possível andar sobre a água quando estiver voando.
+
+-- jr - constants.c:
+  - Novos vetores dirs_pt e abbr_dirs_pt que contém os nomes das direções em
+    português.
+
+## Apr 11, 2000
+
+-- jr - act.informative.c:
+  - do_users: Uso de cor diferente para conexões em estado de resolução de
+    endereço IP.
+
+-- jr - act.item.c:
+  - perform_drop: Mudanças diversas na função para tradução.
+
+## Apr 12, 2000
+
+/*    Começa aqui minha tentativa de fazer a criação de personagens ser
+ * controlada pelos Deuses do MUD.
+ *    A idéia é melhorar a forma como se cria novos personagens, com muitos
+ * textos guiando o usuario durante o processo. Ao invés de perguntar a senha
+ * de acesso, será perguntado o e-mail, e o usuário permanecerá no nível 0 e
+ * sem senha até um Deus permitir seu acesso ao MUD.
+ *    Quando um Deus permitir sua entrada, o MUD irá gerar uma senha de 6
+ * caracteres e enviará para o e-mail do usuário.
+ *  -- jr
+ */
+
+-- jr - structs.h:
+  - Novas constantes CON_ adicionadas para os novos estágios da criação de
+    personagens no MUD.
+    CON_IDENTLOOKUP    - sem uso por enquanto
+    CON_NEW_NAME       - entrada do nome do novo personagem
+    CON_EMAIL          - entrada do e-mail do jogador
+    CON_EMAIL_CNFRM    - confirmação do e-mail
+    CON_REROLL         - sem uso por enquanto
+    CON_TERMINATE      - espera o jogador apertar enter para desconectar
+    CON_CHEMAIL_GETNEW - entrada do novo e-mail
+    CON_CHEMAIL_CNFRM  - confirma o novo e-mail
+
+-- jr - constants.c:
+  - Atualização dos vetores connected_types[] e conn_types[].
+
+-- jr - interpreter.c:
+  - nanny: Quase que totalmente reescrito para mudar o ambiente de criação
+    de novos jogadores.
+
+-- jr - comm.c:
+  - make_prompt: Todos os prompts das conexões interpretadas pelo nanny foram
+    passadas para esta função.
+
+## Apr 13, 2000
+
+-- jr - ../lib/text/intro/*
+  - Novos arquivos texto que ajudarão a guiar os novos usuários durante a
+    criação de personagens.
+
+-- jr - db.h:
+  - Adição da localização dos arquivos intro.
+
+-- jr - db.c:
+  - do_reboot: Opção para o carregamento dos textos intro.
+  - boot_db: Carregamento dos textos intro.
+
+## Apr 14, 2000
+
+-- jr - structs.h:
+  - Adição do campo e-mail ao player_special_data.
+
+-- jr - db.h:
+  - Adição da localização dos arquivos email-xusers e email-xhosts.
+
+-- jr - +email.c:
+  - +EMail_LoadInvalid: carrega listas de e-mails inválidos.
+  - +EMail_Parse: verifica se um e-mail é válido e o divide em 2 partes.
+  - +EMail_Validate: verifica se um e-mail pode ser usado no mud, verificando:
+    1) Se não é de uma conta de sistema (root, webmaster, etc);
+    2) Se não é de um serviço de e-mail gratuito (zipmail, hotmail, etc);
+    3) Se não é simplesmente um endereço IP.
+
+-- jr - db.c:
+  - free_char: Free no campo de e-mail.
+  - boot_db: Chamada a EMail_LoadInvalid.
+
+-- jr - act.wizard.c:
+  - do_set: Corrigido bug do SET PASSWD que não funcionava.
+
+-- jr - +text.c:
+  - Implementação de sistema de gravação de campos texto dos personagens.
+    Particularmente útil com campos de tamanho variável ou campos que nem todos
+    os personagens usam (como e-mail, poofs, etc).
+  - +Text_Delete: Exclui o arquivo de campos texto.
+  - +Text_Save: Salva informações em campos texto do jogador em seu arquivo.
+  - +Text_Load: Carrega as informações de campos textos do jogador.
+
+-- jr - db.c:
+  - save_char: Chamada a Text_Save.
+  - store_to_char: Chamada a Text_Load.
+
+## Apr 15, 2000
+
+-- jr - screen.c:
+  - Macro CLS(d) para limpar o terminal do usuário.
+
+-- jr - config.c:
+  - Novo menu.
+
+-- jr - modify.c:
+  - string_add: Limpar a tela antes de enviar o próximo menu.
+
+-- jr - handler.c:
+  - extract_char: Limpar a tela antes de enviar o usuário para o menu.
+
+-- jr - db.c:
+  - Nova variável circle_open que definirá se personagens podem ser criados
+    sem a necessidade da aprovação de um Deus.
+
+-- jr - act.wizard.c:
+  - do_wizlock: Wizlock também serve para controlar o modo de criação de novos
+    personagens (aberto / sob aprovação).
+
+-- jr - interpreter.c:
+  - nanny: Corrigido o bug das aliases que sumiam.
+  - nanny: Uso da variável circle_open para definir se um jogador pode ser
+    criado diretamente ou sob autorização. Não há efeito se o playerfile
+    estiver vazio, por razões óbvias.
+  - +goodbye: Função para se despedir dos usuários de forma muito mais
+    educada. :-)
+  - nanny: Uso da função goodbye quando os usuários saem do MUD.
+
+-- jr - comm.c:
+  - process_input: Filtragem do que entra no histórico dos comandos dos
+    usuários.
+
+## Apr 16, 2000
+
+-- jr - act.offensive.c:
+  - do_gassist: Mudanças para tentar eliminar o bug que fazia com qua a rotina
+    não funcionasse em determinadas situações.
+
+## Apr 17, 2000
+
+-- jr - db.c:
+  - init_char: Os 10 primeiros IDNums do playerfile não podem ser usados por
+    personagens normais.
+
+-- jr - act.wizard.c:
+  - Desmembramento do gigantesco act.wizard.c em 6 arquivos menores, de acordo
+    com categorias:
+    cmd.wiz.comm.c:   do_echo, do_send, do_gecho, do_wiznet.
+    cmd.wiz.info.c:   do_vnum, do_stat, do_vstat, do_show, do_omni, do_users
+		      do_multiconn, do_plrlist, do_last.
+    cmd.wiz.modify.c: do_switch, do_return, do_load, do_purge, do_portal,
+		      do_affect, do_set.
+    cmd.wiz.player.c: do_trans, do_teleport, do_ressurect, do_snoop, do_advance,
+		      do_restore, do_karma, do_wizutil, do_catch, do_force.
+    cmd.wiz.system.c: do_shutdown, do_dc, do_wizlock, do_date, do_zreset,
+		      do_wizupd, do_qcontrol, do_newplrs, do_clear.
+    cmd.wiz.util.c:   do_align, do_at, do_goto, do_syslog, do_poofset, do_invis.
+
+-- jr - comm.c:
+  - check_idle_passwords: Pequenas mudanças nas regras que são usadas para
+    definir se uma conexão está morta (muito tempo sem ir a lugar algum).
+  - heartbeat: check_idle_passwords é executada a cada 5 segundos, não mais a
+    cada 15.
+
+## Apr 29, 2000
+
+-- jr - cmd.wiz.comm.c:do_wiznet:
+  - Corrigido bug que permitia que imortais pudessem ler wiznets de níveis
+    superiores ao se incorporarem em mobs de níveis superiores.
+  - Retirado o comando 'WIZNET ?'. Em breve ele será incorporado ao WHO.
+  - Mudança de como os Wiznets são exibidos:
+    Normal: [WIZ-106] <Eldrin> Oi
+    Emote:  [WIZ-106] Eldrin olha para cima.
+
+-- jr - utils.c:mudlog:
+  - Mobs (com switch) não recebem mais syslog.
+
+-- jr - cmd.wiz.info.c:
+  - +do_incomers: Comando para listagem dos jogadores que esperam aprovação
+    para jogar mo MUD.
+
+-- jr - cmd.wiz.player.c:
+  - +do_approve: Função para os comandos APPROVE e REJECT, que permite a
+    aprovação ou rejeição das inscrições pendentes. A função também sorteia a
+    senha e envia o e-mail para o usuário.
+
+## May 03, 2000
+
+-- jr - interpreter.c:
+  - nanny: Limite de texto da descrição extra mudado para EXDSCR_LENGTH - 1,
+    para acomodar o '\0' que foi esquecido durante a construção do CircleMUD.
+
+-- jr - structs.h:descriptor_data:
+  - Membro sHeader passa a se chamar showstr_header, e a ser dinamicamente
+    alocado.
+
+-- jr - modify.c:
+  - new_page_string: Mudanças para o uso dinâmico do membro showstr_header da
+    estrutura descriptor_data.
+  - show_string: Mudanças para a liberar a memória ocupada pelo membro
+    showstr_header da estrutura descriptor_data.
+  - show_string: Mudança das letras dos comandos de pager, para tradução.
+
+-- jr - comm.c:
+  - make_prompt: Tradução completa do prompt de pager.
+
+## May 04, 2000
+
+-- jr - cmd.wiz.info.c:
+  - do_show:
+    Adicionado novo comando SHOW MAILQUEUE para mostrar os e-mails aguardando
+    para serem enviados.
+
+-- jr - +filepath.h:
+  - Adicionado um arquivo exclusivamente para as configurações dos diretórios.
+    As configurações que existiam em db.h foram removidas.
+  - Reorganização dos diretórios utilizados pelo mud.
+
+-- jr - tudo:
+  - Adaptações para as novas configurações de diretórios.
+
+## May 07, 2000
+
+-- jr - helper/:
+  - Criado programa helper para o mud, que ficará em background monitorando o
+    diretório lib/var/email/, e enviará por e-mail os arquivos que alí forem
+    gravados.
+
+## May 13, 2000
+
+-- jr - color.c:
+  - Rotina de cores totalmente reescrita. Agora está mais inteligente.
+
+## May 14, 2000
+
+-- jr - db.c:save_char; handler.c:extract_char:
+  - Nova maneira de interpretar Loadroom. A flag PLR_LOADROOM passa a ser usada
+    para travar a sala de entrada do jogador.
+
+## May 15, 2000
+
+-- jr - cmd.wiz.info.c:do_users:
+  - Mudanças no comando USERS.
+  - Limpesa do código do comando, tornando-o "menos feio".
+  - Novo argumento -s que permite visualizar com detalhes o que cada usuário
+    faz.
+
+-- jr - act.informative.c:
+  - do_score: Modificações para a exibição de agrupador de milhares nos números
+    de experiências e moedas. Infelizmente isso gera alguns warnings nos gccs
+    um pouco mais antigos (incluindo o meu). Apesar de tudo, a glibc suporta
+    perfeitamente.
+
+-- jr - spells.h, spell_parser.c, class.c:init_spell_levels,
+	act.other.c:do_spy; interpreter.c:
+  - Adicionada a habilidade spy.
+
+*** Atualizacao 0.09.00 liberada **********************************************
+
+## May 17, 2000
+
+-- jr - act.offensive.c:do_gassist:
+  - Corrigido bug que permitia derrubar o mud usando este comando.
+
+-- jr - objsave.c:
+  - Removido antigas referências ao define USE_AUTOEQ.
+
+## May 19, 2000
+
+-- jr - spirits.c:
+  - AutoRaise_corpse: Trocado as referências de free_char para extract_char,
+    para eliminar a interferência do personagem no mundo.
+
+-- jr - act.other.c:do_quit; handler.c:extract_char:
+  - Quando saindo do jogo, só apaga a tela se o jogador tiver digitado QUIT.
+
+*** Atualizacao 0.09.01 liberada **********************************************
+
+## May 20, 2000
+
+-- jr - comm.c:new_descriptor:
+  - Limitador de conexões por IP.
+
+-- jr - spec_procs.c:prac_types:
+  - As palavras "habilidade" e "magia" estavam invertidas.
+
+## May 21, 2000
+
+-- jr - utils.c:
+  - +mlog: Função unificada de log.
+
+-- jr - cmd.wiz.util.c; interpreter.c:
+  - Novo comando LOG, para fazer pequenas anotações no log do mud.
+
+-- jr - figth.c:
+  - +junk_corpse: Função para ser usada da mesma maneira que make_corpse,
+    porém, sem criar o corpo, destruindo todos os objetos.
+  - raw_kill: A função agora aceita mais um parâmetro (int corpse) que define
+    se deve ou não criar o corpo da vítima.
+  - die: A função agora aceita mais um parâmetro (int corpse) que define se
+    deve ou não criar o corpo da vítima. O valor é passado diretamente para a
+    função raw_kill().
+  - damage: Mudanças para fazer com que não se crie corpo no caso do ataque ser
+    SPELL_DISINTEGRATE.
+
+-- jr - act.offensive.c:
+  - do_kill: Adaptações para a nova sintaxe da função raw_kill.
+
+-- jr - act.other.c:
+  - do_quit: Adaptações para a nova sintaxe da função die.
+
+-- jr - handler.c:
+  - update_breath, check_one_fly: Adaptações para a nova sintaxe da função die.
+
+-- jr - spells.c; spell_parser.c; magic.c:
+  - A magia disintegrate deixa de ser manual e passa a ser do tipo MAG_DAMAGE.
+    A desintegração passa a ser controlada pela função figth.c:damage().
+
+-- jr - act.movement.c:do_move, perform_move:
+  - Pequenas mudanças para evitar que o mud entrasse em loop com montarias.
+    Todo o código de montarias deve ser revisto.
+
+*** Atualizacao 0.09.02 liberada **********************************************
+
+## May 28, 2000
+
+-- jr - structs.h; constants.c:
+  - Versão 0.10.
+
+-- jr -
+  - structs.h: Novas flags de descriptor DSC_AFK e DSK_LOCK.
+  - act.other.c: Nova função do_away para utilização com o comando away. Ela
+    apenas ajusta as flags DSC_AWAY e DSC_LOCK.
+  - interpreter.c: Novo comando AWAY, para colocar a conexão em modo away,
+    avisando aos outros jogadores que você não está dispensando atenção ao
+    mud no momento.
+  - act.informatice.c:do_who: WHO mostra quais jogadores estão no estado
+    away.
+  - act.informative.c:list_one_char: Indicação de AWAY.
+  - interpreter.c:command_interpreter: O jogador sai do estado AWAY ao digitar
+    um comando.
+  - comm.c:make_prompt: Indicação de estado de AWAY
+
+## May 29, 2000
+
+-- jr - autorun.pl:
+  - Novo autorun, mais poderoso, escrito em perl.
+
+-- jr - comm.c:
+  - O mud passa a enviar os logs para a stdout por padrão, ao invés da stderr,
+    para se tornar compatível com o novo autorun em perl.
+
+## May 30, 2000
+
+-- jr - cmd.wiz.modify.c:+do_peace; interpreter.c:
+  - Novo comando PEACE, que permite fazer todas as lutas de uma sala, ou do
+    MUD inteiro, cessarem.
+
+## May 31, 2000
+
+-- jr - handler.c:update_breath:
+  - Corrigido o bug que fazia o mud avisar que o jogador estava com falta de
+    ar depois que ele estava morto.
+
+## Jun 02, 2000
+
+-- jr - cmd.wiz.system.c:do_dc:
+  - Corrigido bug no comando DC, que fechava de forma incorreta as conexões
+    nos estágios iniciais (nanny).
+
+-- jr * Atualização da base para bpl14.
+
+-- jr - act.informative.c:
+  - perform_mortal_where: Melhoria da estrutura da função, uso de page_string.
+
+-- jr - boards.c:
+  - Board_display_msg: Agora pode-se usar read 2.carta em salas com quadros.
+
+## Jun 09, 2000
+
+-- jr - version.c; version.h; newversion:
+  - Implementação de sistema inteligente de versões controladas por um script
+    externo 'newversions'.
+
+-- jr - +editor.c; +editor.h:
+  - Criação do Editor Aprimorado do MUD.
+
+-- jr - structs.h:
+  - Alterado 2 spares em player_special_data_saved para o uso com o sistema de
+    clans.
+  - Retirado pointer 'snooping' da estrutura 'descriptor_data'.
+
+-- jr - utils.h:
+  - Adicionado 2 macros GET_CLAN() e GET_CLAN_RANK() para o uso com o sistema
+    de clans.
+
+-- jr - cmd.wiz.info.c:
+  - do_show: Mudanças no comando SHOW SNOOP.
+
+-- jr - cmd.wiz.player.c:
+  - do_snoop: Mudanças no comando SNOOP. É possível bisbilhotar mais de uma
+    conexão ao mesmo tempo.
+  - stop_snooping: Mudanças para a nova maneira que o snoop trabalha.
+
+-- jr - comm.c:
+  - process_output: Quando um Deus estiver bisbilhotando alguma conexão, ele
+    verá o nome da vítima acompanhado do texto.
+  - process_input: Idem, para o comando que a vítima escreve.
+  - close_socket: A função procura as vítimas de snoop para desconectar os
+    pointers antes de fechar a conexão.
+
+-- jr - handler.c:
+  - extract_char: A função procura as vítimas de snoop para desconectar os
+    pointers antes de extrair o personagem.
+
+-- jr - interpreter.c:
+  - perform_dupe_check: O MUD tenta preservar o snoop da vítima com a 
+    reconexão.
+
+## Jun 11, 2000
+
+-- jr - comm.c:
+  - process_input: Comandos nulos não são enviados para o terminal de quem
+    estiver bisbilhotando a conexão.
+  - process_input: A senha não é enviada para o terminal de quem estiver
+    bisbilhotando a conexão quando esta estiver travada.
+  - process_output: Caracteres especiais serão bloqueados e trocados por '*'
+    quando forem enviados para quem estiver bisbilhotando.
+
+-- jr - interpreter.c:  
+  - Adicionado comandos 'CLAN' e ',' (CLAN SAY) à lista de comandos.
+
+## Jun 12, 2000
+
+-- jr - +room.c:
+  - Novo módulo específico para funções relativas a salas.
+  - +Room_FindTarget: Antiga função find_target_room, agora não verifica mais
+    se o personagem pode entrar na sala, apenas acha a sala.
+  - +Room_CheckEnter: Verifica se o personagem pode entrar na sala.
+  - +Room_CanEnter: Verifica se o personagem pode entrar na sala e exibe a
+    mensagem informando, caso não puder.
+
+-- jr - cmd.wiz.util.c:
+  - do_at: Adaptações para uso de Room_FindTarget() e Room_CanEnter().
+  - do_goto: Idem.
+
+## Jun 14, 2000
+
+-- jr - room.c:
+  - Room_CanEnter: Alterada para que as mensagens possam também serem enviadas
+    a um jogador diferente daquele testado.
+
+-- jr - cmd.wiz.player.c:
+  - do_teleport: Adaptações para uso de Room_FindTarget() e Room_CanEnter().
+
+-- jr - cmd.wiz.util.c:
+  - do_goto: O MUD alerta o Imortal que já esteja na mesma sala para onde quer
+    ir.
+
+-- jr - +clan.c:
+  - +do_clan: Comando para tarefas relativas a clãs.
+  - +do_clan_say: Canal de conversa entre membros de um mesmo clã.
+  - +do_clan_create: Criação de clãs.
+  - +do_clan_list: Listagem de clãs.
+  - +show_clan_info: Exibe informações de um determinado clã.
+
+-- jr - structs.h:
+  - Nova flag PRF_NOCLAN para evitar mensagens no canal clan say.
+  - Adicionado membro clan_edit ao player_specials, que aponta para o clã
+    que se está editando.
+
+-- jr - utils.h:
+  - Adicionado macro GET_CLAN_EDIT().
+
+-- jr - act.other.c:
+  - do_gen_tog: Adicionado suporte à (des)ativação da flag PRF_NOCLAN.
+
+## Jun 15, 2000
+
+-- jr - clan.c:
+  - +do_clan_info: Usa show_clan_info() para exibir informações de clãs.
+  - +do_clan_edit: Inicia edição de clãs.
+  - +do_clan_set: Permite alterar propriedades dos clãs.
+
+## Jun 18, 2000
+
+-- jr - ban.h; ban.c:
+  - Reconstrução total do sistema de bans do MUD.
+    Os bans agora possuem uma propriedade parecida com o WIZLOCK, podendo se
+    escolher até que nível o ban terá efeito.
+  - Os bans também possuem agora um espaço de texto livre, onde o Deus pode
+    descrever o motivo de estar aplicando o ban ao site.
+
+-- jr - structs.h:
+  - Adicionado enum edit_states que será usado no descriptor data para indicar
+    o quê o jogador está editando. Em breve isso pode eliminar as flags
+    PLR_WRITTING e PLR_MAILING.
+  - Alterada a estrutura descriptor_data para conter mais um membro 'editor'
+    do tipo 'enum edit_states'.
+
+-- jr - modify.c:
+  - Uso do membro editor de descriptor_data. Por enquanto apenas para o uso
+    do sistema modify-string nos bans, porém em breve todas as funções que
+    necessitarem do modify-string deverão usar este membro.
+
+## Jun 20, 2000
+
+-- jr - ban.c:
+  - +show_banned_site: Exibe informações detalhadas sobre um banimento.
+  - +do_unban: Comando UNBAN, para desbanir sites. Agora só recebe o número do
+    ban na lista.
+
+-- jr - cmd.wiz.info.c:
+  - do_show: Nova opção BAN para o comando SHOW, utiliza as funções
+    list_banned_sites() e show_banned_site().
+
+## Jun 21, 2000
+
+-- jr - ban.c:
+  - +allow_connect: Percorre a banlist e diz se determinada conexão pode ser
+    aceita pelo MUD. Gera syslog se necessário.
+  - +allow_new: Percorre a banlist e diz se é permitido criar um novo personagem
+    pelo descriptor fornecido.
+  - +allow_login: Percorre a banlist e diz se o personagem pode se conectar
+    pelo descriptor fornecido.
+
+-- jr - comm.c:
+  - new_descriptor: Alterações para o uso de allow_connect() para validar
+    novas conexões.
+  - init_descriptor: Alterações para o uso de allow_connect() para validar
+    novas conexões.
+
+-- jr - interpreter.c:
+  - nanny: Alterações para o uso de allow_new() e allow_login() para validar
+    a criação e login de personagens.
+
+## Jun 22, 2000
+
+-- jr - ban.c:
+  - +_first_line: Função para retornar a primeira linha de uma string. Útil
+    para bans 'warning', para enviar o syslog com o motivo do warning.
+  - allow_connect, allow_new, allow_login: Implementado Warning via syslog para
+    conexões de sites banidos.
+  - +expire_bans: Função para remover automaticamente bans antigos (expirados)
+    da banlist.
+
+-- jr - comm.c:
+  - heartbeat: Chamada a expire_bans() a cada 15 minutos.
+
+## Jun 23, 2000
+
+-- jr * Atualização da base para bpl15.
+
+-- jr - act.informative.c:
+  - do_toggle: Adicionado informações exclusivas de Imortais: nohassle,
+    holyligth, roomflags.
+
+-- jr - act.other.c:do_gen_tog:
+  - Possibilidade de se usar track através de portas agora pode ser ajustado
+    online.
+
+-- jr - alias.c:
+  - Remodelação do sistema de salvamento de alias. Estava muito ruim o código.
+
+## Jun 27, 2000
+
+-- jr - cmd.wiz.info.c:
+  - do_approve: Corrigido grave bug que permitia que o reject apagasse QUALQUER
+    personagem do jogo.
+  - do_approve: Não tenta enviar e-mail se o jogador não possuir cadastrado.
+
+## Jun 28, 2000
+
+-- jr - act.informative.c:
+  - do_spelllist: As funções do_skill e do_spell foram unificadas em uma única.
+
+## Jun 29, 2000
+
+-- jr * Atualização da base para bpl16.
+
+-- jr - act.informative.c:
+  - do_score: Distinção de número na mensagem de tempo.
+
+-- jr * Atualização da base para bpl17.
+
+-- jr - interpreter.c:
+  - nanny: Edição de descrição usa string_write().
+
+-- jr - modify.c:
+  - string_write: Alterado para uso do improved editor.
+  - string_add: Idem.
+
+-- jr -
+  - act.comm.c:do_write: Mudanças para uso do improved editor.
+  - ban.c:do_ban: Idem.
+  - mail.c:postmaster_send_mail: Idem.
+  - boards.c:Board_write_message: Idem.
+
+## Jul 02, 2000
+
+-- jr - util/plreport.c
+  - Utilitário para listagem dos registros no arquivo de jogadores.
+
+## Jul 06, 2000
+
+-- jr - comm.c:
+  - game_loop: Agora string_add() é chamado apenas quando d->editor for
+    diferente de edit_none.
+
+-- jr - clan.c:
+  - edit_clan_desc: Função comum para iniciar a edição da descrição de um clã.
+  - do_clan_set: Uso de edit_clan_desc().
+  - do_clan_descript: Implementado comando CLAN DESCRIPT.
+  - find_clan: Função para achar facilmente um clã pelo número ou pelo nome.
+  - do_clan_info: Adaptações para usar find_clan().
+
+-- jr - structs.h:
+  - Adição de um ponteiro direto para o clan.
+
+-- jr - db.c:
+  - store_to_char: É criado um ponteiro direto para o clan do personagem quando
+    este se conecta.
+
+## Jul 09, 2000
+
+-- jr - util/delobjs.c:
+  - Leves modificações para um melhor funcionamento.
+
+-- jr - act.informative.c:
+  - +who_flags: Função para exibir as flags de cada jogador no WHO.
+  - who_flags: Mostra o nome e posição do jogador no clã.
+  - do_who: Pequenas mudanças para usar a função who_flags.
+  - do_gen_ps: Novo subcomando para mostrar os clan-policies.
+
+-- jr - clan.c:
+  - do_clan_apply: Comando para solicitar ingresso em um clã.
+  - do_clan_resign: Comando para abandonar o clã.
+  - do_clan_enroll: Comando para aceitar o ingresso de alguém no clã.
+
+## Jul 10, 2000
+
+-- jr - structs.h:
+  - Remoção das flags PLR_WRITING e PLR_MAILING, uma vez que o membro editor da
+    estrutura descriptor_data as engloba.
+
+-- jr - constants.c; comm.c; modify.c; clan.c; utils.c; limits.c; interpreter.c;
+	act.comm.c; act.informative.c; cmd.wiz.comm.c:
+  - Troca do uso das flags PLR_WRITING e PLR_MAILING por d->editor.
+
+-- jr - structs.h:
+  - Inclusão do membro cached no descriptor_data, que será usado para guardar
+    o texto que deveria ser enviado para o jogador enquanto este estiver
+    escrevendo uma mensagem.
+  - Nova flag de descriptor DSC_CACHEFULL para indicar quando o cache estiver
+    cheio.
+
+-- jr - comm.c:
+  - +send_to_cache: Função que salva o texto em cache, para ser exibido
+    posteriormente.
+  - send_to_char, send_to_outdoor, send_to_room: Usa send_to_cache caso o
+    jogador estiver usando o editor.
+  - close_socket: Limpeza do d->cached quando fechar a conexão.
+  - make_prompt: Prioridade para prompt dentro do pager, caso ele seja usado
+    dentro do editor.
+  - game_loop: Prioridade para interpretar entrada no pager.
+
+-- jr - modify.c:
+  - string_add: Mostra o conteúdo de d->cached ao terminar de usar o editor,
+    se existir.
+  - string_add: Troca de alguns send_to_char() para SEND_TO_Q(), para evitar
+    que o texto seja mandado para o cache.
+  - show_string: Idem.
+
+-- jr - utils.c:
+  - mlog, mudlog: Os logs são enviados até para os jogadores que estiverem
+    no editor (são enviados para o cache).
+
+-- jr - cmd.wiz.comm.c:	
+  - do_wiznet: As mensagens são enviadas até para os jogadores que estiverem
+    no editor (cache).
+  - do_page: Mudanças para usar SEND_TO_Q() ao invés de send_to_char() e act(),
+    para que os jogadores recebam o page mesmo dentro do editor.
+
+-- jr - act.comm.c:
+  - do_gen_comm: As mensagens são enviadas até para os jogadores que estiverem
+    no editor (cache).
+
+-- jr - cmd.wiz.util.c:
+  - +get_poofin, +get_poofout: Novas funções para retornar os poofs de um
+    jogador.
+  - do_goto: Mudanças para uso de get_poofin() e get_poofout().
+
+-- jr - act.informative.c:
+  - do_score: Mostra os poofs do jogador, usando get_poofin() e get_poofout().
+
+-- jr - cmd.wiz.system.c:
+  - +do_coredump: Cria um core dump instantaneamente do processo.
+
+-- jr - cmd.wiz.player.c:
+  - +do_chpass: Comando para troca automática da senha de jogadores. A senha
+    é enviada para o e-mail do jogador.
+  - do_approve: Mensagens personalizadas para o reject.
+
+## Jul 11, 2000
+
+-- jr - etext.c: (antigo text.c)
+  - Recriação total do módulo. O novo sistema etext está mais inteligente e
+    bem escrito, além de maior flexibilidade.
+
+## Jul 12, 2000
+
+-- jr - structs.h; comm.c:close_socket; modify.c:string_add:
+  - Adicionado membro strdata à estrutura descriptor_data, que poderá conter
+    dados que serão úteis para finalizar a edição de strings, como será para
+    o sistema de anotações.
+
+-- jr - cmd.wiz.util.c:
+  - +do_note: Novo sistema de anotações que permite que os jogadores (Deuses
+    em primeira instância) possam gravar pequenos textos usando o sistema
+    etext.
+
+-- jr - etext.c:
+  - etext_load_char, etext_save_char: Funções para carregar e salvar as
+    informações dos campos etext usados no jogo (email, poofin, poofout).
+
+-- jr - modify.c; editor.c:
+  - Várias mudanças, e transporte de todas as funções relativas ao editor do
+    arquivo modify.c para o arquivo editor.c.
+
+-- jr - db.c:char_to_store; etext.c:etext_load_char, etext_save_char:
+  - Descrições de personagem agora são salvas em etext. O MUD continua lendo
+    as descrições antigas do playerfile.
+
+## Jul 17, 2000
+
+-- jr - cmd.wiz.util.c:
+  - +do_ip: Novo comando IP, que serve para traduzir os ips de jogadores entre
+    os formatos decimal e hexadecimal (7f000001 <-> 127.0.0.1).
+
+## Jul 18, 2000
+
+-- jr - cmd.wiz.system.c:
+  - +do_saveall: Novo comando SAVEALL, que serve para salvar todo o sistema
+    (jogadores, alias, objetos, casas, salas, clãs).
+
+-- jr - comm.c:
+  - new_descriptor: Se o playerfile estiver vazio, o mud só aceitará conexões
+    para localhost.
+
+## Jul 20, 2000
+
+-- jr - +stats.c:
+  - Novo módulo para gravar as estatísticas de jogo.
+
+-- jr - comm.c:
+  - perform_socket_write: Grava as estatísticas de saída de dados.
+  - perform_socket_read: Grava as estatísticas de entrada de dados.
+
+-- jr - cmd.wiz.info.c:
+  - do_show: Reporta as estatísticas de informações.
+
+## Jul 31, 2000
+
+-- jr - +text.c:
+  - Novo módulo para funções que manipulam texto.
+  - +strformat: Função para formatar texto, com parágrafos, maiúsculas,
+    indentação, etc.
+
+-- jr - editor.c:
+  - Comando de editor /format, que utiliza a função strformat() para formatar
+    o texto digitado no editor.
+
+## Aug 04, 2000 -- jr
+
+--  Nova função etext_show(), que mostra todo o conteúdo de uma corrente de
+    itens etext_data para um jogador. {etext.c}
+
+--  Novo comando SHOW TEXT. {cmd.wiz.info.c}
+
+--  Corrigido bug que fazia com que o Karma não ficasse entre os limites de
+    -100 a 100). {cmd.wiz.player.c, utils.c}
+
+--  O comando CATCH não obedece mais o limite de peso. {cmd.wiz.player.c}
+
+## Aug 05, 2000 -- jr
+
+--  Novo isname(), que permite maior definição do que for referenciado.
+    (por exemplo: "get sword,long" "where potion,white")
+    {config.c, handler.c}
+
+## Aug 06, 2000 -- jr
+
+--  Novo comando OWHERE, para procurar objetos no jogo, porém com uma saída
+    mais apreciável do que o WHERE comum.
+    {interpreter.c, cmd.wiz.info.c}
+
+## Aug 07, 2000 -- jr
+
+--  Alteração da estrutura do playerfile. {tudo}
+
+--  Alteração das flags de preferências para os canais, que estão em um campo
+    diferente. {structs.h, constants.c}
+
+--  Unificação do controle de todos os canais em um único comando channel.
+    {act.comm.c}
+
+--  As alias do personagem são apagadas quando ele se apaga.
+    {alias.c, interpreter.c}
+
+## Aug 10, 2000 -- jr
+
+--  Compatibilidade de senhas entre a versão antiga e a versão nova do
+    playerfile. {interpreter.c, db.c}
+
+--  Nova função ch_printf() que envia um determinado texto para um personagem,
+    formatando-o como printf(). {comm.c}
+
+## Aug 12, 2000 -- jr
+
+--  Limpeza de etext, objetos e aliases ao se criar novo personagem.
+    {interpreter.c}
+
+## Aug 15, 2000 -- jr
+
+--  Função act() agora aceita o código $x, que permite o uso fácil de nomes
+    personalizados. Por exemplo:
+    $n dá um safanão em si mesm$r, parecendo $x(um,uma) otári$r.
+    {comm.c}
+
+--  Ana Carolina Cyrino forneceu 32 novos sociais:
+    carry, lack, fear, despair, tongue, gnaw, lousy, wing, friendship, trample,
+    wipe, dry, run, ballet, chant, happy, satisfied, ready, luck, hunger,
+    apologize, jump, bighug, lead, complicate, succour, dizzy, pry, faint,
+    torture, agree, gulp.
+
+## Aug 16, 2000 -- jr
+
+--  Novo sistema de verificação de nível para entrar na sala.
+    {structs.h, db.c, cmd.wiz.info.c, act.informative.c, room.c}
+
+## Aug 18, 2000 -- jr
+
+--  Finalizado o Editor de texto do MUD. {editor.c}
+
+--  Adicionado comando WWHO que oferece mais informações detalhadas sobre os
+    imortais. {cmd.wiz.info.c}
+
+--  Aperfeiçoamento do sistema de quest. Agora as quests podem ter um
+    "organizador" específico, e este pode ajustar "operadores" que são os
+    outros imortais que ajudarão a realizar a quest.
+    {quest.c}
+
+--  Comandos STAT e WHERE voltam a ser disponíveis para Grandes Imortais,
+    porém, apenas para aqueles que forem operadores de quest.
+    {interpreter.c, cmd.wiz.info.c, act.informative.c}
+
+--  Comando SWITCH passa a ser disponível para GrImortais que forem operadores
+    de quest. {interpreter.c, cmd.wiz.modify.c}
+
+## Aug 21, 2000 -- jr
+
+--  Implementação de buffers dinâmicos, que se "alargam" conforme a
+    necessidade. {structs.h, utils.h, utils.c}
+
+--  Suporte para buffers dinâmicos na função page_string. {modify.c, comm.h}
+
+## Aug 22, 2000 -- jr
+
+--  Comandos adaptados para o uso de buffers dinâmicos:
+    wwho, incomers, plrlist, omni, users {cmd.wiz.info.c}
+
+## Aug 23, 2000 -- jr
+
+--  SemiDeuses e jogadores mortos podem atravessar passagens fechadas.
+    {act.movement.c, utils.h}
+
+## Aug 27, 2000 -- jr
+
+--  Comando QECHO passa a ser disponível para GrImortais que forem operadores
+    de quest. {interpreter.c, act.comm.c}
+
+--  Adicionado campos aggr-good, aggr-neut, aggr-evil e spec ao comando SET
+    MOB. {cmd.wiz.modify.c}
+
+## Aug 28, 2000 -- jr
+
+--  Verificar a autenticidade dos e-mails que são cadastrados no mud.
+    {structs.h, interpreter.c, comm.c}
+
+## Aug 30, 2000 -- jr
+
+--  Sistema mais inteligente de arquivos lock.
+    {comm.c}
+
+--  Handler para SIGSEGV.
+    {comm.c}
+
+## Aug 31, 2000 -- jr
+
+--  SemiDeuses e superiores podem ver jogadores andando com SNEAK.
+    {act.movement.c}
+
+--  Implementação dos typedefs: exp_t, level_t, gold_t, point_t.
+    {tudo}
+
+--  Alteração do cálculo de experiência a cada morte. Agora, o jogador perde
+    o total de experiência que deveria receber no nível atual, ou a quarta
+    parte da experiência total dele, o que for menor.
+    {config.c, fight.c, limits.c}
+
+--  Imortais não ganham experiência de batalha se lutando contra mortais.
+    Alteração do cálculo de experiência de batalha.
+    {fight.c}
+
+## Sep 02, 2000 -- jr
+
+--  Corrigido bug que fazia com que o mud caísse quando se usava o comando
+    OSEARCH. {osearch.c}
+
+## Sep 03, 2000 -- jr
+
+--  Corrigido specproc do prefeito que fazia com que ele caminhasse dormindo.
+    {spec_proc.c}
+
+--  Corrigidas as mensagens do comando INVIS que apareciam como "alguém" ao
+    ficar visível para pessoas de um nível inferior.
+    {cmd.wiz.util.c}
+
+## Sep 10, 2000 -- jr
+
+--  Implementado comando SET PLAYER CRTIME para ajuste da data de criação dos
+    personagens no playerfile. Comando temporário.
+    {cmd.wiz.modify.c}
+
+## Sep 11, 2000 -- jr
+
+--  Pergaminhos, poções, varinhas e bastões obedecem o nível mínimo do objeto.
+    {spell_parser.c}
+
+## Sep 15, 2000 -- jr
+
+--  Após uma hora "offline", o jogador retornará no templo de Midgaard, e não
+    na sala onde deu o comando QUIT.
+    {db.c}
+
+--  Nova habilidade "seize" para ladrões, permite segurar o oponente por
+    alguns rounds de luta.
+    {spells.h, spell_parser.c, class.c, interpreter.c, act.other.c}
+
+## Sep 16, 2000 -- jr
+
+--  Novos membros seizing e seized_by na estrutura char_specials_data, para uso
+    com a habilidade seize.
+    {structs.h, db.c, handler.c}
+
+--  Controle de seize pelos mobs. {fight.c}
+
+--  Controle de seize pelos pcs. {comm.c}
+
+--  Não permitir WIMPY ou FLEE estando imobilizado. {act.offensive.c, mobact.c}
+
+--  Desativar seize se um personagem mudar de sala. {handler.c}
+
+--  Indicação do seize no STAT PLAYER/MOB. {cmd.wiz.info.c}
+
+## Sep 17, 2000 -- jr
+
+--  Implementação de um novo canal PRAY. O canal PRAY é unidirecional, entre
+    mortais e Deuses. {interpreter.c, act.comm.c}
+
+## Sep 20, 2000 -- jr
+
+--  Chaves somem 12 horas depois de serem usadas.
+    {act.movement.c}
+
+--  Estranhamente, havia uma função chamada update_object(), e chamadas para
+    esta função em update_char_objects(). Como nada de muito útil foi visto
+    nesta função, ela foi comentada e desabilitada, pois estava conflitando com
+    a função point_update().
+    {handler.c}
+
+--  Limite máximo de 168h para afetamento total de magias.
+    {handler.c}
+
+## Sep 22, 2000 -- jr
+
+--  Adicionado argument force à função equip_char(), que permite equipar um
+    personagem mesmo se o nível ou o alinhamento não for equivalente.
+    {handler.c}
+
+--  Adaptações para a nova sintaxe da função equip_char().
+    {act.item.c, db.c, objsave.c}
+
+--  Correção do bug que fazia o mud cair quando o AutoEQ não conseguia vestir
+    um objeto no corpo do personagem.
+    {objsave.c}
+
+## Sep 23, 2000 -- jr
+
+--  Mudança do nome do mud para "O Mundo de Vitália" (VitaliaMUD).
+
+## Sep 27, 2000 -- jr
+
+--  Cálculo de quanto tempo se passou desde o último acesso no comando last.
+    {cmd.wiz.info.c}
+
+## Sep 28, 2000 -- jr
+
+--  Comando SET ROOM verifica se a pessoa pode ir para determinada sala.
+    {cmd.wiz.modify.c}
+
+--  Comandos SGOTO e STRANSFER, para mudar de sala ou transferir um personagem
+    silenciosamente.
+    {cmd.wiz.util.c, cmd.wiz.player.c, interpreter.c}
+
+--  Função para o comando TRANSFER foi rearrumada, para melhor funcionamento e
+    aparência.
+    {cmd.wiz.player.c}
+
+--  Comando SHOW MAILQUEUE, para ver a fila de envio de e-mails do MUD.
+    {email.c, cmd.wiz.info.c}
+
+## Oct 03, 2000 -- jr
+
+--  Mudanças nos nomes dos Deuses:
+      110 - Deus Supremo		105 - Semi-Deus (GrImm)
+      109 - Deus Criador		104 - Imortal Sábio
+      108 - Deus Legislador		103 - Imortal nível 3
+      107 - Deus Guardião		102 - Imortal nível 2
+      106 - Deus (várias classes)	101 - Imortal nível 1
+
+## Oct 06, 2000 -- jr
+
+--  Reescrita do sistema de mudmail, para usar arquivos texto ao invés de
+    binários.
+    {mail.c, mail.h, db.c}
+
+*** Atualizacao 0.10.00 liberada **********************************************
+
+## Oct 07, 2000 -- jr
+
+--  Indicação da perda de experiência quando se foge de uma luta.
+    {act.offensive.c}
+
+## Oct 08, 2000 -- jr
+
+--  Adicionado um \r\n no título do WHERE de mortais, que estava faltando.
+    {act.informative.c}
+
+--  Ajustes para um melhor funcionamento da posição POS_MEDITATING.
+    {interpreter.c, act.informative.c, act.movement.c, db.c}
+
+--  Função is_name() retorna valor diferente se as palavras forem idênticas.
+    {interpreter.c}
+
+--  O MUD rejeita comandos abreviados, se houver ambigüidade em mais de um
+    comando. A ordem dos mesmos não mais é relevante na MCL.
+    {interpreter.c}
+
+## Oct 09, 2000 -- jr
+
+--  Corrigido bug que fazia o WHO derrubar o MUD quando havia um personagem
+    "switched".
+    {act.informative.c}
+
+--  Pequeno aumento no ganho de xp de combate.
+    {fight.c}
+
+## Oct 14, 2000 -- jr
+
+--  Retirada a ambigüidade de comandos.
+    {interpreter.c}
+
+*** Atualizacao 0.10.01 liberada **********************************************
+
+## Oct 25, 2000 -- jr
+
+--  Corrigido bug da mensagem no comando FORCE.
+    {cmd.wiz.player.c}
+
+--  Zeragem do sistema de estatístias de hora-em-hora.
+    {comm.c}
+
+## Nov 02, 2000 -- jr
+
+--  Pequenos acertos no comando PRAY.
+    {act.comm.c}
+
+--  Pequenos acertos nos comandos MUTE e NOTITLE.
+    {cmd.wiz.player.c}
+
+--  Arrumado bug que fazia o GECHO mostrar frase errada para quem executa o
+    comando.
+    {cmd.wiz.comm.c}
+
+--  Todos os hostnames são gravados em minúsculas.
+    {comm.c}
+
+--  Colocado syslog para o comando CHPASS.
+    {cmd.wiz.playert.c}
+
+## Nov 15, 2000 -- jr
+
+--  Corrigido bug que não deixava a magia clone funcionar.
+    {spell_parser.c}
+
+--  Corrigido bug que permitia se abrir um portão sem enxergar a chave que
+    está no inventário.
+    {act.movement.c}
+
+--  Magia call lightning não pode mais ser usada em ambientes fechados.
+    {magic.c}
+
+*** Atualizacao 0.10.02 liberada **********************************************
+
+## Dec 03, 2000 -- jr
+
+--  Comando CLAN KICK.
+    {clan.c}
+
+## Dec 06, 2000 -- jr
+
+--  Adicinada flag ROOM_JAIL para salas que serão usadas como prisão para
+    jogadores.
+    {structs.h, constants.c}
+
+--  Adicionada flag PLR_JAIL para jogadores que estarão presos.
+    {structs.h, constants.c}
+
+--  Adicionado suporte a listas duplo-link genéricas.
+    {list.c, list.h}
+
+--  Criação de lista de calabouços durante o carregamento das salas.
+    {db.c}
+
+--  Adicionado comando SHOW JAILS para listagem de todos os calabouços
+    existentes.
+    {cmd.wiz.info.c}
+
+--  Novas posições para objetos no corpo: asas e orelhas.
+    {struct.h, constants.c, act.item.c}
+
+## Dec 07, 2000 -- jr
+
+--  Adicionada função empty_jail() que é usada para enviar um jogador para
+    o primeiro calabouço disponível.
+    {handler.c}
+
+--  Não permitir que jogadores não-encarcerados entrem em calabouços, ou que
+    jogadores encarcerados saiam deles.
+    {room.c}
+
+--  Adicionado comandos JAIL e FREE, para encarcerar e liberar jogadores.
+    {cmd.wiz.player.c, interpreter.c, interpreter.h}
+
+--  Adicionado comando SET PLAYER JAIL.
+    {cmd.wiz.modify.c}
+
+--  Enviar jogador para um calabouço vazio ao entrar no jogo.
+    {interpreter.c}
+
+--  Jogadores congelados não aparecem mais no comando WHO de mortais.
+    {act.informative.c}
+
+--  Adicionado comando QCONTROL WHO.
+    {quest.c}
+
+## Dec 10, 2000 -- jr
+
+--  Adição de um campo para flags de clã.
+    {clan.c}
+
+--  Aperfeiçoamento dos comandos CLAN ENROLL e CLAN KICK.
+    {clan.c}
+
+--  Modificação da função who_flags() para que possa ser usada também pelo
+    comando CLAN WHO.
+    {act.informative.c}
+
+--  Adicionados comandos CLAN PROMOTE, CLAN DEMOTE e CLAN WHO.
+    {clan.c}
+
+## Dec 18, 2000 -- jr
+
+--  Funções save_clan() e save_all_clans() para o salvamento dos clãs.
+    {clan.c}
+
+--  Inclusão da chamada para a função save_all_clans() no comando SAVEALL e no
+    heartbeat.
+    {comm.c, cmd.wiz.system.c}
+
+--  Funções load_clan_from_file() e load_all_clans() para o carregamento dos
+    clãs.
+    {clan.c}
+
+## Dec 19, 2000 -- jr
+
+--  Função free_clan() para liberar todas as variáveis alocadas na estrutura
+    da definição de um clã.
+    {clan.c}
+
+--  Inclusão da chamada para a função load_all_clans() no carregamento do mud
+    para o carregamento dos clãs.
+    {db.c}
+
+## Dec 24, 2000 -- jr
+
+--  Função count_clan_members() para fazer a contagem de membros dos clãs.
+    {clan.c}
+
+--  Inclusão da chamada para a função count_clan_members() no carregamento do
+    mud.
+    {db.c}
+
+--  Redução da contagem de membros quando um membro de um clã se auto-apaga.
+    {interpreter.c}
+
+--  Novo comando PLRLOAD, para Deuses Criadores e superiores, que permite fazer
+    o carregamento manual de personagens que não estão no jogo.
+    {cmd.wiz.modify.c, interpreter.c}
+
+--  Comando SWITCH usado em corpos de jogadores agora liberado para Deuses
+    Criadores.
+    {cmd.wiz.modify.c}
+
+--  Liberação dos jogadores da cadeia (comando FREE).
+    {cmd.wiz.player.c, db.c, config.c}
+
+--  Comando SHOW RUSAGE.
+    {cmd.wiz.info.c}
+
+--  Adicionados comandos CLAN DELETE.
+    {clan.c}
+
+## Dec 25, 2000 -- jr - Merry Christmas!!!
+
+--  Funções find_clan_number() e find_clan_name(), que procura um clã pelo seu
+    número ou nome, e retorna um ponteiro para sua posição na memória, ou NULL
+    se não for encontrado.
+    {clan.c}
+
+--  Função find_clan() passa a usar as funções find_clan_number() e
+    find_clan_name().
+    {clan.c}
+
+--  Recriação de todo o sistema de casas. Remoção do sistema de saved rooms
+    (que agora é incorporado às casas). Casas específicas para clãs.
+    {house.c}
+
+--  Alimentos para os encarcerados, função jail_food().
+    {util.c, comm.c}
+
+## Dec 26, 2000 -- jr
+
+--  As listas de usuários e domínios de e-mail inválidos foram melhoradas,
+    usando LIST, permitindo alocação dinâmica, sem limites.
+    {email.c}
+
+--  Idem para a lista de nomes proibidos.
+    {ban.c}
+
+--  ACMD do_strlist(), que será usado pelos comandos XNAMES, XHOSTS e XUSERS
+    para mostrar/adicionar/remover registros destas respectivas listas.
+    {cmd.wiz.system.c}
+
+--  Novos comandos XNAMES, XHOSTS e XUSERS, como descritos acima.
+    {interpreter.c}
+
+## Dec 28, 2000 -- jr
+
+--  Comando SET PLAYER/FILE DELETED corrige a contagem de membros no clã,
+    se a vítima pertencer a algum clã.
+    {cmd.wiz.modify.c}
+
+--  WIZNET dá prioridade ao nível mais alto caso não seja fornecido o número
+    do nível da mensagem.
+    {cmd.wiz.comm.c}
+
+*** Atualizacao 0.10.03 liberada **********************************************
+
+## Dec 29, 2000 -- jr
+
+--  Comando CONFIRM que permite confirmar determinada ação, usando a macro
+    CONFIRM() definida em utils.h.
+    {struct.h, utils.h, interpreter.c}
+
+--  Comando CLAN DELETE usa a macro CONFIRM para confirmar a deleção do clã.
+    {clan.h}
+
+## Dec 31, 2000 -- jr
+
+--  Adicionado membros clan e clan_rank para o índice do playerfile.
+    {db.h, db.c}
+
+--  Procura e carregamento de personagens no playerfile por ID.
+    {db.c}
+
+--  Funções clear_char_clan(), set_char_clan() e set_char_rank() para
+    organizar a manutenção de membros no clã.
+    {clan.c, clan.h}
+
+--  Comandos SET PLAYER CLAN e SET PLAYER RANK.
+    {cmd.wiz.modify.c}
+
+--  Comando SET PLAYER DELETED corrige a contagem de membros no clã,
+    usando o novo clear_char_clan();
+    {cmd.wiz.modify.c}
+
+--  Redução da contagem de membros quando um membro de um clã se auto-apaga,
+    usando o novo clear_char_clan();
+    {interpreter.c}

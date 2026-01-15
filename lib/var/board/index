@@ -1,0 +1,126 @@
+# VitaliaMUD - Copyright (C) 2000-2001 - Juliano Ravasi Ferraz
+# Board definition file
+#
+board 3099 {
+	read-level 0;
+	write-level 3;
+	remove-level 107;
+};
+board 3098 {
+	read-level 101;
+	write-level 101;
+	remove-level 108;
+};
+board 3097 {
+	read-level 106;
+	write-level 107;
+	remove-level 109;
+};
+board 3096 {
+	read-level 0;
+	write-level 3;
+	remove-level 106;
+};
+board 1296 {
+	read-level 106;
+	write-level 106;
+	remove-level 107;
+};
+board 1297 {
+	read-level 105;
+	write-level 105;
+	remove-level 108;
+};
+board 1298 {
+	read-level 106;
+	write-level 106;
+	remove-level 108;
+};
+board 1299 {
+	read-level 107;
+	write-level 107;
+	remove-level 109;
+};
+board 2009 {
+	clan 11;
+	read-level 1;
+	write-level 1;
+	remove-level 8;
+};
+board 2019 {
+	clan 12;
+	read-level 1;
+	write-level 1;
+	remove-level 5;
+};
+board 2029 {
+	clan 13;
+	read-level 1;
+	write-level 1;
+	remove-level 6;
+};
+board 2039 {
+	clan 14;
+	read-level 1;
+	write-level 1;
+	remove-level 9;
+};
+board 2049 {
+	clan 15;
+	read-level 1;
+	write-level 1;
+	remove-level 7;
+};
+board 2059 {
+	clan 16;
+	read-level 1;
+	write-level 1;
+	remove-level 4;
+};
+board 2069 {
+	clan 17;
+	read-level 1;
+	write-level 1;
+	remove-level 7;
+};
+board 2089 {
+	clan 19;
+	read-level 1;
+	write-level 1;
+	remove-level 6;
+};
+board 2099 {
+	clan 20;
+	read-level 1;
+	write-level 1;
+	remove-level 8;
+};
+board 2109 {
+	clan 21;
+	read-level 1;
+	write-level 1;
+	remove-level 7;
+};
+board 2119 {
+	clan 22;
+	read-level 1;
+	write-level 1;
+	remove-level 9;
+};
+board 2129 {
+	clan 23;
+	read-level 1;
+	write-level 1;
+	remove-level 8;
+};
+board 2139 {
+	clan 24;
+	read-level 1;
+	write-level 1;
+	remove-level 7;
+};
+board 22010 {
+	read-level 1;
+	write-level 1;
+	remove-level 1;
+};

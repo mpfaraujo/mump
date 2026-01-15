@@ -1,0 +1,135 @@
+MOVIMENTACAO
+
+Os seguintes comandos permitem que voce se movimente atraves das salas e ruas
+que compoe o MUD e tambem para abrir portas, dormir, olhar, etc.
+Para obter ajuda para um comando, digite HELP (comando).
+
+   NORTH SOUTH EAST WEST UP DOWN - Usados para se movimentar entre salas.
+   RECALL                        - Voltar à sala inicial rapidamente
+   LOOK                          - Para olhar para a sala, itens ou pessoas.
+   EXITS                         - Para saber para quais lados voce pode ir.
+   ENTER LEAVE                   - Entrar ou sair de lugares fechados.
+   MEDITATE SLEEP REST SIT       - Meditar, dormir, descansar e sentar.
+   WAKE STAND                    - Acordar e levantar.
+   FLY MOUNT                     - Voar ou montar em monstros.
+   LOCK UNLOCK OPEN CLOSE        - Trancar, destrancar, abrir e fechar portas.
+   TOC KNOCK                     - Bater em portas.
+#
+ENTER
+
+Uso: enter [place]
+
+If you type 'enter' while you are outdoors, you'll enter any nearby shelter.
+You can also follow 'enter' with an argument; for example, 'enter window'.
+#
+EXITS
+
+Uso: exits
+
+Gives you a list of the obvious exits from your location.  Of course, the less
+obvious ones won't show up here - you have to THINK in order to locate those.
+
+Veja tambem: AUTOEXIT
+#
+FLY LAND
+
+Uso: fly
+     land
+
+   Se você puder, o comando FLY irá fazê-lo voar.  Voando, você terá acesso
+a lugares especiais que apenas criaturas voadoas podem ir.  Criaturas
+voadoras não podem ser atacadas por criaturas que estiverem com seus pés ao
+chão, a menos que ela ataque antes.
+
+   O comando LAND pode ser usado para aterrissar ao chão.
+
+   Tome cuidado quando estiver voando com magia.  Se você estiver voando
+muito alto e a magia terminar, você morrerá!
+
+   OBS: É possível montar criaturas amigáveis que possuam a habilidade de
+voar, e ordená-las a voar com você.
+
+Veja também: MOUNT, UNMOUNT, MAGIA FLY
+#
+LEAVE
+
+Uso: leave
+
+If you feel claustrophobic, typing 'leave' will make you use the nearest
+obvious exit to the outside.
+#
+MOUNT UNMOUNT
+
+Uso: mount <victim>
+     unmount
+
+To starts mounting a mob to ride. Mob must be charmed to ride. A non-charmed
+mob can still be mounted, but can't be ordered to do anything and still can
+get a little nervous...
+
+Use "unmount" to stop mounting. Beware of unmount flying mobs. ;)
+
+Veja tambem: FLY
+#
+NORTH SOUTH EAST WEST UP DOWN NORTHWEST NORTHEAST SOUTHWEST SOUTHEAST IN OUT
+
+Uso: north
+     south
+     east
+     west
+     up
+     down
+
+Anda para a direção fornecida.
+
+Veja também: EXITS
+#
+OPEN CLOSE LOCK UNLOCK
+
+Uso: open | close | lock | unlock <door> [direction]
+
+To open, close, lock, and unlock doors, of course.
+
+Exemplos:
+
+  > open portal
+  > lock door
+  > unlock door south
+  > close gate
+
+Veja tambem: ENTER, LEAVE
+#
+RECALL
+
+Uso: recall
+
+   Esse comando transporta você rapidamente devolta à sala inicial do jogo.
+Esse comando só está disponível até o nível 8.  A partir desse nível será
+necessário que você use pergaminhos ou magias quando quiser retornar
+rapidamente para a sala inicial do jogo.
+
+Veja também: MAGIA WORD OF RECALL
+#
+SLEEP
+
+The SLEEP command puts you to sleep, allowing you to regain your health more
+quickly.  You will be largely unaware of your surroundings while asleep.
+You can awaken yourself with the WAKE command.
+
+Veja tambem: WAKE, MAGIA SLEEP
+#
+TOC KNOCK
+
+Uso: toc <porta> [direção]
+
+   Esse comando é usado para bater em portas.  As pessoas na sala adjacente
+irão ouvir a batida na porta.  Só pode ser usado em algumas portas fechadas.
+
+Veja também: OPEN, CLOSE
+#
+WAKE REST SIT STAND
+
+For changing your position.  If you feel weary, it's probably a good idea
+to sit and rest for a while, or maybe even take a nap.
+#
+$

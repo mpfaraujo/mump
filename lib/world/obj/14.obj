@@ -1,0 +1,308 @@
+#1400
+espada lâmina élfica alaric~
+&Ya Lâmina Élfica de Alaric&n~
+Uma longa espada vermelha, com um rubi em sua lâmina foi deixada aqui.~
+~
+5 bdeginopqrt an c
+0 7 9 3
+17 10000000 0 40
+E
+espada lâmina élfica alaric~
+Você vê a sua frente uma arma de formidável aparência, digna do resgate de um
+rei. Seu punho é feito do mais puro ouro branco, detalhadamente desenhado com
+símbolos de origem élfica. A extensão de sua lâmina possui uma tênue
+luminescência rubra, dando-lhe o aspecto de aço recém forjado. Um belo rubi,
+encrustrado entre a lâmina e o punho da espada, a faz um item de rara beleza.
+&WEsta espada é muito especial! Cuide dela com a sua vida!&n
+
+Se informe da história desta espada com o comando HELP ALARIC.
+~
+A
+2 +1
+A
+6 +1
+A
+18 +4
+A
+19 +6
+#1401
+escudo fogo~
+&Yum escudo de fogo&n~
+Um escudo incandescente foi deixado aqui.~
+~
+9 bdegq aj r
+5 0 0 0
+12 10000000 0 40
+E
+escudo fogo~
+Este escudo foi feito por um Avatar da Magia, e há chamas todo ao redor dele.
+&WEste escudo é muito especial! Cuide dele com a sua vida!&n
+~
+#1402
+manoplas zoghtu~
+&Yas Manoplas de Zoghtu&n~
+As manoplas de Zoghtu, o Arqui-Necromante foram deixadas aqui.~
+~
+9 bdegq ah
+10 0 0 0
+12 10000000 0 40
+E
+manoplas zoghtu~
+Você vê uma manopla de exótico aspecto. É confeccionada com couro de dragão
+negro, cujas escamas conferem proteção as mãos do usuário. Pequenas saliências
+ósseas percorrem toda a extensão da manopla, terminando em garras nas
+extremidades dos dedos. Sobre a palma da manopla há uma gema cor de sangue.
+&WEstas manoplas são muito especiais! Cuide delas com a sua vida!&n
+
+Se informe da história destas manoplas com o comando HELP ZOGHTU.
+~
+A
+2 -1
+A
+18 +4
+A
+19 +4
+#1403
+olho horus~
+&Yo Olho de Horus&n~
+O olho de Horus foi deixado aqui.~
+~
+1 bdegkq ao
+0 0 -1 0
+6 10000000 0 40
+E
+olho horus~
+A sua frente jaz ao chão uma jóia de rara beleza. Lapidada de um diamante azul,
+a gema possui a forma de um globo ocular, cujo brilho sobrenatural parece
+rasgar as trevas ao seu redor.
+&WEste olho é muito especial! Cuide dele com a sua vida!&n
+
+Se informe da história deste olho com o comando HELP HORUS.
+~
+A
+18 +6
+A
+19 +5
+A
+17 -3
+#1404
+armadura carnax~
+&YCarnax, a Armadura Viva&n~
+Uma estranha armadura feita de carne jaz esquecida ao chão.~
+~
+9 bdegnq ad 0
+18 0 0 0
+16 10000000 0 40
+E
+armadura carnax~
+Você vê uma armadura moldada a partir de carne e músculos, cujos músculos
+parecem mover-se em constante atividade. Uma camada de sangue banha toda
+a extensão do estranho objeto, dando-lhe um brilho sinistro.
+&WEsta armadura é muito especial! Cuide dela com a sua vida!&n
+
+Se informe da história desta armadura com o comando HELP CARNAX.
+~
+A
+1 +2
+A
+13 -20
+A
+19 +5
+#1405
+manto trevas huthven~
+&Yo Manto de Trevas de Huthven&n~
+Um manto escuro jaz abandonado ao chão.~
+~
+11 bdegmnpqt ak bk
+0 0 0 0
+3 10000000 0 40
+E
+manto trevas huthven~
+Você vê um manto de cor negra, cujo tecido parece ser frio ao toque.
+Um broche de ônix na forma de um corvo prende as abas do manto.
+&WEste manto é muito especial! Cuide dele com a sua vida!&n
+
+Se informe da história deste manto com o comando HELP HUTHVEN.
+~
+A
+2 +2
+A
+17 -6
+#1406
+bastão bruenor~
+&Yo Bastão de Bruenor&n~
+Um bastão de exótica aparência está no chão, abandonado.~
+~
+5 bdegiklmopqt an h
+0 4 10 5
+15 10000000 0 40
+E
+bastão bruenor~
+O bastão tem seu cabo feito por uma rara espécie de madeira branca, polida,
+fazendo-o reluzir. Em seu topo há a figura de uma fênix dourada, cujas asas
+formam lâminas de alto potencial cortante. Símbolos sagrados percorrem toda
+a extensão do bastão, denunciando origens relacionadas a algum culto
+religioso. Será você digno de tocar este artefato?
+&WEste bastão é muito especial! Cuide dele com a sua vida!&n
+
+Se informe da história deste bastão com o comando HELP BRUENOR.
+~
+A
+3 +2
+A
+4 +3
+A
+18 +2
+A
+19 +2
+#1407
+tiara calíope~
+&Ya Tiara de Calíope, a Sereia&n~
+Uma frágil tiara de coral está abandonada ao chão.~
+~
+11 bdegq ae x
+0 0 0 0
+2 10000000 0 40
+E
+tiara calíope~
+De aparência frágil, apesar de leve, a tiara é feita de um coral muito
+resistente, só encontrado nas profundezas do mar de Creta.  Conchas e pedras
+marinhas ornamentam a tiara, fazendo-a uma valiosa peça de arte de inestimável
+valor.
+&WEsta tiara é muito especial! Cuide dela com a sua vida!&n
+
+Se informe da história desta tiara com o comando HELP CALIOPE.
+~
+A
+13 +30
+A
+17 -12
+#1408
+machado dourado júpiter~
+&Yo Machado Dourado de Júpiter&n~
+Um machado dourado encontra-se deitado ao chão.~
+~
+5 bdegjmnoqrt an 0
+0 7 10 3
+27 10000000 0 40
+E
+machado dourado júpiter~
+O machado parece ter sido feito do mais puro ouro, cujas lâminas de mithrill
+e jóias cravejadas em sua extensão parecem brilhar magicamente à luz da tocha.
+&WEste machado é muito especial! Cuide dele com a sua vida!&n
+
+Se informe da história deste machado com o comando HELP JUPITER.
+~
+A
+18 +5
+A
+19 +2
+#1409
+anel cranaloc ouro esféricas pedras~
+&Yo anel de Cranaloc&n~
+Um belo anel de ouro, com duas pedras esféricas incrustradas, foi perdido aqui.~
+~
+9 bdejq ab bce
+4 0 0 0
+17 10000000 0 40
+E
+anel cranaloc ouro esféricas pedras~
+O pesado anel de Cranaloc é feito de puro ouro.  Em seu centro duas pedras
+de forma esférica, uma de profundo negro e outra de bela coloração vermelho
+sangue, foram inscrustradas.  Olhando bem, não estão inscrustradas!  Parecem
+ligadas ao anel por uma estranha magia...  Você se sente hipnotizado pela
+estranha vibração que esse anel emite e confuso com uma voz lamuriosa que
+ecoa em sua cabeça...
+&WEste anel é muito especial! Cuide dele com a sua vida!&n
+
+Se informe da história deste anel com o comando HELP CRANALOC.
+~
+A
+12 +100
+A
+12 +100
+A
+19 +2
+#1410
+espada chave nabaqila cristal~
+&Ya Chave de Nabaqila&n~
+Você percebe que uma magnífica espada de cristal foi cuidadosamente depositada aqui.~
+~
+5 bdegikqr an k
+0 8 8 3
+23 10000000 0 40
+E
+espada chave nabaqila cristal~
+Você contempla a bela espada que é a Chave de Nabaqila: seu cabo foi
+laboriosamente esculpido em um duríssimo cristal de cor azul com um desenho
+representando uma mão humana.  A lâmina é feita de um estranho metal quase
+transparente, lhe parecendo ser feito, na realidade, de alguma rocha
+desconhecida.  Você deve manusear a espada com muito cuidado, já que seu
+afiado corte nunca se desgastou...
+&WEsta espada é muito especial!  Cuide dela com a sua vida!&n
+
+Se informe da história desta espada com o comando HELP NABAQILA.
+~
+A
+2 +1
+A
+17 -6
+A
+18 +5
+A
+19 +5
+#1411
+rosa vermelha~
+&Ya rosa vermelha&n~
+Uma bela rosa vermelha como sangue, foi deixada aqui.~
+~
+1 abdegqon ao 
+0 0 -1  0 
+5 10000000 0 40
+E
+rosa vermelha espinhos prateados~
+Por trás da aparência frágil desta delicada rosa, está uma poderosa 
+arma que usa os poderes da luz e da paz contra seus inimigos. Está 
+envolta por uma estranha chama quente e seus espinhos parecem ser muito 
+perigosos. Suas pétalas são extremamente macias, exalando um suave e
+adocicado odor extremamente agradável.
+&WEsta rosa é muito especial! Cuide dela com a sua vida!&n
+
+Se informe da história desta rosa com o comando HELP ROSA.
+~
+A
+2 +2
+A
+3 +3
+A
+4 +3
+A
+6 +2
+A
+17 -10
+#1412
+cálice sagrado~
+&Yum cálice sagrado&n~
+O cálice sagrado está aqui, refletindo uma luz que quase cega você.~
+~
+1 adegikmopqt ao
+0 0 -1 0
+7 10000000 0 40
+E
+cálice ouro imagens sagrado~
+Diversas imagens sagradas estão esculpidas neste pesado cálice de ouro maciço.
+Você pode identificar dentre inúmeras cenas bíblicas a cena da 'Criação',
+belamente escúlpida.
+&WEste cálice é muito especial! Cuide dele com a sua vida!&n
+
+Se informe da história deste cálice com o comando HELP CALICE.
+~
+A
+2 +3
+A
+18 +3
+A
+19 +4
+A
+17 -5
+$
